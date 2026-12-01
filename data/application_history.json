@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-11-30T12:28:31.887649+00:00",
-  "total_records": 1481,
+  "last_updated": "2026-12-01T20:00:34.769067+00:00",
+  "total_records": 1512,
   "applied_count": 0,
   "records": {
     "devzero::&,cloud,engineer,infrastructure,platform::blr": {
@@ -20,7 +20,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.361511+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.860103+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.728791+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Wellfound on 2026-10-20"
@@ -41,7 +41,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.361511+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.860545+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.729318+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Wellfound on 2026-10-20"
@@ -275,7 +275,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.367587+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.873458+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.747425+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -296,7 +296,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368179+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.873600+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.747579+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -317,7 +317,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368179+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.873698+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.747727+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -338,7 +338,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368487+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.873788+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.747855+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -359,7 +359,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368487+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.873883+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.747979+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -380,7 +380,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368997+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.873977+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.748099+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -401,7 +401,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368997+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.874066+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.748219+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -422,7 +422,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368997+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.874151+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.748331+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -443,7 +443,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368997+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.874242+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.748449+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -464,7 +464,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.369737+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.874332+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.748561+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -485,7 +485,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.369737+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.874430+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.748696+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -506,7 +506,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.369737+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.874543+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.748816+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -527,7 +527,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.370749+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.874638+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.748929+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -548,7 +548,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.370749+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.874732+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.749050+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -569,7 +569,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.370749+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.874826+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.749171+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -590,7 +590,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.371749+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.874916+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.749293+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -611,7 +611,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.371749+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.875006+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.749415+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -632,7 +632,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.372748+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-30T12:28:31.875090+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.749528+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -989,7 +989,7 @@
       ],
       "first_discovered_at": "2026-10-20T12:51:39.365052+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-11T09:55:49.879013+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.735789+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-10-20"
@@ -3984,7 +3984,7 @@
       ],
       "first_discovered_at": "2026-10-24T08:00:22.147290+00:00",
       "original_posting_date": "2026-10-24",
-      "last_verified_at": "2026-11-30T12:28:31.872320+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.747020+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Startup ATS Portals on 2026-10-24"
@@ -5820,7 +5820,7 @@
       ],
       "first_discovered_at": "2026-10-26T08:10:39.196933+00:00",
       "original_posting_date": "2026-10-26",
-      "last_verified_at": "2026-11-16T10:14:01.870497+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.743231+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Instahyre on 2026-10-26"
@@ -8017,7 +8017,7 @@
       ],
       "first_discovered_at": "2026-10-29T09:00:15.468764+00:00",
       "original_posting_date": "2026-10-28",
-      "last_verified_at": "2026-11-30T12:28:31.869794+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.732958+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-10-29"
@@ -9080,11 +9080,12 @@
       "other_source_job_ids": [],
       "canonical_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-%E2%80%93-aws-terraform-kubernetes-at-ust-4483085813",
       "all_source_urls": [
-        "https://in.linkedin.com/jobs/view/devops-engineer-%E2%80%93-aws-terraform-kubernetes-at-ust-4483085813"
+        "https://in.linkedin.com/jobs/view/devops-engineer-%E2%80%93-aws-terraform-kubernetes-at-ust-4483085813",
+        "https://in.linkedin.com/jobs/view/devops-engineer-%E2%80%93-aws-terraform-kubernetes-at-ust-4494877500"
       ],
       "first_discovered_at": "2026-10-30T09:07:19.178457+00:00",
       "original_posting_date": "2026-10-29",
-      "last_verified_at": "2026-11-21T10:20:23.815603+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.733987+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-10-30"
@@ -16833,13 +16834,12 @@
       "other_source_job_ids": [],
       "canonical_application_url": "https://www.instahyre.com/job-447339-technical-support-engineer-at-rapidfort-bangalore",
       "all_source_urls": [
-        "https://www.instahyre.com/job-447339-technical-support-engineer-at-rapidfort-bangalore",
         "https://www.instahyre.com/job-447339-technical-support-engineer-at-rapidfort-bangalore"
       ],
       "first_discovered_at": "2026-11-07T09:19:53.400579+00:00",
       "original_posting_date": "2026-11-07",
-      "last_verified_at": "2026-11-07T09:19:53.400579+00:00",
-      "status": "NEW",
+      "last_verified_at": "2026-12-01T20:00:34.740376+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Instahyre on 2026-11-07"
     },
@@ -18260,11 +18260,12 @@
       "canonical_application_url": "https://in.linkedin.com/jobs/view/senior-enterprise-software-engineer-at-wolters-kluwer-4453234294",
       "all_source_urls": [
         "https://in.linkedin.com/jobs/view/senior-enterprise-software-engineer-at-wolters-kluwer-4448574124",
-        "https://in.linkedin.com/jobs/view/senior-enterprise-software-engineer-at-wolters-kluwer-4453234294"
+        "https://in.linkedin.com/jobs/view/senior-enterprise-software-engineer-at-wolters-kluwer-4453234294",
+        "https://in.linkedin.com/jobs/view/senior-enterprise-software-engineer-at-wolters-kluwer-4496615936"
       ],
       "first_discovered_at": "2026-11-09T10:28:19.983174+00:00",
       "original_posting_date": "2026-11-08",
-      "last_verified_at": "2026-11-22T10:25:00.868183+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.736956+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-11-09"
@@ -18819,11 +18820,12 @@
         "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-devops-at-ibm-4491644105",
         "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-devops-at-ibm-4491646020",
         "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-devops-at-ibm-4493000474",
-        "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-devops-at-ibm-4494525465"
+        "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-devops-at-ibm-4494525465",
+        "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-devops-at-ibm-4494839270"
       ],
       "first_discovered_at": "2026-11-10T10:31:31.615249+00:00",
       "original_posting_date": "2026-11-09",
-      "last_verified_at": "2026-11-30T12:28:31.868758+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.733747+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-11-10"
@@ -19671,13 +19673,12 @@
       "other_source_job_ids": [],
       "canonical_application_url": "https://in.linkedin.com/jobs/view/engineer-iii-platform-infrastructure-engineer-at-anaplan-4489458145",
       "all_source_urls": [
-        "https://in.linkedin.com/jobs/view/engineer-iii-platform-infrastructure-engineer-at-anaplan-4489458145",
         "https://in.linkedin.com/jobs/view/engineer-iii-platform-infrastructure-engineer-at-anaplan-4489458145"
       ],
       "first_discovered_at": "2026-11-11T09:55:49.876717+00:00",
       "original_posting_date": "2026-11-10",
-      "last_verified_at": "2026-11-11T09:55:49.876717+00:00",
-      "status": "NEW",
+      "last_verified_at": "2026-12-01T20:00:34.734209+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-11-11"
     },
@@ -21862,13 +21863,12 @@
       "other_source_job_ids": [],
       "canonical_application_url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-%E2%80%93-ai-enablement-at-thermo-fisher-scientific-4489347004",
       "all_source_urls": [
-        "https://in.linkedin.com/jobs/view/senior-devops-engineer-%E2%80%93-ai-enablement-at-thermo-fisher-scientific-4489347004",
         "https://in.linkedin.com/jobs/view/senior-devops-engineer-%E2%80%93-ai-enablement-at-thermo-fisher-scientific-4489347004"
       ],
       "first_discovered_at": "2026-11-15T09:59:46.791606+00:00",
       "original_posting_date": "2026-11-14",
-      "last_verified_at": "2026-11-15T09:59:46.791606+00:00",
-      "status": "NEW",
+      "last_verified_at": "2026-12-01T20:00:34.731410+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-11-15"
     },
@@ -22081,13 +22081,13 @@
       "other_source_job_ids": [],
       "canonical_application_url": "https://www.instahyre.com/job-462572-senior-software-engineer-at-the-walt-disney-company-bangalore",
       "all_source_urls": [
-        "https://www.instahyre.com/job-462572-senior-software-engineer-at-the-walt-disney-company-bangalore",
+        "https://www.instahyre.com/job-429160-senior-software-engineer-at-the-walt-disney-company-bangalore",
         "https://www.instahyre.com/job-462572-senior-software-engineer-at-the-walt-disney-company-bangalore"
       ],
       "first_discovered_at": "2026-11-15T09:59:46.798661+00:00",
       "original_posting_date": "2026-11-15",
-      "last_verified_at": "2026-11-15T09:59:46.798661+00:00",
-      "status": "NEW",
+      "last_verified_at": "2026-12-01T20:00:34.744311+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Instahyre on 2026-11-15"
     },
@@ -24026,11 +24026,12 @@
         "https://in.linkedin.com/jobs/view/cloud-engineer-azure-at-thoughtsol-infotech-ltd-4490845588",
         "https://in.linkedin.com/jobs/view/cloud-engineer-azure-at-thoughtsol-infotech-ltd-4491694846",
         "https://in.linkedin.com/jobs/view/cloud-engineer-azure-at-thoughtsol-infotech-ltd-4493083912",
-        "https://in.linkedin.com/jobs/view/cloud-engineer-azure-at-thoughtsol-infotech-ltd-4493859905"
+        "https://in.linkedin.com/jobs/view/cloud-engineer-azure-at-thoughtsol-infotech-ltd-4493859905",
+        "https://in.linkedin.com/jobs/view/cloud-engineer-azure-at-thoughtsol-infotech-ltd-4494819759"
       ],
       "first_discovered_at": "2026-11-18T10:47:50.358331+00:00",
       "original_posting_date": "2026-11-18",
-      "last_verified_at": "2026-11-27T11:29:52.404098+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.730908+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-11-18"
@@ -27017,13 +27018,12 @@
       "other_source_job_ids": [],
       "canonical_application_url": "https://www.instahyre.com/job-487878-power-bi-developer-data-analytics-reporting-at-grip-invest-indore-work-from-home",
       "all_source_urls": [
-        "https://www.instahyre.com/job-487878-power-bi-developer-data-analytics-reporting-at-grip-invest-indore-work-from-home",
         "https://www.instahyre.com/job-487878-power-bi-developer-data-analytics-reporting-at-grip-invest-indore-work-from-home"
       ],
       "first_discovered_at": "2026-11-22T10:25:00.874041+00:00",
       "original_posting_date": "2026-11-22",
-      "last_verified_at": "2026-11-22T10:25:00.874041+00:00",
-      "status": "NEW",
+      "last_verified_at": "2026-12-01T20:00:34.740217+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Instahyre on 2026-11-22"
     },
@@ -27197,11 +27197,14 @@
         "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-platform-at-ibm-4492399472",
         "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-platform-at-ibm-4492605114",
         "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-platform-at-ibm-4493005204",
-        "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-platform-at-ibm-4494517743"
+        "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-platform-at-ibm-4494517743",
+        "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-platform-at-ibm-4494841190",
+        "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-platform-at-ibm-4494842203",
+        "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-platform-at-ibm-4494844093"
       ],
       "first_discovered_at": "2026-11-23T11:23:54.208173+00:00",
       "original_posting_date": "2026-11-23",
-      "last_verified_at": "2026-11-30T12:28:31.868058+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.729812+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-11-23"
@@ -27872,12 +27875,12 @@
       "canonical_application_url": "https://in.linkedin.com/jobs/view/engineer-cloud-platforms-engineering-at-cardinal-health-4492631476",
       "all_source_urls": [
         "https://in.linkedin.com/jobs/view/engineer-cloud-platforms-engineering-at-cardinal-health-4492631476",
-        "https://in.linkedin.com/jobs/view/engineer-cloud-platforms-engineering-at-cardinal-health-4492631476"
+        "https://in.linkedin.com/jobs/view/engineer-cloud-platforms-engineering-at-cardinal-health-4494868734"
       ],
       "first_discovered_at": "2026-11-24T12:59:01.416138+00:00",
       "original_posting_date": "2026-11-23",
-      "last_verified_at": "2026-11-24T12:59:01.416138+00:00",
-      "status": "NEW",
+      "last_verified_at": "2026-12-01T20:00:34.733859+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-11-24"
     },
@@ -28069,13 +28072,12 @@
       "other_source_job_ids": [],
       "canonical_application_url": "https://www.instahyre.com/job-442151-data-engineer-at-inito-bangalore",
       "all_source_urls": [
-        "https://www.instahyre.com/job-442151-data-engineer-at-inito-bangalore",
         "https://www.instahyre.com/job-442151-data-engineer-at-inito-bangalore"
       ],
       "first_discovered_at": "2026-11-24T12:59:01.420347+00:00",
       "original_posting_date": "2026-11-24",
-      "last_verified_at": "2026-11-24T12:59:01.420347+00:00",
-      "status": "NEW",
+      "last_verified_at": "2026-12-01T20:00:34.744970+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Instahyre on 2026-11-24"
     },
@@ -29424,11 +29426,12 @@
       "canonical_application_url": "https://in.linkedin.com/jobs/view/senior-azure-cloud-and-microsoft-365-engineer-at-soothfy-4493808343",
       "all_source_urls": [
         "https://in.linkedin.com/jobs/view/cloud-azure-and-microsoft-365-engineer-at-soothfy-4494532263",
+        "https://in.linkedin.com/jobs/view/cloud-senior-azure-and-microsoft-365-engineer-at-soothfy-4494863478",
         "https://in.linkedin.com/jobs/view/senior-azure-cloud-and-microsoft-365-engineer-at-soothfy-4493808343"
       ],
       "first_discovered_at": "2026-11-26T11:35:31.218166+00:00",
       "original_posting_date": "2026-11-26",
-      "last_verified_at": "2026-11-30T12:28:31.868594+00:00",
+      "last_verified_at": "2026-12-01T20:00:34.730411+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-11-26"
@@ -30121,13 +30124,12 @@
       "other_source_job_ids": [],
       "canonical_application_url": "https://www.instahyre.com/job-474528-application-architect-at-sewb-mumbai-work-from-home",
       "all_source_urls": [
-        "https://www.instahyre.com/job-474528-application-architect-at-sewb-mumbai-work-from-home",
         "https://www.instahyre.com/job-474528-application-architect-at-sewb-mumbai-work-from-home"
       ],
       "first_discovered_at": "2026-11-27T11:29:52.414513+00:00",
       "original_posting_date": "2026-11-27",
-      "last_verified_at": "2026-11-27T11:29:52.414513+00:00",
-      "status": "NEW",
+      "last_verified_at": "2026-12-01T20:00:34.739188+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Instahyre on 2026-11-27"
     },
@@ -31365,13 +31367,12 @@
       "other_source_job_ids": [],
       "canonical_application_url": "https://www.instahyre.com/job-425131-backend-engineering-manager-at-appsforbharat-work-from-home",
       "all_source_urls": [
-        "https://www.instahyre.com/job-425131-backend-engineering-manager-at-appsforbharat-work-from-home",
         "https://www.instahyre.com/job-425131-backend-engineering-manager-at-appsforbharat-work-from-home"
       ],
       "first_discovered_at": "2026-11-29T11:06:16.903984+00:00",
       "original_posting_date": "2026-11-29",
-      "last_verified_at": "2026-11-29T11:06:16.903984+00:00",
-      "status": "NEW",
+      "last_verified_at": "2026-12-01T20:00:34.737156+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Instahyre on 2026-11-29"
     },
@@ -31409,13 +31410,12 @@
       "other_source_job_ids": [],
       "canonical_application_url": "https://www.instahyre.com/job-499810-senior-software-engineer-backend-at-pocketfm-bangalore",
       "all_source_urls": [
-        "https://www.instahyre.com/job-499810-senior-software-engineer-backend-at-pocketfm-bangalore",
         "https://www.instahyre.com/job-499810-senior-software-engineer-backend-at-pocketfm-bangalore"
       ],
       "first_discovered_at": "2026-11-29T11:06:16.904776+00:00",
       "original_posting_date": "2026-11-29",
-      "last_verified_at": "2026-11-29T11:06:16.904776+00:00",
-      "status": "NEW",
+      "last_verified_at": "2026-12-01T20:00:34.737302+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Instahyre on 2026-11-29"
     },
@@ -31628,13 +31628,12 @@
       "other_source_job_ids": [],
       "canonical_application_url": "https://www.instahyre.com/job-504118-engineering-manager-at-orbitshift-bangalore",
       "all_source_urls": [
-        "https://www.instahyre.com/job-504118-engineering-manager-at-orbitshift-bangalore",
         "https://www.instahyre.com/job-504118-engineering-manager-at-orbitshift-bangalore"
       ],
       "first_discovered_at": "2026-11-29T11:06:16.909611+00:00",
       "original_posting_date": "2026-11-29",
-      "last_verified_at": "2026-11-29T11:06:16.909611+00:00",
-      "status": "NEW",
+      "last_verified_at": "2026-12-01T20:00:34.742230+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Instahyre on 2026-11-29"
     },
@@ -32197,15 +32196,693 @@
       "other_source_job_ids": [],
       "canonical_application_url": "https://jobs.lever.co/cred/9db9ef42-d80c-4a80-a872-09d5c9f1a38e",
       "all_source_urls": [
-        "https://jobs.lever.co/cred/9db9ef42-d80c-4a80-a872-09d5c9f1a38e",
         "https://jobs.lever.co/cred/9db9ef42-d80c-4a80-a872-09d5c9f1a38e"
       ],
       "first_discovered_at": "2026-11-30T12:28:31.873122+00:00",
       "original_posting_date": "2026-11-30",
-      "last_verified_at": "2026-11-30T12:28:31.873122+00:00",
-      "status": "NEW",
+      "last_verified_at": "2026-12-01T20:00:34.747256+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Startup ATS Portals on 2026-11-30"
+    },
+    "vysystems::azure,cloud,engineer::india_other": {
+      "canonical_job_key": "vysystems::azure,cloud,engineer::india_other",
+      "company": "VySystems",
+      "job_title": "Azure Cloud Engineer",
+      "location": "Gurugram, Haryana, India",
+      "work_arrangement": "Onsite India",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/azure-cloud-engineer-at-vysystems-4496714287",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/azure-cloud-engineer-at-vysystems-4496714287",
+        "https://in.linkedin.com/jobs/view/azure-cloud-engineer-at-vysystems-4496714287"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.729929+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.729929+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-01"
+    },
+    "brezq::&,ai,azure,cloud,data,engineer,platforms::india_other": {
+      "canonical_job_key": "brezq::&,ai,azure,cloud,data,engineer,platforms::india_other",
+      "company": "BrezQ",
+      "job_title": "Senior Azure Cloud Engineer (AI & Data Platforms)",
+      "location": "Pune District, Maharashtra, India",
+      "work_arrangement": "Onsite India",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/senior-azure-cloud-engineer-ai-data-platforms-at-brezq-4496264786",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/senior-azure-cloud-engineer-ai-data-platforms-at-brezq-4496264786",
+        "https://in.linkedin.com/jobs/view/senior-azure-cloud-engineer-ai-data-platforms-at-brezq-4496264786"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.730533+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.730533+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-01"
+    },
+    "deltek::devops,engineer::blr": {
+      "canonical_job_key": "deltek::devops,engineer::blr",
+      "company": "Deltek",
+      "job_title": "Senior Devops engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-deltek-4496609610",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-deltek-4496609610"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.731030+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.732666+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-01"
+    },
+    "deltek::&,analytics,data,devops,engineer::blr": {
+      "canonical_job_key": "deltek::&,analytics,data,devops,engineer::blr",
+      "company": "Deltek",
+      "job_title": "Data & Analytics DevOps Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/data-analytics-devops-engineer-at-deltek-4496706420",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/data-analytics-devops-engineer-at-deltek-4496706420",
+        "https://in.linkedin.com/jobs/view/data-analytics-devops-engineer-at-deltek-4496706420"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.731535+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.731535+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-01"
+    },
+    "bidgely::devops,engineer::blr": {
+      "canonical_job_key": "bidgely::devops,engineer::blr",
+      "company": "Bidgely",
+      "job_title": "Senior Devops Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-bidgely-4496721182",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-bidgely-4496721182"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.731914+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.733600+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-01"
+    },
+    "teamware::&,build,deployment,devops,engineer,management,release::india_other": {
+      "canonical_job_key": "teamware::&,build,deployment,devops,engineer,management,release::india_other",
+      "company": "Teamware Solutions",
+      "job_title": "DevOps Engineer – Build, Deployment & Release Management",
+      "location": "Hyderabad, Telangana, India",
+      "work_arrangement": "Onsite India",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-%E2%80%93-build-deployment-release-management-at-teamware-solutions-4496578882",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/devops-engineer-%E2%80%93-build-deployment-release-management-at-teamware-solutions-4496578882",
+        "https://in.linkedin.com/jobs/view/devops-engineer-%E2%80%93-build-deployment-release-management-at-teamware-solutions-4496578882"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.732298+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.732298+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-01"
+    },
+    "workfutrsquare::ai,devops,engineer,infrastructure::blr": {
+      "canonical_job_key": "workfutrsquare::ai,devops,engineer,infrastructure::blr",
+      "company": "WORKFUTR SQUARE",
+      "job_title": "Devops And AI Infrastructure Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/devops-and-ai-infrastructure-engineer-at-workfutr-square-4488655893",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/devops-and-ai-infrastructure-engineer-at-workfutr-square-4488655893"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.733238+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.736653+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-01"
+    },
+    "bookingholdingsnasdaqbkng::engineering,i,reliability,site::blr": {
+      "canonical_job_key": "bookingholdingsnasdaqbkng::engineering,i,reliability,site::blr",
+      "company": "Booking Holdings (NASDAQ: BKNG)",
+      "job_title": "Senior Site Reliability Engineering I",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/senior-site-reliability-engineering-i-at-booking-holdings-nasdaq-bkng-4494862112",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/senior-site-reliability-engineering-i-at-booking-holdings-nasdaq-bkng-4494862112",
+        "https://in.linkedin.com/jobs/view/senior-site-reliability-engineering-i-at-booking-holdings-nasdaq-bkng-4494862112"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.734321+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.734321+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-01"
+    },
+    "phonepe::3,5,engineer,software,sre,to,tools,years::blr": {
+      "canonical_job_key": "phonepe::3,5,engineer,software,sre,to,tools,years::blr",
+      "company": "PhonePe",
+      "job_title": "Software Engineer (3 to 5 Years) - SRE Tools",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/software-engineer-3-to-5-years-sre-tools-at-phonepe-4494826262",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/software-engineer-3-to-5-years-sre-tools-at-phonepe-4494826262",
+        "https://in.linkedin.com/jobs/view/software-engineer-3-to-5-years-sre-tools-at-phonepe-4494826262"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.734835+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.734835+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-01"
+    },
+    "huntingcube::engineer,reliability,site::blr": {
+      "canonical_job_key": "huntingcube::engineer,reliability,site::blr",
+      "company": "HuntingCube",
+      "job_title": "Site Reliability Engineer",
+      "location": "Bengaluru East, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-huntingcube-4497029867",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-huntingcube-4497029867",
+        "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-huntingcube-4497029867"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.735252+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.735252+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-01"
+    },
+    "ibm::confluent,engineer,software::blr": {
+      "canonical_job_key": "ibm::confluent,engineer,software::blr",
+      "company": "IBM",
+      "job_title": "Senior Software Engineer - Confluent",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/senior-software-engineer-confluent-at-ibm-4494825918",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/senior-software-engineer-confluent-at-ibm-4494825918",
+        "https://in.linkedin.com/jobs/view/senior-software-engineer-confluent-at-ibm-4494825918"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.735906+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.735906+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-01"
+    },
+    "meesho::development,devops,engineer,iii,software::blr": {
+      "canonical_job_key": "meesho::development,devops,engineer,iii,software::blr",
+      "company": "Meesho",
+      "job_title": "Software Development Engineer III DevOps",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/software-development-engineer-iii-devops-at-meesho-4496731284",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/software-development-engineer-iii-devops-at-meesho-4496731284",
+        "https://in.linkedin.com/jobs/view/software-development-engineer-iii-devops-at-meesho-4496731284"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.736272+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.736272+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-01"
+    },
+    "godaddy::ai,copilot,engineer,solution,studios::india_other": {
+      "canonical_job_key": "godaddy::ai,copilot,engineer,solution,studios::india_other",
+      "company": "GoDaddy",
+      "job_title": "AI Solution Engineer - Copilot Studios",
+      "location": "Work From Home",
+      "work_arrangement": "Remote within India",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://www.instahyre.com/job-510538-ai-solution-engineer-copilot-studios-at-godaddy-work-from-home",
+      "all_source_urls": [
+        "https://www.instahyre.com/job-510538-ai-solution-engineer-copilot-studios-at-godaddy-work-from-home",
+        "https://www.instahyre.com/job-510538-ai-solution-engineer-copilot-studios-at-godaddy-work-from-home"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.737480+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.737480+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Instahyre on 2026-12-01"
+    },
+    "vartisplatforms::expert,finetuning,llm::india_other": {
+      "canonical_job_key": "vartisplatforms::expert,finetuning,llm::india_other",
+      "company": "VARTIS Platforms",
+      "job_title": "LLM Finetuning Expert",
+      "location": "Mumbai",
+      "work_arrangement": "Onsite (Mumbai)",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://www.instahyre.com/job-499763-llm-finetuning-expert-at-vartis-platforms-mumbai",
+      "all_source_urls": [
+        "https://www.instahyre.com/job-499763-llm-finetuning-expert-at-vartis-platforms-mumbai",
+        "https://www.instahyre.com/job-499763-llm-finetuning-expert-at-vartis-platforms-mumbai"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.738002+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.738002+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Instahyre on 2026-12-01"
+    },
+    "assetpro::&,customer,excellence,head,operational,success::india_other": {
+      "canonical_job_key": "assetpro::&,customer,excellence,head,operational,success::india_other",
+      "company": "AssetPro",
+      "job_title": "Head Customer Success & Operational Excellence",
+      "location": "Work From Home",
+      "work_arrangement": "Remote within India",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://www.instahyre.com/job-511793-head-customer-success-operational-excellence-at-assetpro-work-from-home",
+      "all_source_urls": [
+        "https://www.instahyre.com/job-511793-head-customer-success-operational-excellence-at-assetpro-work-from-home",
+        "https://www.instahyre.com/job-511793-head-customer-success-operational-excellence-at-assetpro-work-from-home"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.738406+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.738406+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Instahyre on 2026-12-01"
+    },
+    "stockx::development,engineer,software,test::blr": {
+      "canonical_job_key": "stockx::development,engineer,software,test::blr",
+      "company": "StockX",
+      "job_title": "Software Development Engineer in Test",
+      "location": "Bangalore",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://www.instahyre.com/job-404713-software-development-engineer-in-test-at-stockx-bangalore",
+      "all_source_urls": [
+        "https://www.instahyre.com/job-404713-software-development-engineer-in-test-at-stockx-bangalore",
+        "https://www.instahyre.com/job-404713-software-development-engineer-in-test-at-stockx-bangalore"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.738814+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.738814+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Instahyre on 2026-12-01"
+    },
+    "deltatre::engineer,native,react,software::india_other": {
+      "canonical_job_key": "deltatre::engineer,native,react,software::india_other",
+      "company": "Deltatre",
+      "job_title": "Senior Software Engineer - React Native",
+      "location": "Mumbai",
+      "work_arrangement": "Onsite (Mumbai)",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://www.instahyre.com/job-447454-senior-software-engineer-react-native-at-deltatre-mumbai",
+      "all_source_urls": [
+        "https://www.instahyre.com/job-447454-senior-software-engineer-react-native-at-deltatre-mumbai",
+        "https://www.instahyre.com/job-447454-senior-software-engineer-react-native-at-deltatre-mumbai"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.739314+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.739314+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Instahyre on 2026-12-01"
+    },
+    "meshsecurity::architect,technical::india_other": {
+      "canonical_job_key": "meshsecurity::architect,technical::india_other",
+      "company": "Mesh Security",
+      "job_title": "Senior Technical Architect",
+      "location": "Pune",
+      "work_arrangement": "Onsite (Pune)",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://www.instahyre.com/job-511806-senior-technical-architect-at-mesh-security-pune",
+      "all_source_urls": [
+        "https://www.instahyre.com/job-511806-senior-technical-architect-at-mesh-security-pune",
+        "https://www.instahyre.com/job-511806-senior-technical-architect-at-mesh-security-pune"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.739703+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.739703+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Instahyre on 2026-12-01"
+    },
+    "labelblind::developer,full,stack::india_other": {
+      "canonical_job_key": "labelblind::developer,full,stack::india_other",
+      "company": "LabelBlind",
+      "job_title": "Full Stack Developer",
+      "location": "Mumbai,Navi Mumbai",
+      "work_arrangement": "Onsite (Mumbai,Navi Mumbai)",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://www.instahyre.com/job-478425-full-stack-developer-at-labelblind-mumbai-navi-mumbai",
+      "all_source_urls": [
+        "https://www.instahyre.com/job-478425-full-stack-developer-at-labelblind-mumbai-navi-mumbai",
+        "https://www.instahyre.com/job-478425-full-stack-developer-at-labelblind-mumbai-navi-mumbai"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.740500+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.740500+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Instahyre on 2026-12-01"
+    },
+    "rapidfort::engineer,operations,platform::blr": {
+      "canonical_job_key": "rapidfort::engineer,operations,platform::blr",
+      "company": "RapidFort",
+      "job_title": "Platform Operations Engineer",
+      "location": "Bangalore",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://www.instahyre.com/job-443717-platform-operations-engineer-at-rapidfort-bangalore",
+      "all_source_urls": [
+        "https://www.instahyre.com/job-443717-platform-operations-engineer-at-rapidfort-bangalore",
+        "https://www.instahyre.com/job-443717-platform-operations-engineer-at-rapidfort-bangalore"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.741031+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.741031+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Instahyre on 2026-12-01"
+    },
+    "optifye::engineer,founding,product::india_other": {
+      "canonical_job_key": "optifye::engineer,founding,product::india_other",
+      "company": "Optifye",
+      "job_title": "Founding Product Engineer",
+      "location": "Gurgaon",
+      "work_arrangement": "Onsite (Gurgaon)",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://www.instahyre.com/job-482562-founding-product-engineer-at-optifye-gurgaon",
+      "all_source_urls": [
+        "https://www.instahyre.com/job-482562-founding-product-engineer-at-optifye-gurgaon",
+        "https://www.instahyre.com/job-482562-founding-product-engineer-at-optifye-gurgaon"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.741427+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.741427+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Instahyre on 2026-12-01"
+    },
+    "idfcfirstbank::data,scientist::india_other": {
+      "canonical_job_key": "idfcfirstbank::data,scientist::india_other",
+      "company": "IDFC FIRST Bank",
+      "job_title": "Data Scientist",
+      "location": "Mumbai",
+      "work_arrangement": "Onsite (Mumbai)",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://www.instahyre.com/job-499967-data-scientist-at-idfc-first-bank-mumbai",
+      "all_source_urls": [
+        "https://www.instahyre.com/job-499967-data-scientist-at-idfc-first-bank-mumbai",
+        "https://www.instahyre.com/job-499967-data-scientist-at-idfc-first-bank-mumbai"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.741852+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.741852+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Instahyre on 2026-12-01"
+    },
+    "esper::engineer,software::blr": {
+      "canonical_job_key": "esper::engineer,software::blr",
+      "company": "Esper",
+      "job_title": "Senior Software Engineer",
+      "location": "Bangalore",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://www.instahyre.com/job-511840-senior-software-engineer-at-esper-bangalore",
+      "all_source_urls": [
+        "https://www.instahyre.com/job-511840-senior-software-engineer-at-esper-bangalore",
+        "https://www.instahyre.com/job-511840-senior-software-engineer-at-esper-bangalore"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.742352+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.742352+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Instahyre on 2026-12-01"
+    },
+    "differentai::backend,engineer::blr": {
+      "canonical_job_key": "differentai::backend,engineer::blr",
+      "company": "Different AI",
+      "job_title": "Senior Backend Engineer",
+      "location": "Bangalore",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://www.instahyre.com/job-406401-senior-backend-engineer-at-different-ai-bangalore",
+      "all_source_urls": [
+        "https://www.instahyre.com/job-406401-senior-backend-engineer-at-different-ai-bangalore",
+        "https://www.instahyre.com/job-406401-senior-backend-engineer-at-different-ai-bangalore"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.742737+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.742737+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Instahyre on 2026-12-01"
+    },
+    "wonderful::chief,officer::blr": {
+      "canonical_job_key": "wonderful::chief,officer::blr",
+      "company": "Wonderful",
+      "job_title": "Chief Technology Officer",
+      "location": "Bangalore",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://www.instahyre.com/job-445265-chief-technology-officer-at-wonderful-bangalore",
+      "all_source_urls": [
+        "https://www.instahyre.com/job-445265-chief-technology-officer-at-wonderful-bangalore",
+        "https://www.instahyre.com/job-445265-chief-technology-officer-at-wonderful-bangalore"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.743366+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.743366+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Instahyre on 2026-12-01"
+    },
+    "gokiwi::developer,ios::blr": {
+      "canonical_job_key": "gokiwi::developer,ios::blr",
+      "company": "GoKiwi",
+      "job_title": "iOS Developer",
+      "location": "Bangalore",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://www.instahyre.com/job-509273-ios-developer-at-gokiwi-bangalore",
+      "all_source_urls": [
+        "https://www.instahyre.com/job-509273-ios-developer-at-gokiwi-bangalore",
+        "https://www.instahyre.com/job-509273-ios-developer-at-gokiwi-bangalore"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.743763+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.743763+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Instahyre on 2026-12-01"
+    },
+    "roku::engineering,manager,software::blr": {
+      "canonical_job_key": "roku::engineering,manager,software::blr",
+      "company": "Roku",
+      "job_title": "Sr. Manager - Software Engineering",
+      "location": "Bangalore",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://www.instahyre.com/job-447488-sr-manager-software-engineering-at-roku-bangalore",
+      "all_source_urls": [
+        "https://www.instahyre.com/job-447488-sr-manager-software-engineering-at-roku-bangalore",
+        "https://www.instahyre.com/job-447488-sr-manager-software-engineering-at-roku-bangalore"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.744459+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.744459+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Instahyre on 2026-12-01"
+    },
+    "canonical::engineer,flutter,js,ts,web::india_other": {
+      "canonical_job_key": "canonical::engineer,flutter,js,ts,web::india_other",
+      "company": "Canonical",
+      "job_title": "Web Engineer - JS, TS, Flutter",
+      "location": "Anywhere",
+      "work_arrangement": "Remote (India Eligible)",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://jobicy.com/jobs/165135-web-engineer-js-ts-flutter",
+      "all_source_urls": [
+        "https://jobicy.com/jobs/165135-web-engineer-js-ts-flutter",
+        "https://jobicy.com/jobs/165135-web-engineer-js-ts-flutter"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.745232+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.745232+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Jobicy on 2026-12-01"
+    },
+    "supabase::compute,engineer,functions,software::india_other": {
+      "canonical_job_key": "supabase::compute,engineer,functions,software::india_other",
+      "company": "Supabase",
+      "job_title": "Software Engineer - Functions (Compute)",
+      "location": "Anywhere",
+      "work_arrangement": "Remote (India Eligible)",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://jobicy.com/jobs/165134-software-engineer-functions-compute",
+      "all_source_urls": [
+        "https://jobicy.com/jobs/165134-software-engineer-functions-compute",
+        "https://jobicy.com/jobs/165134-software-engineer-functions-compute"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.745773+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.745773+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Jobicy on 2026-12-01"
+    },
+    "maesn::&,backend,engineer,platform,reliability::india_other": {
+      "canonical_job_key": "maesn::&,backend,engineer,platform,reliability::india_other",
+      "company": "Maesn",
+      "job_title": "Senior Backend Engineer – Platform & Reliability",
+      "location": "Berlin (Remote)",
+      "work_arrangement": "Remote (India Eligible)",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://www.arbeitnow.com/jobs/companies/maesn/senior-backend-engineer-platform-reliability-berlin-285741",
+      "all_source_urls": [
+        "https://www.arbeitnow.com/jobs/companies/maesn/senior-backend-engineer-platform-reliability-berlin-285741",
+        "https://www.arbeitnow.com/jobs/companies/maesn/senior-backend-engineer-platform-reliability-berlin-285741"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.746600+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.746600+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Arbeitnow on 2026-12-01"
+    },
+    "fairstonebankn::sre::india_other": {
+      "canonical_job_key": "fairstonebankn::sre::india_other",
+      "company": "Fairstone Bank, N.A.",
+      "job_title": "Senior SRE",
+      "location": "Remote (US) or Wilmington, DE",
+      "work_arrangement": "Remote",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://fairstonebank.us/en/careers/devops-sre.html",
+      "all_source_urls": [
+        "https://fairstonebank.us/en/careers/devops-sre.html",
+        "https://fairstonebank.us/en/careers/devops-sre.html"
+      ],
+      "first_discovered_at": "2026-12-01T20:00:34.749733+00:00",
+      "original_posting_date": "2026-12-01",
+      "last_verified_at": "2026-12-01T20:00:34.749733+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Hacker News (Who is Hiring) on 2026-12-01"
     }
   }
 }
