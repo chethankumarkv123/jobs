@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-05T11:15:42.178312+00:00",
-  "total_tracked": 1637,
+  "last_updated": "2026-12-06T11:00:29.025936+00:00",
+  "total_tracked": 1660,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2026-12-05T11:15:39.756726+00:00",
+      "last_seen": "2026-12-06T11:00:17.129188+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -22324,7 +22324,7 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-04T03:38:35.968838+00:00",
-      "last_seen": "2026-12-05T11:15:36.984976+00:00",
+      "last_seen": "2026-12-06T11:00:18.699953+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "43d93a3ef29207eb": {
@@ -22493,7 +22493,7 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-04T03:38:35.470491+00:00",
-      "last_seen": "2026-12-05T11:15:36.752447+00:00",
+      "last_seen": "2026-12-06T11:00:11.738761+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "b63f6e31f3757de6": {
@@ -22676,7 +22676,8 @@
       "recommendation": "APPLY",
       "application_status": "NEW",
       "first_seen": "2026-12-05T11:15:36.982808+00:00",
-      "last_seen": "2026-12-05T11:15:36.982813+00:00"
+      "last_seen": "2026-12-06T11:00:18.697180+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "aaec6cbeb441441a": {
       "id": "aaec6cbeb441441a",
@@ -22844,7 +22845,8 @@
       "recommendation": "SKIP",
       "application_status": "NEW",
       "first_seen": "2026-12-05T11:15:36.751884+00:00",
-      "last_seen": "2026-12-05T11:15:36.751894+00:00"
+      "last_seen": "2026-12-06T11:00:11.739215+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "8a20e3801fd28950": {
       "id": "8a20e3801fd28950",
@@ -22858,7 +22860,8 @@
       "recommendation": "SKIP",
       "application_status": "NEW",
       "first_seen": "2026-12-05T11:15:36.751985+00:00",
-      "last_seen": "2026-12-05T11:15:36.751987+00:00"
+      "last_seen": "2026-12-06T11:00:11.739313+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "2e2dbda063b1cf0d": {
       "id": "2e2dbda063b1cf0d",
@@ -22872,7 +22875,8 @@
       "recommendation": "SKIP",
       "application_status": "NEW",
       "first_seen": "2026-12-05T11:15:36.752007+00:00",
-      "last_seen": "2026-12-05T11:15:36.752008+00:00"
+      "last_seen": "2026-12-06T11:00:11.739342+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "0815aa1d65eca4c9": {
       "id": "0815aa1d65eca4c9",
@@ -22886,7 +22890,8 @@
       "recommendation": "SKIP",
       "application_status": "NEW",
       "first_seen": "2026-12-05T11:15:36.752029+00:00",
-      "last_seen": "2026-12-05T11:15:36.752031+00:00"
+      "last_seen": "2026-12-06T11:00:11.738967+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "c10e059698188b4e": {
       "id": "c10e059698188b4e",
@@ -22900,7 +22905,8 @@
       "recommendation": "SKIP",
       "application_status": "NEW",
       "first_seen": "2026-12-05T11:15:36.752071+00:00",
-      "last_seen": "2026-12-05T11:15:36.752073+00:00"
+      "last_seen": "2026-12-06T11:00:11.739369+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "1737160a0bf1be4d": {
       "id": "1737160a0bf1be4d",
@@ -22914,7 +22920,8 @@
       "recommendation": "SKIP",
       "application_status": "NEW",
       "first_seen": "2026-12-05T11:15:36.752093+00:00",
-      "last_seen": "2026-12-05T11:15:36.752094+00:00"
+      "last_seen": "2026-12-06T11:00:11.739399+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "d2d41c3546a5836f": {
       "id": "d2d41c3546a5836f",
@@ -22928,7 +22935,8 @@
       "recommendation": "SKIP",
       "application_status": "NEW",
       "first_seen": "2026-12-05T11:15:36.752203+00:00",
-      "last_seen": "2026-12-05T11:15:36.752205+00:00"
+      "last_seen": "2026-12-06T11:00:11.739494+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "9143c7456af7e774": {
       "id": "9143c7456af7e774",
@@ -23069,6 +23077,328 @@
       "application_status": "NEW",
       "first_seen": "2026-12-05T11:15:36.752654+00:00",
       "last_seen": "2026-12-05T11:15:36.752655+00:00"
+    },
+    "df29367cc3374abd": {
+      "id": "df29367cc3374abd",
+      "canonical_job_key": "keepersecurity::devops,engineer,fedramp,high,il5::india_other",
+      "title": "Senior DevOps Engineer (IL5 / FedRAMP High)",
+      "company": "Keeper Security",
+      "location": "Worldwide Remote",
+      "source_name": "WeWorkRemotely",
+      "official_application_url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-il5-fedramp-high",
+      "score": 61.0,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:13.196537+00:00",
+      "last_seen": "2026-12-06T11:00:13.196546+00:00"
+    },
+    "66d8c624d2739894": {
+      "id": "66d8c624d2739894",
+      "canonical_job_key": "keepersecurity::devops,emea,engineer::india_other",
+      "title": "Senior DevOps Engineer, EMEA",
+      "company": "Keeper Security",
+      "location": "Worldwide Remote",
+      "source_name": "WeWorkRemotely",
+      "official_application_url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-emea",
+      "score": 60.0,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:13.203416+00:00",
+      "last_seen": "2026-12-06T11:00:13.203425+00:00"
+    },
+    "6130869613996be0": {
+      "id": "6130869613996be0",
+      "canonical_job_key": "keepersecurity::demo,engineer,platform::india_other",
+      "title": "Senior Demo Platform Engineer",
+      "company": "Keeper Security",
+      "location": "Worldwide Remote",
+      "source_name": "WeWorkRemotely",
+      "official_application_url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-demo-platform-engineer",
+      "score": 51.0,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:13.209779+00:00",
+      "last_seen": "2026-12-06T11:00:13.209789+00:00"
+    },
+    "e9c8eee7198621e8": {
+      "id": "e9c8eee7198621e8",
+      "canonical_job_key": "jibblegroup::devops,engineer,reliability,site::india_other",
+      "title": "Site Reliability Engineer (DevOps)",
+      "company": "Jibble Group",
+      "location": "Worldwide Remote",
+      "source_name": "WeWorkRemotely",
+      "official_application_url": "https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops",
+      "score": 68.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:13.212863+00:00",
+      "last_seen": "2026-12-06T11:00:13.212870+00:00"
+    },
+    "49b7531c78fabd95": {
+      "id": "49b7531c78fabd95",
+      "canonical_job_key": "kaleidofin::data,scientist::blr",
+      "title": "Senior Data Scientist",
+      "company": "Kaleidofin",
+      "location": "Bangalore,Chennai",
+      "source_name": "Instahyre",
+      "official_application_url": "https://www.instahyre.com/job-424232-senior-data-scientist-at-kaleidofin-bangalore-chennai",
+      "score": 39.5,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:11.738320+00:00",
+      "last_seen": "2026-12-06T11:00:11.738330+00:00"
+    },
+    "422268838a17d4f9": {
+      "id": "422268838a17d4f9",
+      "canonical_job_key": "physarum::engineer,platform::blr",
+      "title": "Platform Engineer",
+      "company": "Physarum",
+      "location": "Bangalore",
+      "source_name": "Instahyre",
+      "official_application_url": "https://www.instahyre.com/job-540588-platform-engineer-at-physarum-bangalore",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:11.738459+00:00",
+      "last_seen": "2026-12-06T11:00:11.738462+00:00"
+    },
+    "9d7420d788f29495": {
+      "id": "9d7420d788f29495",
+      "canonical_job_key": "ergobite::ai,architect,solution::india_other",
+      "title": "AI Solution Architect",
+      "company": "Ergobite",
+      "location": "Pune",
+      "source_name": "Instahyre",
+      "official_application_url": "https://www.instahyre.com/job-517833-ai-solution-architect-at-ergobite-pune",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:11.738651+00:00",
+      "last_seen": "2026-12-06T11:00:11.738654+00:00"
+    },
+    "68684ef5cbeee689": {
+      "id": "68684ef5cbeee689",
+      "canonical_job_key": "ergobite::manager,project::india_other",
+      "title": "Project Manager",
+      "company": "Ergobite",
+      "location": "Pune",
+      "source_name": "Instahyre",
+      "official_application_url": "https://www.instahyre.com/job-517844-project-manager-at-ergobite-pune",
+      "score": 32.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:11.738685+00:00",
+      "last_seen": "2026-12-06T11:00:11.738688+00:00"
+    },
+    "395c9c1faf0cce31": {
+      "id": "395c9c1faf0cce31",
+      "canonical_job_key": "truva::analyst,valuations::india_other",
+      "title": "Valuations Analyst",
+      "company": "Truva",
+      "location": "Mumbai",
+      "source_name": "Instahyre",
+      "official_application_url": "https://www.instahyre.com/job-429154-valuations-analyst-at-truva-mumbai",
+      "score": 39.5,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:11.738826+00:00",
+      "last_seen": "2026-12-06T11:00:11.738830+00:00"
+    },
+    "b4dae90bb889375f": {
+      "id": "b4dae90bb889375f",
+      "canonical_job_key": "adityabirlagroup::2,frontend,sde::blr",
+      "title": "SDE - 2 (Frontend)",
+      "company": "Aditya Birla Group",
+      "location": "Bangalore",
+      "source_name": "Instahyre",
+      "official_application_url": "https://www.instahyre.com/job-441603-sde-2-frontend-at-aditya-birla-group-bangalore",
+      "score": 32.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:11.738929+00:00",
+      "last_seen": "2026-12-06T11:00:11.738932+00:00"
+    },
+    "b2215dc988445025": {
+      "id": "b2215dc988445025",
+      "canonical_job_key": "duckcreek::devops,engineer,i::blr",
+      "title": "Devops Engineer I",
+      "company": "Duck Creek Technologies",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-i-at-duck-creek-technologies-4464209096",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:11.570079+00:00",
+      "last_seen": "2026-12-06T11:00:11.570081+00:00"
+    },
+    "07d06a2e08a94df9": {
+      "id": "07d06a2e08a94df9",
+      "canonical_job_key": "scoutit::devops,engineer::blr",
+      "title": "DevOps Engineer",
+      "company": "Scoutit",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-at-scoutit-4497776815",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:11.570206+00:00",
+      "last_seen": "2026-12-06T11:00:11.570209+00:00"
+    },
+    "08ffbea673e56ad3": {
+      "id": "08ffbea673e56ad3",
+      "canonical_job_key": "netapp::devops,engineer::blr",
+      "title": "Senior DevOps Engineer",
+      "company": "NetApp",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-netapp-4496168543",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:12.540032+00:00",
+      "last_seen": "2026-12-06T11:00:12.540034+00:00"
+    },
+    "0e5ddd1f667708ec": {
+      "id": "0e5ddd1f667708ec",
+      "canonical_job_key": "duckcreek::devops,engineer,i::india_other",
+      "title": "Devops Engineer I",
+      "company": "Duck Creek Technologies",
+      "location": "Mumbai Metropolitan Region",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-i-at-duck-creek-technologies-4464205190",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:13.036200+00:00",
+      "last_seen": "2026-12-06T11:00:13.036203+00:00"
+    },
+    "3a1f3c0e9b5113a6": {
+      "id": "3a1f3c0e9b5113a6",
+      "canonical_job_key": "ibm::cloud,infrastructure,platforms,specialist::blr",
+      "title": "Infrastructure Specialist-Cloud Platforms",
+      "company": "IBM",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/infrastructure-specialist-cloud-platforms-at-ibm-4488507564",
+      "score": 44.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:13.545784+00:00",
+      "last_seen": "2026-12-06T11:00:13.545787+00:00"
+    },
+    "8d07c7a53aa972ea": {
+      "id": "8d07c7a53aa972ea",
+      "canonical_job_key": "crif::engineer,system::india_other",
+      "title": "System Engineer",
+      "company": "CRIF",
+      "location": "Pune Division, Maharashtra, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/system-engineer-at-crif-4498922012",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:13.996633+00:00",
+      "last_seen": "2026-12-06T11:00:13.996643+00:00"
+    },
+    "25fdef5bdbc0444c": {
+      "id": "25fdef5bdbc0444c",
+      "canonical_job_key": "macquariegroup::devops,engineer,|::india_other",
+      "title": "Senior Associate | DevOps Engineer",
+      "company": "Macquarie Group",
+      "location": "Gurugram, Haryana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-associate-devops-engineer-at-macquarie-group-4495473936",
+      "score": 47.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:13.996885+00:00",
+      "last_seen": "2026-12-06T11:00:13.996887+00:00"
+    },
+    "306557d6c0a4d176": {
+      "id": "306557d6c0a4d176",
+      "canonical_job_key": "siterecon::2,devops,engineer,sde::india_other",
+      "title": "Devops Engineer  - SDE-2",
+      "company": "SiteRecon",
+      "location": "Noida, Uttar Pradesh, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-sde-2-at-siterecon-4498901484",
+      "score": 47.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:13.997058+00:00",
+      "last_seen": "2026-12-06T11:00:13.997061+00:00"
+    },
+    "8961ff47d0519267": {
+      "id": "8961ff47d0519267",
+      "canonical_job_key": "infosys::engineer,qlty,reliability,site::blr",
+      "title": "Site Reliability Engineer - QLTY",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-qlty-at-infosys-4472858336",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:14.563237+00:00",
+      "last_seen": "2026-12-06T11:00:14.563239+00:00"
+    },
+    "8412b388b66a7e1a": {
+      "id": "8412b388b66a7e1a",
+      "canonical_job_key": "lseg::devops,engineer,reliability,site::india_other",
+      "title": "Site Reliability Engineer / DevOps Engineer",
+      "company": "LSEG",
+      "location": "Hyderabad, Telangana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-devops-engineer-at-lseg-4454244875",
+      "score": 54.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:14.954644+00:00",
+      "last_seen": "2026-12-06T11:00:14.954647+00:00"
+    },
+    "77e67edf1f712d24": {
+      "id": "77e67edf1f712d24",
+      "canonical_job_key": "cisco::4,8,cloud,crds,engineer,golang,infrastructure,kafka,kubernetes,operators,python,software,to,years::blr",
+      "title": "Software Engineer - Golang/Python, Kubernetes, Kubernetes Operators, CRDs, Kafka, cloud infrastructure - 4 to 8 years",
+      "company": "Cisco",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/software-engineer-golang-python-kubernetes-kubernetes-operators-crds-kafka-cloud-infrastructure-4-to-8-years-at-cisco-4498945679",
+      "score": 59.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:15.506970+00:00",
+      "last_seen": "2026-12-06T11:00:15.506979+00:00"
+    },
+    "aeccd2859b1ba3d2": {
+      "id": "aeccd2859b1ba3d2",
+      "canonical_job_key": "cisco::engineer,software::blr",
+      "title": "Software Engineer",
+      "company": "Cisco",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/software-engineer-at-cisco-4498942933",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:15.507131+00:00",
+      "last_seen": "2026-12-06T11:00:15.507134+00:00"
+    },
+    "72226ce52f4c1949": {
+      "id": "72226ce52f4c1949",
+      "canonical_job_key": "wipro::ai,engineer,l1,platform::blr",
+      "title": "AI PLATFORM ENGINEER L1",
+      "company": "Wipro",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/ai-platform-engineer-l1-at-wipro-4498941348",
+      "score": 40.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-06T11:00:15.507256+00:00",
+      "last_seen": "2026-12-06T11:00:15.507258+00:00"
     }
   }
 }
