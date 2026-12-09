@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generated_at_ist": "2026-12-08 19:14:03 IST",
+    "generated_at_ist": "2026-12-09 21:07:09 IST",
     "candidate_profile": "Azure Cloud Engineer (4+ yrs total IT experience, LTIMindtree)",
-    "total_jobs_evaluated": 20,
+    "total_jobs_evaluated": 25,
     "new_confirmed_openings": 6,
-    "needs_review_count": 14,
+    "needs_review_count": 19,
     "already_applied_count": 0,
     "previously_reviewed_count": 1,
     "official_career_page_share_confirmed": "0.0% (Target >= 70%)",
@@ -12,50 +12,51 @@
   },
   "jobs": [
     {
-      "company": "Capslock Marketplaces",
-      "job_title": "Platform Engineer",
+      "company": "Matters",
+      "job_title": "Senior DevOps Engineer",
       "location": "Bangalore",
       "work_arrangement": "Hybrid Bengaluru",
       "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-08",
-      "last_verification_timestamp": "2026-12-08 13:43:49 UTC",
+      "original_posting_date": "2026-12-09",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [
         "Azure",
         "Kubernetes",
         "Terraform",
+        "CI/CD",
         "Docker"
       ],
       "missing_mandatory_skills": [
         "Linux",
         "Ansible",
-        "CI/CD",
-        "Monitoring"
+        "Monitoring",
+        "Security/Hardening"
       ],
-      "estimated_profile_match_score": 54.0,
+      "estimated_profile_match_score": 57.5,
       "score_reasons": [
-        "Core Tech: Matched 4/10 skill domains (Azure, Kubernetes, Terraform, Docker)",
+        "Core Tech: Matched 5/10 skill domains (Azure, Kubernetes, Terraform, CI/CD)",
         "Duties: Aligned on Provisioning & IaC, Automation",
         "Experience: Unspecified in posting (Startup flexible)",
         "Location Fit: BENGALURU (10.0/10 pts)"
       ],
       "recommendation": "APPLY",
-      "reason_for_recommendation": "Strong technical fit (54.0%), verified tech opening on Instahyre startup portal, direct application route",
-      "source_url": "https://www.instahyre.com/job-540568-platform-engineer-at-capslock-marketplaces-bangalore",
-      "official_application_url": "https://www.instahyre.com/job-540568-platform-engineer-at-capslock-marketplaces-bangalore",
-      "canonical_job_key": "capslockmarketplaces::engineer,platform::blr",
+      "reason_for_recommendation": "Strong technical fit (57.5%), verified tech opening on Instahyre startup portal, direct application route",
+      "source_url": "https://www.instahyre.com/job-477005-senior-devops-engineer-at-matters-bangalore",
+      "official_application_url": "https://www.instahyre.com/job-477005-senior-devops-engineer-at-matters-bangalore",
+      "canonical_job_key": "matters::devops,engineer::blr",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
     {
-      "company": "EY",
-      "job_title": "Senior Azure DevOps Engineer",
-      "location": "Bengaluru, Karnataka, India",
+      "company": "PwC Acceleration Center India",
+      "job_title": "Devops Engineers - AWS / Azure - Senior Associate",
+      "location": "Bengaluru East, Karnataka, India",
       "work_arrangement": "Hybrid Bengaluru",
       "location_priority": "bengaluru",
       "original_posting_date": "2026-12-08",
-      "last_verification_timestamp": "2026-12-08 13:43:49 UTC",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [
@@ -78,200 +79,93 @@
       ],
       "recommendation": "APPLY",
       "reason_for_recommendation": "Strong technical fit (50.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
-      "source_url": "https://in.linkedin.com/jobs/view/senior-azure-devops-engineer-at-ey-4499489876",
-      "official_application_url": "https://in.linkedin.com/jobs/view/senior-azure-devops-engineer-at-ey-4499489876",
-      "canonical_job_key": "ey::azure,devops,engineer::blr",
+      "source_url": "https://in.linkedin.com/jobs/view/devops-engineers-aws-azure-senior-associate-at-pwc-acceleration-center-india-4473626683",
+      "official_application_url": "https://in.linkedin.com/jobs/view/devops-engineers-aws-azure-senior-associate-at-pwc-acceleration-center-india-4473626683",
+      "canonical_job_key": "pwcaccelerationcenterindia::aws,azure,devops,engineers::blr",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
     {
-      "company": "Albertsons Companies India",
-      "job_title": "Advanced Engineer DevOps [T500-31374]",
-      "location": "Bengaluru, Karnataka, India",
-      "work_arrangement": "Hybrid Bengaluru",
-      "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-08",
-      "last_verification_timestamp": "2026-12-08 13:43:51 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
-      "relevant_technical_skills": [
-        "CI/CD",
-        "Docker"
-      ],
-      "missing_mandatory_skills": [
-        "Azure",
-        "Kubernetes",
-        "Linux",
-        "Terraform"
-      ],
-      "estimated_profile_match_score": 47.0,
-      "score_reasons": [
-        "Core Tech: Matched 2/10 skill domains (CI/CD, Docker)",
-        "Duties: Aligned on Provisioning & IaC, Automation",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: BENGALURU (10.0/10 pts)"
-      ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (47.0%) or location eligibility requires manual review",
-      "source_url": "https://in.linkedin.com/jobs/view/advanced-engineer-devops-t500-31374-at-albertsons-companies-india-4499856441",
-      "official_application_url": "https://in.linkedin.com/jobs/view/advanced-engineer-devops-t500-31374-at-albertsons-companies-india-4499856441",
-      "canonical_job_key": "albertsonscompaniesindia::31374,advanced,devops,engineer,t500::blr",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "Albertsons Companies India",
-      "job_title": "Senior Engineer DevOps [T500-31375]",
-      "location": "Bengaluru, Karnataka, India",
-      "work_arrangement": "Hybrid Bengaluru",
-      "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-08",
-      "last_verification_timestamp": "2026-12-08 13:43:51 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
-      "relevant_technical_skills": [
-        "CI/CD",
-        "Docker"
-      ],
-      "missing_mandatory_skills": [
-        "Azure",
-        "Kubernetes",
-        "Linux",
-        "Terraform"
-      ],
-      "estimated_profile_match_score": 47.0,
-      "score_reasons": [
-        "Core Tech: Matched 2/10 skill domains (CI/CD, Docker)",
-        "Duties: Aligned on Provisioning & IaC, Automation",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: BENGALURU (10.0/10 pts)"
-      ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (47.0%) or location eligibility requires manual review",
-      "source_url": "https://in.linkedin.com/jobs/view/senior-engineer-devops-t500-31375-at-albertsons-companies-india-4499860095",
-      "official_application_url": "https://in.linkedin.com/jobs/view/senior-engineer-devops-t500-31375-at-albertsons-companies-india-4499860095",
-      "canonical_job_key": "albertsonscompaniesindia::31375,devops,engineer,t500::blr",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "Wonderful",
-      "job_title": "Forward Deployed Engineer",
-      "location": "Bangalore,Mumbai",
-      "work_arrangement": "Hybrid Bengaluru",
-      "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-08",
-      "last_verification_timestamp": "2026-12-08 13:43:49 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
-      "relevant_technical_skills": [
-        "Azure",
-        "Scripting"
-      ],
-      "missing_mandatory_skills": [
-        "Kubernetes",
-        "Linux",
-        "Terraform",
-        "Ansible"
-      ],
-      "estimated_profile_match_score": 47.0,
-      "score_reasons": [
-        "Core Tech: Matched 2/10 skill domains (Azure, Scripting)",
-        "Duties: Aligned on Provisioning & IaC, Automation",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: BENGALURU (10.0/10 pts)"
-      ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (47.0%) or location eligibility requires manual review",
-      "source_url": "https://www.instahyre.com/job-499767-forward-deployed-engineer-at-wonderful-bangalore-mumbai",
-      "official_application_url": "https://www.instahyre.com/job-499767-forward-deployed-engineer-at-wonderful-bangalore-mumbai",
-      "canonical_job_key": "wonderful::deployed,engineer,forward::blr",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "Zepo",
-      "job_title": "Backend Engineer",
+      "company": "Humyn Labs",
+      "job_title": "Research Engineer - 3",
       "location": "Bangalore",
       "work_arrangement": "Hybrid Bengaluru",
       "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-08",
-      "last_verification_timestamp": "2026-12-08 13:43:49 UTC",
+      "original_posting_date": "2026-12-09",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [
-        "Azure",
         "Scripting"
       ],
       "missing_mandatory_skills": [
+        "Azure",
         "Kubernetes",
         "Linux",
-        "Terraform",
-        "Ansible"
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 47.5,
+      "score_reasons": [
+        "Core Tech: Matched 1/10 skill domains (Scripting)",
+        "Duties: Aligned on Provisioning & IaC, Incident Response & SRE, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: BENGALURU (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (47.5%) or location eligibility requires manual review",
+      "source_url": "https://www.instahyre.com/job-570783-research-engineer-3-at-humyn-labs-bangalore",
+      "official_application_url": "https://www.instahyre.com/job-570783-research-engineer-3-at-humyn-labs-bangalore",
+      "canonical_job_key": "humynlabs::3,engineer,research::blr",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Qure.ai",
+      "job_title": "Senior Backend Engineer - Python",
+      "location": "Bangalore",
+      "work_arrangement": "Hybrid Bengaluru",
+      "location_priority": "bengaluru",
+      "original_posting_date": "2026-12-09",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Docker",
+        "Scripting"
+      ],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
       ],
       "estimated_profile_match_score": 47.0,
       "score_reasons": [
-        "Core Tech: Matched 2/10 skill domains (Azure, Scripting)",
+        "Core Tech: Matched 2/10 skill domains (Docker, Scripting)",
         "Duties: Aligned on Provisioning & IaC, Automation",
         "Experience: Unspecified in posting (Startup flexible)",
         "Location Fit: BENGALURU (10.0/10 pts)"
       ],
       "recommendation": "REVIEW",
       "reason_for_recommendation": "Partial technical match (47.0%) or location eligibility requires manual review",
-      "source_url": "https://www.instahyre.com/job-509346-backend-engineer-at-zepo-2-bangalore",
-      "official_application_url": "https://www.instahyre.com/job-509346-backend-engineer-at-zepo-2-bangalore",
-      "canonical_job_key": "zepo::backend,engineer::blr",
+      "source_url": "https://www.instahyre.com/job-411732-senior-backend-engineer-python-at-qure-bangalore",
+      "official_application_url": "https://www.instahyre.com/job-411732-senior-backend-engineer-python-at-qure-bangalore",
+      "canonical_job_key": "qureai::backend,engineer,python::blr",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
     {
-      "company": "InOpTra Digital",
-      "job_title": "Senior Azure AKS Engineer",
-      "location": "Bengaluru, Karnataka, India",
+      "company": "SciFin",
+      "job_title": "Senior Backend Engineer",
+      "location": "Bangalore",
       "work_arrangement": "Hybrid Bengaluru",
       "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-08",
-      "last_verification_timestamp": "2026-12-08 13:43:49 UTC",
+      "original_posting_date": "2026-12-09",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [
-        "Azure",
-        "Kubernetes",
-        "Docker"
-      ],
-      "missing_mandatory_skills": [
-        "Linux",
-        "Terraform",
-        "Ansible",
-        "CI/CD"
-      ],
-      "estimated_profile_match_score": 46.5,
-      "score_reasons": [
-        "Core Tech: Matched 3/10 skill domains (Azure, Kubernetes, Docker)",
-        "Duties: Aligned on Provisioning & IaC",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: BENGALURU (10.0/10 pts)"
-      ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (46.5%) or location eligibility requires manual review",
-      "source_url": "https://in.linkedin.com/jobs/view/senior-azure-aks-engineer-at-inoptra-digital-4498660944",
-      "official_application_url": "https://in.linkedin.com/jobs/view/senior-azure-aks-engineer-at-inoptra-digital-4498660944",
-      "canonical_job_key": "inoptradigital::aks,azure,engineer::blr",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "PhonePe",
-      "job_title": "Software Engineer (2 to 4 Years) - SRE Tools",
-      "location": "Bengaluru, Karnataka, India",
-      "work_arrangement": "Hybrid Bengaluru",
-      "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-08",
-      "last_verification_timestamp": "2026-12-08 13:43:51 UTC",
-      "required_experience": "2-4 years",
-      "candidate_experience_fit": "Early Career Bracket (2-4 years)",
-      "relevant_technical_skills": [
-        "Monitoring"
+        "Scripting"
       ],
       "missing_mandatory_skills": [
         "Azure",
@@ -281,196 +175,162 @@
       ],
       "estimated_profile_match_score": 45.5,
       "score_reasons": [
-        "Core Tech: Matched 1/10 skill domains (Monitoring)",
-        "Duties: Aligned on Provisioning & IaC, Incident Response & SRE",
-        "Experience: Early Career Bracket (2-4 years)",
+        "Core Tech: Matched 1/10 skill domains (Scripting)",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
         "Location Fit: BENGALURU (10.0/10 pts)"
       ],
       "recommendation": "REVIEW",
       "reason_for_recommendation": "Partial technical match (45.5%) or location eligibility requires manual review",
-      "source_url": "https://in.linkedin.com/jobs/view/software-engineer-2-to-4-years-sre-tools-at-phonepe-4496886242",
-      "official_application_url": "https://in.linkedin.com/jobs/view/software-engineer-2-to-4-years-sre-tools-at-phonepe-4496886242",
-      "canonical_job_key": "phonepe::2,4,engineer,software,sre,to,tools,years::blr",
+      "source_url": "https://www.instahyre.com/job-570719-senior-backend-engineer-at-scifin-bangalore",
+      "official_application_url": "https://www.instahyre.com/job-570719-senior-backend-engineer-at-scifin-bangalore",
+      "canonical_job_key": "scifin::backend,engineer::blr",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
     {
-      "company": "Oolka",
-      "job_title": "Backend Engineer",
-      "location": "Bangalore",
-      "work_arrangement": "Hybrid Bengaluru",
-      "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-08",
-      "last_verification_timestamp": "2026-12-08 13:43:49 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
-      "relevant_technical_skills": [
-        "Scripting"
-      ],
-      "missing_mandatory_skills": [
-        "Azure",
-        "Kubernetes",
-        "Linux",
-        "Terraform"
-      ],
-      "estimated_profile_match_score": 43.5,
-      "score_reasons": [
-        "Core Tech: Matched 1/10 skill domains (Scripting)",
-        "Duties: Aligned on Provisioning & IaC, Automation",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: BENGALURU (10.0/10 pts)"
-      ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
-      "source_url": "https://www.instahyre.com/job-445087-backend-engineer-at-oolka-bangalore",
-      "official_application_url": "https://www.instahyre.com/job-445087-backend-engineer-at-oolka-bangalore",
-      "canonical_job_key": "oolka::backend,engineer::blr",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "D. E. Shaw",
-      "job_title": "Generative AI Engineer",
-      "location": "Bangalore,Gurgaon,Hyderabad",
-      "work_arrangement": "Hybrid Bengaluru",
-      "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-08",
-      "last_verification_timestamp": "2026-12-08 13:43:49 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
-      "relevant_technical_skills": [
-        "Scripting"
-      ],
-      "missing_mandatory_skills": [
-        "Azure",
-        "Kubernetes",
-        "Linux",
-        "Terraform"
-      ],
-      "estimated_profile_match_score": 43.5,
-      "score_reasons": [
-        "Core Tech: Matched 1/10 skill domains (Scripting)",
-        "Duties: Aligned on Provisioning & IaC, Automation",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: BENGALURU (10.0/10 pts)"
-      ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
-      "source_url": "https://www.instahyre.com/job-474583-generative-ai-engineer-at-d-e-bangalore-gurgaon-hyderabad",
-      "official_application_url": "https://www.instahyre.com/job-474583-generative-ai-engineer-at-d-e-bangalore-gurgaon-hyderabad",
-      "canonical_job_key": "deshaw::ai,engineer,generative::blr",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "Karbon Card",
-      "job_title": "Software Development Engineer II",
-      "location": "Bangalore",
-      "work_arrangement": "Hybrid Bengaluru",
-      "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-08",
-      "last_verification_timestamp": "2026-12-08 13:43:49 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
-      "relevant_technical_skills": [
-        "Scripting"
-      ],
-      "missing_mandatory_skills": [
-        "Azure",
-        "Kubernetes",
-        "Linux",
-        "Terraform"
-      ],
-      "estimated_profile_match_score": 43.5,
-      "score_reasons": [
-        "Core Tech: Matched 1/10 skill domains (Scripting)",
-        "Duties: Aligned on Provisioning & IaC, Automation",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: BENGALURU (10.0/10 pts)"
-      ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
-      "source_url": "https://www.instahyre.com/job-561839-software-development-engineer-ii-at-karbon-card-bangalore",
-      "official_application_url": "https://www.instahyre.com/job-561839-software-development-engineer-ii-at-karbon-card-bangalore",
-      "canonical_job_key": "karboncard::development,engineer,ii,software::blr",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "Certify",
+      "company": "Rippling",
       "job_title": "Senior Software Engineer",
       "location": "Bangalore",
       "work_arrangement": "Hybrid Bengaluru",
       "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-08",
-      "last_verification_timestamp": "2026-12-08 13:43:49 UTC",
+      "original_posting_date": "2026-12-09",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 45.0,
+      "score_reasons": [
+        "Core Tech: Matched 0/10 skill domains ()",
+        "Duties: Aligned on Provisioning & IaC, Hardening & Compliance",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: BENGALURU (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (45.0%) or location eligibility requires manual review",
+      "source_url": "https://www.instahyre.com/job-424076-senior-software-engineer-at-rippling-bangalore",
+      "official_application_url": "https://www.instahyre.com/job-424076-senior-software-engineer-at-rippling-bangalore",
+      "canonical_job_key": "rippling::engineer,software::blr",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "HDFC Credila Financial Services",
+      "job_title": "AI Engineer",
+      "location": "Bangalore",
+      "work_arrangement": "Hybrid Bengaluru",
+      "location_priority": "bengaluru",
+      "original_posting_date": "2026-12-09",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [
-        "Kubernetes",
-        "Docker"
+        "Scripting"
       ],
       "missing_mandatory_skills": [
         "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 43.5,
+      "score_reasons": [
+        "Core Tech: Matched 1/10 skill domains (Scripting)",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: BENGALURU (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
+      "source_url": "https://www.instahyre.com/job-570737-ai-engineer-at-hdfc-credila-financial-services-2-bangalore",
+      "official_application_url": "https://www.instahyre.com/job-570737-ai-engineer-at-hdfc-credila-financial-services-2-bangalore",
+      "canonical_job_key": "hdfccredilafinancial::ai,engineer::blr",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Lendingkart",
+      "job_title": "Data Engineer",
+      "location": "Bangalore",
+      "work_arrangement": "Hybrid Bengaluru",
+      "location_priority": "bengaluru",
+      "original_posting_date": "2026-12-09",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Scripting"
+      ],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 43.5,
+      "score_reasons": [
+        "Core Tech: Matched 1/10 skill domains (Scripting)",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: BENGALURU (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
+      "source_url": "https://www.instahyre.com/job-561798-data-engineer-at-lendingkart-bangalore",
+      "official_application_url": "https://www.instahyre.com/job-561798-data-engineer-at-lendingkart-bangalore",
+      "canonical_job_key": "lendingkart::data,engineer::blr",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Bayer",
+      "job_title": "Azure Integration Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "location_priority": "bengaluru",
+      "original_posting_date": "2026-12-09",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Azure",
+        "CI/CD"
+      ],
+      "missing_mandatory_skills": [
+        "Kubernetes",
         "Linux",
         "Terraform",
         "Ansible"
       ],
       "estimated_profile_match_score": 43.0,
       "score_reasons": [
-        "Core Tech: Matched 2/10 skill domains (Kubernetes, Docker)",
+        "Core Tech: Matched 2/10 skill domains (Azure, CI/CD)",
         "Duties: Aligned on Provisioning & IaC",
         "Experience: Unspecified in posting (Startup flexible)",
         "Location Fit: BENGALURU (10.0/10 pts)"
       ],
       "recommendation": "REVIEW",
       "reason_for_recommendation": "Partial technical match (43.0%) or location eligibility requires manual review",
-      "source_url": "https://www.instahyre.com/job-554253-senior-software-engineer-at-certify-bangalore",
-      "official_application_url": "https://www.instahyre.com/job-554253-senior-software-engineer-at-certify-bangalore",
-      "canonical_job_key": "certify::engineer,software::blr",
+      "source_url": "https://in.linkedin.com/jobs/view/azure-integration-engineer-at-bayer-4500218893",
+      "official_application_url": "https://in.linkedin.com/jobs/view/azure-integration-engineer-at-bayer-4500218893",
+      "canonical_job_key": "bayer::azure,engineer,integration::blr",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
     {
-      "company": "Cardinal Health",
-      "job_title": "Cloud Platforms Engineer",
-      "location": "Bengaluru East, Karnataka, India",
-      "work_arrangement": "Hybrid Bengaluru",
-      "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-07",
-      "last_verification_timestamp": "2026-12-08 13:43:50 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
-      "relevant_technical_skills": [],
-      "missing_mandatory_skills": [
-        "Azure",
-        "Kubernetes",
-        "Linux",
-        "Terraform"
-      ],
-      "estimated_profile_match_score": 40.0,
-      "score_reasons": [
-        "Core Tech: Matched 0/10 skill domains ()",
-        "Duties: Aligned on Provisioning & IaC, Automation",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: BENGALURU (10.0/10 pts)"
-      ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (40.0%) or location eligibility requires manual review",
-      "source_url": "https://in.linkedin.com/jobs/view/cloud-platforms-engineer-at-cardinal-health-4496481750",
-      "official_application_url": "https://in.linkedin.com/jobs/view/cloud-platforms-engineer-at-cardinal-health-4496481750",
-      "canonical_job_key": "cardinalhealth::cloud,engineer,platforms::blr",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "Takeda",
-      "job_title": "Platform Engineering Professional",
+      "company": "Empower India",
+      "job_title": "Senior Engineer Platform",
       "location": "Bengaluru, Karnataka, India",
       "work_arrangement": "Hybrid Bengaluru",
       "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-08",
-      "last_verification_timestamp": "2026-12-08 13:43:50 UTC",
+      "original_posting_date": "2026-12-09",
+      "last_verification_timestamp": "2026-12-09 15:37:04 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [],
@@ -489,56 +349,55 @@
       ],
       "recommendation": "REVIEW",
       "reason_for_recommendation": "Partial technical match (40.0%) or location eligibility requires manual review",
-      "source_url": "https://in.linkedin.com/jobs/view/platform-engineering-professional-at-takeda-4499815357",
-      "official_application_url": "https://in.linkedin.com/jobs/view/platform-engineering-professional-at-takeda-4499815357",
-      "canonical_job_key": "takeda::engineering,platform,professional::blr",
+      "source_url": "https://in.linkedin.com/jobs/view/senior-engineer-platform-at-empower-india-4495796358",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-engineer-platform-at-empower-india-4495796358",
+      "canonical_job_key": "empowerindia::engineer,platform::blr",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
     {
-      "company": "Programmers.io",
-      "job_title": "Multi-Cloud DevOps Administrator & Infrastructure Engineer",
-      "location": "Jaipur, Rajasthan, India",
-      "work_arrangement": "Onsite India",
+      "company": "AppGate Cybersecurity, Inc.",
+      "job_title": "Cloud DevOps Engineer",
+      "location": "Worldwide Remote",
+      "work_arrangement": "Remote (Worldwide / India Eligible)",
       "location_priority": "india_other",
-      "original_posting_date": "2026-12-07",
-      "last_verification_timestamp": "2026-12-08 13:43:51 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "original_posting_date": "Tue, 08 De",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
+      "required_experience": "4+ years",
+      "candidate_experience_fit": "Ideal Fit (4+ years vs candidate's 4.2 yrs total IT)",
       "relevant_technical_skills": [
-        "Linux",
         "CI/CD",
         "Docker"
       ],
       "missing_mandatory_skills": [
         "Azure",
         "Kubernetes",
-        "Terraform",
-        "Ansible"
+        "Linux",
+        "Terraform"
       ],
-      "estimated_profile_match_score": 54.5,
+      "estimated_profile_match_score": 56.0,
       "score_reasons": [
-        "Core Tech: Matched 3/10 skill domains (Linux, CI/CD, Docker)",
+        "Core Tech: Matched 2/10 skill domains (CI/CD, Docker)",
         "Duties: Aligned on Provisioning & IaC, Cloud Operations & Patching, Automation",
-        "Experience: Unspecified in posting (Startup flexible)",
+        "Experience: Ideal Fit (4+ years vs candidate's 4.2 yrs total IT)",
         "Location Fit: INDIA_OTHER (10.0/10 pts)"
       ],
       "recommendation": "APPLY",
-      "reason_for_recommendation": "Strong technical fit (54.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
-      "source_url": "https://in.linkedin.com/jobs/view/multi-cloud-devops-administrator-infrastructure-engineer-at-programmers-io-4496482046",
-      "official_application_url": "https://in.linkedin.com/jobs/view/multi-cloud-devops-administrator-infrastructure-engineer-at-programmers-io-4496482046",
-      "canonical_job_key": "programmersio::&,administrator,cloud,devops,engineer,infrastructure,multi::india_other",
+      "reason_for_recommendation": "Strong technical fit (56.0%), direct employer verified opening via WeWorkRemotely",
+      "source_url": "https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer",
+      "official_application_url": "https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer",
+      "canonical_job_key": "appgatecybersecurity::cloud,devops,engineer::india_other",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
     {
-      "company": "EY",
-      "job_title": "Senior Azure DevOps Engineer",
-      "location": "Kochi, Kerala, India",
+      "company": "NCR Atleos",
+      "job_title": "DevOps Engineer II",
+      "location": "Gurgaon, Haryana, India",
       "work_arrangement": "Onsite India",
       "location_priority": "india_other",
       "original_posting_date": "2026-12-08",
-      "last_verification_timestamp": "2026-12-08 13:43:49 UTC",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [
@@ -561,62 +420,233 @@
       ],
       "recommendation": "APPLY",
       "reason_for_recommendation": "Strong technical fit (50.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
-      "source_url": "https://in.linkedin.com/jobs/view/senior-azure-devops-engineer-at-ey-4499806433",
-      "official_application_url": "https://in.linkedin.com/jobs/view/senior-azure-devops-engineer-at-ey-4499806433",
-      "canonical_job_key": "ey::azure,devops,engineer::india_other",
+      "source_url": "https://in.linkedin.com/jobs/view/devops-engineer-ii-at-ncr-atleos-4490433562",
+      "official_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-ii-at-ncr-atleos-4490433562",
+      "canonical_job_key": "ncratleos::devops,engineer,ii::india_other",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
     {
-      "company": "Reveille Technologies,Inc",
-      "job_title": "STANDARD AZURE DEVOPS ENGINEER",
+      "company": "Birlasoft",
+      "job_title": "CI/CD -DevOPs Engineer",
+      "location": "Pune/Pimpri-Chinchwad Area",
+      "work_arrangement": "Remote",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-09",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Azure",
+        "CI/CD",
+        "Docker"
+      ],
+      "missing_mandatory_skills": [
+        "Kubernetes",
+        "Linux",
+        "Terraform",
+        "Ansible"
+      ],
+      "estimated_profile_match_score": 50.5,
+      "score_reasons": [
+        "Core Tech: Matched 3/10 skill domains (Azure, CI/CD, Docker)",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "APPLY",
+      "reason_for_recommendation": "Strong technical fit (50.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
+      "source_url": "https://in.linkedin.com/jobs/view/ci-cd-devops-engineer-at-birlasoft-4491153739",
+      "official_application_url": "https://in.linkedin.com/jobs/view/ci-cd-devops-engineer-at-birlasoft-4491153739",
+      "canonical_job_key": "birlasoft::cd,ci,devops,engineer::india_other",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Vriba Solutions",
+      "job_title": "DevOps Engineer",
+      "location": "Gurugram, Haryana, India",
+      "work_arrangement": "Onsite India",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-09",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Azure",
+        "CI/CD",
+        "Docker"
+      ],
+      "missing_mandatory_skills": [
+        "Kubernetes",
+        "Linux",
+        "Terraform",
+        "Ansible"
+      ],
+      "estimated_profile_match_score": 50.5,
+      "score_reasons": [
+        "Core Tech: Matched 3/10 skill domains (Azure, CI/CD, Docker)",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "APPLY",
+      "reason_for_recommendation": "Strong technical fit (50.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
+      "source_url": "https://in.linkedin.com/jobs/view/devops-engineer-at-vriba-solutions-4499363417",
+      "official_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-at-vriba-solutions-4499363417",
+      "canonical_job_key": "vriba::devops,engineer::india_other",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Sezzle",
+      "job_title": "Senior Software Engineer, Security Platform",
+      "location": "Worldwide Remote",
+      "work_arrangement": "Remote (Worldwide / India Eligible)",
+      "location_priority": "india_other",
+      "original_posting_date": "Wed, 09 De",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
+      "required_experience": "6+ years",
+      "candidate_experience_fit": "Acceptable Reach (6+ years - candidate has 4.2 yrs overall IT, Azure Engineer since 2024)",
+      "relevant_technical_skills": [
+        "Security/Hardening"
+      ],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 49.5,
+      "score_reasons": [
+        "Core Tech: Matched 1/10 skill domains (Security/Hardening)",
+        "Duties: Aligned on Provisioning & IaC, Hardening & Compliance, Automation",
+        "Experience: Acceptable Reach (6+ years - candidate has 4.2 yrs overall IT, Azure Engineer since 2024)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (49.5%) or location eligibility requires manual review",
+      "source_url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-security-platform",
+      "official_application_url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-security-platform",
+      "canonical_job_key": "sezzle::engineer,platform,security,software::india_other",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Zepto",
+      "job_title": "Backend Engineer",
+      "location": "Gurgaon",
+      "work_arrangement": "Onsite (Gurgaon)",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-09",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Azure",
+        "Scripting"
+      ],
+      "missing_mandatory_skills": [
+        "Kubernetes",
+        "Linux",
+        "Terraform",
+        "Ansible"
+      ],
+      "estimated_profile_match_score": 47.0,
+      "score_reasons": [
+        "Core Tech: Matched 2/10 skill domains (Azure, Scripting)",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (47.0%) or location eligibility requires manual review",
+      "source_url": "https://www.instahyre.com/job-570749-backend-engineer-at-zepto-gurgaon",
+      "official_application_url": "https://www.instahyre.com/job-570749-backend-engineer-at-zepto-gurgaon",
+      "canonical_job_key": "zepto::backend,engineer::india_other",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "NiCE",
+      "job_title": "Senior Cloud SRE, CX",
+      "location": "Pune City, Maharashtra, India",
+      "work_arrangement": "Onsite India",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-08",
+      "last_verification_timestamp": "2026-12-09 15:37:03 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Monitoring"
+      ],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 43.5,
+      "score_reasons": [
+        "Core Tech: Matched 1/10 skill domains (Monitoring)",
+        "Duties: Aligned on Provisioning & IaC, Incident Response & SRE",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/senior-cloud-sre-cx-at-nice-4497446942",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-cloud-sre-cx-at-nice-4497446942",
+      "canonical_job_key": "nice::cloud,cx,sre::india_other",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Deloitte",
+      "job_title": "APPLIED AI SRE ENGINEER II",
       "location": "Hyderabad, Telangana, India",
       "work_arrangement": "Onsite India",
       "location_priority": "india_other",
       "original_posting_date": "2026-12-08",
-      "last_verification_timestamp": "2026-12-08 13:43:50 UTC",
+      "last_verification_timestamp": "2026-12-09 15:37:03 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [
-        "Azure",
-        "CI/CD",
-        "Docker"
+        "Monitoring"
       ],
       "missing_mandatory_skills": [
+        "Azure",
         "Kubernetes",
         "Linux",
-        "Terraform",
-        "Ansible"
+        "Terraform"
       ],
-      "estimated_profile_match_score": 50.5,
+      "estimated_profile_match_score": 43.5,
       "score_reasons": [
-        "Core Tech: Matched 3/10 skill domains (Azure, CI/CD, Docker)",
-        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Core Tech: Matched 1/10 skill domains (Monitoring)",
+        "Duties: Aligned on Provisioning & IaC, Incident Response & SRE",
         "Experience: Unspecified in posting (Startup flexible)",
         "Location Fit: INDIA_OTHER (10.0/10 pts)"
       ],
-      "recommendation": "APPLY",
-      "reason_for_recommendation": "Strong technical fit (50.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
-      "source_url": "https://in.linkedin.com/jobs/view/standard-azure-devops-engineer-at-reveille-technologies-inc-4497407582",
-      "official_application_url": "https://in.linkedin.com/jobs/view/standard-azure-devops-engineer-at-reveille-technologies-inc-4497407582",
-      "canonical_job_key": "reveille::azure,devops,engineer,standard::india_other",
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/applied-ai-sre-engineer-ii-at-deloitte-4499010841",
+      "official_application_url": "https://in.linkedin.com/jobs/view/applied-ai-sre-engineer-ii-at-deloitte-4499010841",
+      "canonical_job_key": "deloitte::ai,applied,engineer,ii,sre::india_other",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
     {
-      "company": "Creospan Private Limited",
-      "job_title": "Gen AI Azure Devops Engineer",
-      "location": "Pune District, Maharashtra, India",
+      "company": "Wolters Kluwer",
+      "job_title": "Enterprise Cloud Software Engineer (Cloud Operations, AI Engineering, Azure/AWS)",
+      "location": "Chennai, Tamil Nadu, India",
       "work_arrangement": "Onsite India",
       "location_priority": "india_other",
       "original_posting_date": "2026-12-08",
-      "last_verification_timestamp": "2026-12-08 13:43:50 UTC",
+      "last_verification_timestamp": "2026-12-09 15:37:04 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [
-        "Azure",
-        "CI/CD",
-        "Docker"
+        "Azure"
       ],
       "missing_mandatory_skills": [
         "Kubernetes",
@@ -624,29 +654,29 @@
         "Terraform",
         "Ansible"
       ],
-      "estimated_profile_match_score": 50.5,
+      "estimated_profile_match_score": 43.5,
       "score_reasons": [
-        "Core Tech: Matched 3/10 skill domains (Azure, CI/CD, Docker)",
-        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Core Tech: Matched 1/10 skill domains (Azure)",
+        "Duties: Aligned on Provisioning & IaC, Cloud Operations & Patching",
         "Experience: Unspecified in posting (Startup flexible)",
         "Location Fit: INDIA_OTHER (10.0/10 pts)"
       ],
-      "recommendation": "APPLY",
-      "reason_for_recommendation": "Strong technical fit (50.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
-      "source_url": "https://in.linkedin.com/jobs/view/gen-ai-azure-devops-engineer-at-creospan-private-limited-4499849329",
-      "official_application_url": "https://in.linkedin.com/jobs/view/gen-ai-azure-devops-engineer-at-creospan-private-limited-4499849329",
-      "canonical_job_key": "creospanprivatelimited::ai,azure,devops,engineer,gen::india_other",
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/enterprise-cloud-software-engineer-cloud-operations-ai-engineering-azure-aws-at-wolters-kluwer-4490436056",
+      "official_application_url": "https://in.linkedin.com/jobs/view/enterprise-cloud-software-engineer-cloud-operations-ai-engineering-azure-aws-at-wolters-kluwer-4490436056",
+      "canonical_job_key": "wolterskluwer::ai,aws,azure,cloud,engineer,engineering,enterprise,operations,software::india_other",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
     {
-      "company": "ScaleOrange Technologies",
-      "job_title": "Solution Architect",
-      "location": "Mumbai",
-      "work_arrangement": "Onsite (Mumbai)",
+      "company": "Provilac Milk",
+      "job_title": "Senior Data & BI Engineer",
+      "location": "Mumbai,Pune",
+      "work_arrangement": "Onsite (Mumbai,Pune)",
       "location_priority": "india_other",
-      "original_posting_date": "2026-12-08",
-      "last_verification_timestamp": "2026-12-08 13:43:49 UTC",
+      "original_posting_date": "2026-12-09",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [
@@ -658,7 +688,7 @@
         "Linux",
         "Terraform"
       ],
-      "estimated_profile_match_score": 45.5,
+      "estimated_profile_match_score": 43.5,
       "score_reasons": [
         "Core Tech: Matched 1/10 skill domains (Scripting)",
         "Duties: Aligned on Provisioning & IaC, Automation",
@@ -666,21 +696,90 @@
         "Location Fit: INDIA_OTHER (10.0/10 pts)"
       ],
       "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (45.5%) or location eligibility requires manual review",
-      "source_url": "https://www.instahyre.com/job-447249-solution-architect-at-scaleorange-technologies-mumbai",
-      "official_application_url": "https://www.instahyre.com/job-447249-solution-architect-at-scaleorange-technologies-mumbai",
-      "canonical_job_key": "scaleorange::architect,solution::india_other",
+      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
+      "source_url": "https://www.instahyre.com/job-570784-senior-data-bi-engineer-at-provilac-milk-mumbai-pune",
+      "official_application_url": "https://www.instahyre.com/job-570784-senior-data-bi-engineer-at-provilac-milk-mumbai-pune",
+      "canonical_job_key": "provilacmilk::&,bi,data,engineer::india_other",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
     {
-      "company": "Zavo",
-      "job_title": "React.js Intern",
-      "location": "Bangalore",
-      "work_arrangement": "Hybrid Bengaluru",
-      "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-08",
-      "last_verification_timestamp": "2026-12-08 13:43:49 UTC",
+      "company": "TalentGro Global",
+      "job_title": "Senior Full Stack Developer (AI-first)",
+      "location": "Hybrid",
+      "work_arrangement": "Remote",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-09",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
+      "required_experience": "3+ years",
+      "candidate_experience_fit": "Strong Fit (3+ years vs candidate's 4.2 yrs)",
+      "relevant_technical_skills": [
+        "CI/CD",
+        "Docker"
+      ],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 43.0,
+      "score_reasons": [
+        "Core Tech: Matched 2/10 skill domains (CI/CD, Docker)",
+        "Duties: Aligned on ",
+        "Experience: Strong Fit (3+ years vs candidate's 4.2 yrs)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (43.0%) or location eligibility requires manual review",
+      "source_url": "https://talentg.io",
+      "official_application_url": "https://talentg.io",
+      "canonical_job_key": "talentgroglobal::ai,developer,first,full,stack::india_other",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "GreyOrange",
+      "job_title": "SDE 2",
+      "location": "Gurgaon",
+      "work_arrangement": "Onsite (Gurgaon)",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-09",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Scripting"
+      ],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 41.5,
+      "score_reasons": [
+        "Core Tech: Matched 1/10 skill domains (Scripting)",
+        "Duties: Aligned on Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (41.5%) or location eligibility requires manual review",
+      "source_url": "https://www.instahyre.com/job-416739-sde-2-at-greyorange-2-gurgaon",
+      "official_application_url": "https://www.instahyre.com/job-416739-sde-2-at-greyorange-2-gurgaon",
+      "canonical_job_key": "greyorange::2,sde::india_other",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Persistent Systems",
+      "job_title": "Senior Platform Engineer",
+      "location": "Pune City, Maharashtra, India",
+      "work_arrangement": "Onsite India",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-09",
+      "last_verification_timestamp": "2026-12-09 15:37:04 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [],
@@ -690,19 +789,85 @@
         "Linux",
         "Terraform"
       ],
-      "estimated_profile_match_score": 32.0,
+      "estimated_profile_match_score": 40.0,
       "score_reasons": [
         "Core Tech: Matched 0/10 skill domains ()",
-        "Duties: Aligned on ",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (40.0%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/senior-platform-engineer-at-persistent-systems-4497937196",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-platform-engineer-at-persistent-systems-4497937196",
+      "canonical_job_key": "persistentsystems::engineer,platform::india_other",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Oddr",
+      "job_title": "Technical Support Engineer",
+      "location": "Work From Home",
+      "work_arrangement": "Remote within India",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-09",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 40.0,
+      "score_reasons": [
+        "Core Tech: Matched 0/10 skill domains ()",
+        "Duties: Aligned on Provisioning & IaC, Cloud Operations & Patching",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (40.0%) or location eligibility requires manual review",
+      "source_url": "https://www.instahyre.com/job-504164-technical-support-engineer-at-oddr-work-from-home",
+      "official_application_url": "https://www.instahyre.com/job-504164-technical-support-engineer-at-oddr-work-from-home",
+      "canonical_job_key": "oddr::engineer,support,technical::india_other",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Cimba.ai",
+      "job_title": "Senior",
+      "location": "Bangalore,Kolkata",
+      "work_arrangement": "Hybrid Bengaluru",
+      "location_priority": "bengaluru",
+      "original_posting_date": "2026-12-09",
+      "last_verification_timestamp": "2026-12-09 15:37:02 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Scripting"
+      ],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 39.5,
+      "score_reasons": [
+        "Core Tech: Matched 1/10 skill domains (Scripting)",
+        "Duties: Aligned on Automation",
         "Experience: Unspecified in posting (Startup flexible)",
         "Location Fit: BENGALURU (10.0/10 pts)"
       ],
       "recommendation": "REVIEW",
       "reason_for_recommendation": "Previously reviewed vacancy from earlier run (Day 2 of 3 display window). No duplicate application recommended.",
-      "source_url": "https://www.instahyre.com/job-554207-react-js-intern-internship-at-zavo-bangalore",
-      "official_application_url": "https://www.instahyre.com/job-554207-react-js-intern-internship-at-zavo-bangalore",
-      "canonical_job_key": "zavo::intern,js,react::blr",
-      "duplicate_check_result": "Previously discovered on 2026-12-07 (Duplicate cross-source merged).",
+      "source_url": "https://www.instahyre.com/job-482591-senior-at-cimba-bangalore-kolkata",
+      "official_application_url": "https://www.instahyre.com/job-482591-senior-at-cimba-bangalore-kolkata",
+      "canonical_job_key": "cimbaai::senior::blr",
+      "duplicate_check_result": "Previously discovered on 2026-12-08 (Duplicate cross-source merged).",
       "previous_application_status": "PREVIOUSLY_REVIEWED"
     }
   ]
