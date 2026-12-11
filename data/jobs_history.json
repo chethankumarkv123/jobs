@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-10T17:22:08.839518+00:00",
-  "total_tracked": 1766,
+  "last_updated": "2026-12-11T18:45:40.466198+00:00",
+  "total_tracked": 1774,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -268,7 +268,7 @@
       "estimated_match_score": 100.0,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:34:10.238265+00:00",
-      "last_seen": "2026-12-10T17:22:01.270219+00:00",
+      "last_seen": "2026-12-11T18:45:34.392719+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "score": 67.0
     },
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2026-12-10T17:22:04.134662+00:00",
+      "last_seen": "2026-12-11T18:45:36.512561+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -24131,7 +24131,7 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-09T15:37:02.739205+00:00",
-      "last_seen": "2026-12-10T17:21:59.023896+00:00",
+      "last_seen": "2026-12-11T18:45:33.222182+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "5d4829456a7c3a11": {
@@ -24541,7 +24541,8 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-10T17:21:59.019055+00:00",
-      "last_seen": "2026-12-10T17:21:59.019066+00:00"
+      "last_seen": "2026-12-11T18:45:33.219669+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "b360261e8d14f2ce": {
       "id": "b360261e8d14f2ce",
@@ -24892,6 +24893,118 @@
       "application_status": "NEW",
       "first_seen": "2026-12-10T17:21:59.494353+00:00",
       "last_seen": "2026-12-10T17:21:59.494355+00:00"
+    },
+    "e3fc3654bd379c62": {
+      "id": "e3fc3654bd379c62",
+      "canonical_job_key": "ratehub::devops,engineer,reliability,site::india_other",
+      "title": "DevOps / Site Reliability Engineer",
+      "company": "Ratehub Inc",
+      "location": "Remote (US)",
+      "source_name": "Hacker News (Who is Hiring)",
+      "official_application_url": "https://ratehub.us/careers",
+      "score": 59.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-11T18:45:33.217766+00:00",
+      "last_seen": "2026-12-11T18:45:33.217775+00:00"
+    },
+    "077fa06af6f315e5": {
+      "id": "077fa06af6f315e5",
+      "canonical_job_key": "taskdesk::advocate,developer,engineer,open,part,software,source,student,time::india_other",
+      "title": "Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time)",
+      "company": "Taskdesk",
+      "location": "REMOTE (US or anywhere)",
+      "source_name": "Hacker News (Who is Hiring)",
+      "official_application_url": "https://github.com/taskdeskdev/taskdesk",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-11T18:45:33.219089+00:00",
+      "last_seen": "2026-12-11T18:45:33.219092+00:00"
+    },
+    "37be7b07de58fdde": {
+      "id": "37be7b07de58fdde",
+      "canonical_job_key": "alphapetventuresgmbh::d,devops,engineer,m,w::india_other",
+      "title": "DevOps Engineer (m/w/d)",
+      "company": "Alphapet Ventures GmbH",
+      "location": "Munich (Remote)",
+      "source_name": "Arbeitnow",
+      "official_application_url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-486939",
+      "score": 58.0,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-11T18:45:33.375556+00:00",
+      "last_seen": "2026-12-11T18:45:33.375564+00:00"
+    },
+    "56cb4044e1ef36f3": {
+      "id": "56cb4044e1ef36f3",
+      "canonical_job_key": "alphapetventuresgmbh::d,devops,engineer,f,m::india_other",
+      "title": "DevOps Engineer (m/f/d)",
+      "company": "Alphapet Ventures GmbH",
+      "location": "Munich (Remote)",
+      "source_name": "Arbeitnow",
+      "official_application_url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-167817",
+      "score": 64.0,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-11T18:45:33.376833+00:00",
+      "last_seen": "2026-12-11T18:45:33.376836+00:00"
+    },
+    "90b567ea4b6f6a2c": {
+      "id": "90b567ea4b6f6a2c",
+      "canonical_job_key": "carrot::engineer,software::india_other",
+      "title": "Software Engineer",
+      "company": "Carrot",
+      "location": "Anywhere",
+      "source_name": "Jobicy",
+      "official_application_url": "https://jobicy.com/jobs/168504-software-engineer-19",
+      "score": 49.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-11T18:45:33.735914+00:00",
+      "last_seen": "2026-12-11T18:45:33.735923+00:00"
+    },
+    "55139ef8f17ffc5b": {
+      "id": "55139ef8f17ffc5b",
+      "canonical_job_key": "tieto::azure,consulting,d,devops,engineer,f,m,tech,tieto::blr",
+      "title": "Azure DevOps Engineer - Tieto Tech Consulting (m/f/d)",
+      "company": "Tieto",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/azure-devops-engineer-tieto-tech-consulting-m-f-d-at-tieto-4501339365",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-11T18:45:32.896577+00:00",
+      "last_seen": "2026-12-11T18:45:32.896585+00:00"
+    },
+    "3126be22779e3d94": {
+      "id": "3126be22779e3d94",
+      "canonical_job_key": "thoughtsolinfotech::cloud,engineer::blr",
+      "title": "Cloud Engineer",
+      "company": "ThoughtSol Infotech Ltd.",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/cloud-engineer-at-thoughtsol-infotech-ltd-4499130110",
+      "score": 39.5,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-11T18:45:32.896677+00:00",
+      "last_seen": "2026-12-11T18:45:32.896679+00:00"
+    },
+    "f3f27f908c8e901c": {
+      "id": "f3f27f908c8e901c",
+      "canonical_job_key": "tdk::devops,engineer::blr",
+      "title": "DevOps Engineer",
+      "company": "TDK",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-at-tdk-4499125142",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-11T18:45:33.511762+00:00",
+      "last_seen": "2026-12-11T18:45:33.511763+00:00"
     }
   }
 }
