@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-11T18:45:40.466198+00:00",
-  "total_tracked": 1774,
+  "last_updated": "2026-12-12T17:28:05.285182+00:00",
+  "total_tracked": 1783,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -268,7 +268,7 @@
       "estimated_match_score": 100.0,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:34:10.238265+00:00",
-      "last_seen": "2026-12-11T18:45:34.392719+00:00",
+      "last_seen": "2026-12-12T17:27:59.740055+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "score": 67.0
     },
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2026-12-11T18:45:36.512561+00:00",
+      "last_seen": "2026-12-12T17:28:01.951466+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -24541,7 +24541,7 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-10T17:21:59.019055+00:00",
-      "last_seen": "2026-12-11T18:45:33.219669+00:00",
+      "last_seen": "2026-12-12T17:27:58.420064+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "b360261e8d14f2ce": {
@@ -24920,7 +24920,8 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-11T18:45:33.219089+00:00",
-      "last_seen": "2026-12-11T18:45:33.219092+00:00"
+      "last_seen": "2026-12-12T17:27:58.419493+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "37be7b07de58fdde": {
       "id": "37be7b07de58fdde",
@@ -24962,7 +24963,8 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-11T18:45:33.735914+00:00",
-      "last_seen": "2026-12-11T18:45:33.735923+00:00"
+      "last_seen": "2026-12-12T17:27:58.970752+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "55139ef8f17ffc5b": {
       "id": "55139ef8f17ffc5b",
@@ -25005,6 +25007,132 @@
       "application_status": "NEW",
       "first_seen": "2026-12-11T18:45:33.511762+00:00",
       "last_seen": "2026-12-11T18:45:33.511763+00:00"
+    },
+    "d716e8a8f90b2f38": {
+      "id": "d716e8a8f90b2f38",
+      "canonical_job_key": "locationpuneindiautc+530::cloud,devops,engineer::blr",
+      "title": "Cloud / DevOps Engineer",
+      "company": "Location: Pune, India (UTC+5:30)",
+      "location": "Remote / Bangalore",
+      "source_name": "Hacker News (Who is Hiring)",
+      "official_application_url": "https://github.com/nemesis0007",
+      "score": 54.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-12T17:27:58.402778+00:00",
+      "last_seen": "2026-12-12T17:27:58.402787+00:00"
+    },
+    "f38234f4e8ea4d42": {
+      "id": "f38234f4e8ea4d42",
+      "canonical_job_key": "crowecapabilitiescenterindia::&,cloud,consultant,devops,engineer::india_other",
+      "title": "Senior Consultant – Cloud & DevOps Engineer",
+      "company": "Crowe Capabilities Center – India",
+      "location": "Noida, Uttar Pradesh, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-consultant-%E2%80%93-cloud-devops-engineer-at-crowe-capabilities-center-%E2%80%93-india-4501556392",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-12T17:27:58.491532+00:00",
+      "last_seen": "2026-12-12T17:27:58.491540+00:00"
+    },
+    "aad4f1cdac5de0bb": {
+      "id": "aad4f1cdac5de0bb",
+      "canonical_job_key": "optumindia::azure,devops,engineer,software::india_other",
+      "title": "Software Engineer (Azure, Devops Engineer)",
+      "company": "Optum India",
+      "location": "Noida, Uttar Pradesh, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/software-engineer-azure-devops-engineer-at-optum-india-4501311356",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-12T17:27:58.491717+00:00",
+      "last_seen": "2026-12-12T17:27:58.491719+00:00"
+    },
+    "010fd54be6b78c9c": {
+      "id": "010fd54be6b78c9c",
+      "canonical_job_key": "festo::automation,devops,engineer,test::blr",
+      "title": "Senior Test Automation Engineer - DevOps",
+      "company": "Festo",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-test-automation-engineer-devops-at-festo-4499514087",
+      "score": 54.0,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-12T17:27:58.987915+00:00",
+      "last_seen": "2026-12-12T17:27:58.987924+00:00"
+    },
+    "ded83fc577af7f4b": {
+      "id": "ded83fc577af7f4b",
+      "canonical_job_key": "daviesnorthamerica::devops::india_other",
+      "title": "Senior Associate - DevOps",
+      "company": "Davies North America",
+      "location": "Pune Division, Maharashtra, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-associate-devops-at-davies-north-america-4501518647",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-12T17:27:59.405273+00:00",
+      "last_seen": "2026-12-12T17:27:59.405283+00:00"
+    },
+    "5823c128887fc81f": {
+      "id": "5823c128887fc81f",
+      "canonical_job_key": "acuityanalytics::devops,engineer::india_other",
+      "title": "Senior Associate-Devops Engineer",
+      "company": "Acuity Analytics",
+      "location": "Gurugram, Haryana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-associate-devops-engineer-at-acuity-analytics-4492632923",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-12T17:27:59.405475+00:00",
+      "last_seen": "2026-12-12T17:27:59.405476+00:00"
+    },
+    "f21a03dd90fb292a": {
+      "id": "f21a03dd90fb292a",
+      "canonical_job_key": "banyancloud::cloud,engineer::blr",
+      "title": "Cloud Engineer",
+      "company": "Banyan Cloud",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/cloud-engineer-at-banyan-cloud-4500548852",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-12T17:27:59.791506+00:00",
+      "last_seen": "2026-12-12T17:27:59.791516+00:00"
+    },
+    "2400c43b1a1047a9": {
+      "id": "2400c43b1a1047a9",
+      "canonical_job_key": "mcafee::engineer,golang,platform,python::blr",
+      "title": "Golang / Python Platform Engineer",
+      "company": "McAfee",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/golang-python-platform-engineer-at-mcafee-4492568585",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-12T17:28:01.389045+00:00",
+      "last_seen": "2026-12-12T17:28:01.389058+00:00"
+    },
+    "7bea0785f010514e": {
+      "id": "7bea0785f010514e",
+      "canonical_job_key": "oracle::&,cloud,devops,engineer,java,platform,software::blr",
+      "title": "Platform Software Engineer (Java & Cloud/DevOps)",
+      "company": "Oracle",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/platform-software-engineer-java-cloud-devops-at-oracle-4499189167",
+      "score": 47.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-12T17:28:01.389301+00:00",
+      "last_seen": "2026-12-12T17:28:01.389302+00:00"
     }
   }
 }
