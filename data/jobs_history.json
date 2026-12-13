@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-12T17:28:05.285182+00:00",
-  "total_tracked": 1783,
+  "last_updated": "2026-12-13T16:44:46.246317+00:00",
+  "total_tracked": 1793,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2026-12-12T17:28:01.951466+00:00",
+      "last_seen": "2026-12-13T16:44:43.784570+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -24541,7 +24541,7 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-10T17:21:59.019055+00:00",
-      "last_seen": "2026-12-12T17:27:58.420064+00:00",
+      "last_seen": "2026-12-13T16:44:40.558589+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "b360261e8d14f2ce": {
@@ -24920,7 +24920,7 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-11T18:45:33.219089+00:00",
-      "last_seen": "2026-12-12T17:27:58.419493+00:00",
+      "last_seen": "2026-12-13T16:44:40.557953+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "37be7b07de58fdde": {
@@ -25133,6 +25133,146 @@
       "application_status": "NEW",
       "first_seen": "2026-12-12T17:28:01.389301+00:00",
       "last_seen": "2026-12-12T17:28:01.389302+00:00"
+    },
+    "27c7498d8b82e136": {
+      "id": "27c7498d8b82e136",
+      "canonical_job_key": "coinbase::engineer,infrastructure,security::india_other",
+      "title": "Security Engineer, Infrastructure",
+      "company": "Coinbase",
+      "location": "Worldwide Remote",
+      "source_name": "WeWorkRemotely",
+      "official_application_url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure",
+      "score": 53.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-13T16:44:40.309794+00:00",
+      "last_seen": "2026-12-13T16:44:40.309799+00:00"
+    },
+    "1629e02c4124739f": {
+      "id": "1629e02c4124739f",
+      "canonical_job_key": "supabase::apac,engineer,software,spark::india_other",
+      "title": "Software Engineer - Spark (APAC)",
+      "company": "Supabase",
+      "location": "APAC",
+      "source_name": "Jobicy",
+      "official_application_url": "https://jobicy.com/jobs/168723-software-engineer-spark-apac",
+      "score": 42.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-13T16:44:40.878329+00:00",
+      "last_seen": "2026-12-13T16:44:40.878334+00:00"
+    },
+    "1c0f10a5e1b1bca0": {
+      "id": "1c0f10a5e1b1bca0",
+      "canonical_job_key": "haleon::engineer,platform::blr",
+      "title": "Senior Platform Engineer",
+      "company": "Haleon",
+      "location": "Greater Bengaluru Area",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-platform-engineer-at-haleon-4498089148",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-13T16:44:40.637899+00:00",
+      "last_seen": "2026-12-13T16:44:40.637901+00:00"
+    },
+    "e11d106cfeb22a54": {
+      "id": "e11d106cfeb22a54",
+      "canonical_job_key": "runmapinfotechprivate::devops,engineer,mes::blr",
+      "title": "Senior MES DevOps Engineer",
+      "company": "Runmap Infotech Private Ltd.",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-mes-devops-engineer-at-runmap-infotech-private-ltd-4501767590",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-13T16:44:41.007742+00:00",
+      "last_seen": "2026-12-13T16:44:41.007746+00:00"
+    },
+    "d3bebd4394ccf30d": {
+      "id": "d3bebd4394ccf30d",
+      "canonical_job_key": "haleon::devsecops,engineer::blr",
+      "title": "Senior DevSecOps Engineer",
+      "company": "Haleon",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-devsecops-engineer-at-haleon-4494357985",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-13T16:44:41.008041+00:00",
+      "last_seen": "2026-12-13T16:44:41.008042+00:00"
+    },
+    "dd7e4d06b74d69e7": {
+      "id": "dd7e4d06b74d69e7",
+      "canonical_job_key": "fractal::&,4+,aws,devops,engineer,platform,years::blr",
+      "title": "Senior AWS DevOps & Platform Engineer 4+ Years)",
+      "company": "Fractal",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-aws-devops-platform-engineer-4%2B-years-at-fractal-4431860025",
+      "score": 52.0,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-13T16:44:41.909912+00:00",
+      "last_seen": "2026-12-13T16:44:41.909915+00:00"
+    },
+    "fec913c77bc7746d": {
+      "id": "fec913c77bc7746d",
+      "canonical_job_key": "cisco::cloud,engineer::blr",
+      "title": "Cloud Engineer",
+      "company": "Cisco",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/cloud-engineer-at-cisco-4501755487",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-13T16:44:42.516836+00:00",
+      "last_seen": "2026-12-13T16:44:42.516842+00:00"
+    },
+    "229d7eb43fc9e8eb": {
+      "id": "229d7eb43fc9e8eb",
+      "canonical_job_key": "proofpoint::engineer,ii,sre::blr",
+      "title": "SRE Engineer II",
+      "company": "Proofpoint",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/sre-engineer-ii-at-proofpoint-4440586477",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-13T16:44:42.516949+00:00",
+      "last_seen": "2026-12-13T16:44:42.516951+00:00"
+    },
+    "458890d6ee8c3053": {
+      "id": "458890d6ee8c3053",
+      "canonical_job_key": "honeywell::advanced,engr,software::blr",
+      "title": "Advanced Software Engr",
+      "company": "Honeywell Technologies",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/advanced-software-engr-at-honeywell-technologies-4485210629",
+      "score": 32.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-13T16:44:42.517043+00:00",
+      "last_seen": "2026-12-13T16:44:42.517045+00:00"
+    },
+    "d77ede6a84157b36": {
+      "id": "d77ede6a84157b36",
+      "canonical_job_key": "statestreet::assistant,engineer,middleware,platforms,president,reliability,site,vice,web::india_other",
+      "title": "Senior Site Reliability Engineer, Middleware Web Platforms - Assistant Vice President",
+      "company": "State Street",
+      "location": "Hyderabad, Telangana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-site-reliability-engineer-middleware-web-platforms-assistant-vice-president-at-state-street-4492743872",
+      "score": 47.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-13T16:44:42.942748+00:00",
+      "last_seen": "2026-12-13T16:44:42.942750+00:00"
     }
   }
 }
