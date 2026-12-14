@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-13T16:44:46.246317+00:00",
-  "total_tracked": 1793,
+  "last_updated": "2026-12-14T18:02:46.188449+00:00",
+  "total_tracked": 1805,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -268,7 +268,7 @@
       "estimated_match_score": 100.0,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:34:10.238265+00:00",
-      "last_seen": "2026-12-12T17:27:59.740055+00:00",
+      "last_seen": "2026-12-14T18:02:33.348796+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "score": 67.0
     },
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2026-12-13T16:44:43.784570+00:00",
+      "last_seen": "2026-12-14T18:02:36.261838+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -24920,7 +24920,7 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-11T18:45:33.219089+00:00",
-      "last_seen": "2026-12-13T16:44:40.557953+00:00",
+      "last_seen": "2026-12-14T18:02:46.151080+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "37be7b07de58fdde": {
@@ -25143,10 +25143,11 @@
       "source_name": "WeWorkRemotely",
       "official_application_url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure",
       "score": 53.5,
-      "recommendation": "APPLY",
+      "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-13T16:44:40.309794+00:00",
-      "last_seen": "2026-12-13T16:44:40.309799+00:00"
+      "last_seen": "2026-12-14T18:02:31.890167+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "1629e02c4124739f": {
       "id": "1629e02c4124739f",
@@ -25199,10 +25200,11 @@
       "source_name": "LinkedIn Jobs",
       "official_application_url": "https://in.linkedin.com/jobs/view/senior-devsecops-engineer-at-haleon-4494357985",
       "score": 50.5,
-      "recommendation": "APPLY",
+      "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-13T16:44:41.008041+00:00",
-      "last_seen": "2026-12-13T16:44:41.008042+00:00"
+      "last_seen": "2026-12-14T18:02:32.446494+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "dd7e4d06b74d69e7": {
       "id": "dd7e4d06b74d69e7",
@@ -25273,6 +25275,174 @@
       "application_status": "NEW",
       "first_seen": "2026-12-13T16:44:42.942748+00:00",
       "last_seen": "2026-12-13T16:44:42.942750+00:00"
+    },
+    "f8fa17ceb50ed2a8": {
+      "id": "f8fa17ceb50ed2a8",
+      "canonical_job_key": "upstart::developer,engineer,platform,software::india_other",
+      "title": "Software Engineer, Developer Platform",
+      "company": "Upstart",
+      "location": "Worldwide Remote",
+      "source_name": "WeWorkRemotely",
+      "official_application_url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform",
+      "score": 48.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-14T18:02:31.885269+00:00",
+      "last_seen": "2026-12-14T18:02:31.885278+00:00"
+    },
+    "12d6e0b912b97317": {
+      "id": "12d6e0b912b97317",
+      "canonical_job_key": "supabase::engineer,software,turso::india_other",
+      "title": "Software Engineer - Turso",
+      "company": "Supabase",
+      "location": "Anywhere",
+      "source_name": "Jobicy",
+      "official_application_url": "https://jobicy.com/jobs/168883-software-engineer-turso",
+      "score": 49.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-14T18:02:33.779778+00:00",
+      "last_seen": "2026-12-14T18:02:33.779788+00:00"
+    },
+    "f6185284bea8eae7": {
+      "id": "f6185284bea8eae7",
+      "canonical_job_key": "arohanatechprivatelimited::azure,devops,engineer::blr",
+      "title": "Senior Azure DevOps Engineer",
+      "company": "Arohana Tech Solutions Private Limited",
+      "location": "Bangalore Rural, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-azure-devops-engineer-at-arohana-tech-solutions-private-limited-4501241663",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-14T18:02:31.910820+00:00",
+      "last_seen": "2026-12-14T18:02:31.910822+00:00"
+    },
+    "2eda8dfee7e5928a": {
+      "id": "2eda8dfee7e5928a",
+      "canonical_job_key": "tredence::azure,devops,engineer,software::blr",
+      "title": "Sr Software Engineer_ Azure DevOps Engineer",
+      "company": "Tredence Inc.",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/sr-software-engineer-azure-devops-engineer-at-tredence-inc-4499945490",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-14T18:02:32.446305+00:00",
+      "last_seen": "2026-12-14T18:02:32.446308+00:00"
+    },
+    "bf40e8f1cd3f26ea": {
+      "id": "bf40e8f1cd3f26ea",
+      "canonical_job_key": "waferwirecloud::azure,devops,engineer::india_other",
+      "title": "Senior Azure DevOps Engineer",
+      "company": "WaferWire Cloud Technologies",
+      "location": "Hyderabad, Telangana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-azure-devops-engineer-at-waferwire-cloud-technologies-4501220112",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-14T18:02:32.928104+00:00",
+      "last_seen": "2026-12-14T18:02:32.928106+00:00"
+    },
+    "080920fa6cec9e7a": {
+      "id": "080920fa6cec9e7a",
+      "canonical_job_key": "tataconsultancy::aws,cloud,engineer::india_other",
+      "title": "AWS Cloud Engineer",
+      "company": "Tata Consultancy Services",
+      "location": "Pune City, Maharashtra, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/aws-cloud-engineer-at-tata-consultancy-services-4500960195",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-14T18:02:33.495244+00:00",
+      "last_seen": "2026-12-14T18:02:33.495250+00:00"
+    },
+    "97d296d5e89dc7d6": {
+      "id": "97d296d5e89dc7d6",
+      "canonical_job_key": "infosys::cloud,engineer,infra::blr",
+      "title": "Cloud Infra Engineer",
+      "company": "Infosys",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/cloud-infra-engineer-at-infosys-4500961784",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-14T18:02:33.495489+00:00",
+      "last_seen": "2026-12-14T18:02:33.495491+00:00"
+    },
+    "785912c8dbd085e2": {
+      "id": "785912c8dbd085e2",
+      "canonical_job_key": "rblbank::aws,cloud,gcp,infrastructure,managing::india_other",
+      "title": "Senior Cloud - Managing AWS and GCP infrastructure",
+      "company": "RBL Bank",
+      "location": "Navi Mumbai, Maharashtra, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-cloud-managing-aws-and-gcp-infrastructure-at-rbl-bank-4501930477",
+      "score": 40.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-14T18:02:33.495595+00:00",
+      "last_seen": "2026-12-14T18:02:33.495597+00:00"
+    },
+    "f5af8a1439f899f9": {
+      "id": "f5af8a1439f899f9",
+      "canonical_job_key": "lytx::engineer,reliability,site::blr",
+      "title": "Senior Engineer (Site Reliability)",
+      "company": "Lytx, Inc.",
+      "location": "Bengaluru East, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-engineer-site-reliability-at-lytx-inc-4501928911",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-14T18:02:33.928306+00:00",
+      "last_seen": "2026-12-14T18:02:33.928308+00:00"
+    },
+    "e51cf0b48c3b4be7": {
+      "id": "e51cf0b48c3b4be7",
+      "canonical_job_key": "hewlettpackardenterprise::ai,engineer,platform::blr",
+      "title": "Platform AI Engineer",
+      "company": "Hewlett Packard Enterprise",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/platform-ai-engineer-at-hewlett-packard-enterprise-4501944990",
+      "score": 40.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-14T18:02:34.442051+00:00",
+      "last_seen": "2026-12-14T18:02:34.442053+00:00"
+    },
+    "ec0c87594c17637b": {
+      "id": "ec0c87594c17637b",
+      "canonical_job_key": "tredence::devops,engineer,gcp,software::blr",
+      "title": "Sr Software Engineer_ GCP Devops Engineer",
+      "company": "Tredence Inc.",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/sr-software-engineer-gcp-devops-engineer-at-tredence-inc-4499935904",
+      "score": 47.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-14T18:02:34.442139+00:00",
+      "last_seen": "2026-12-14T18:02:34.442141+00:00"
+    },
+    "270103df50bc2f41": {
+      "id": "270103df50bc2f41",
+      "canonical_job_key": "ribsoftware::engineer,platform::india_other",
+      "title": "Senior Platform Engineer",
+      "company": "RIB Software",
+      "location": "Pune/Pimpri-Chinchwad Area",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-platform-engineer-at-rib-software-4501992509",
+      "score": 40.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-14T18:02:35.085132+00:00",
+      "last_seen": "2026-12-14T18:02:35.085134+00:00"
     }
   }
 }
