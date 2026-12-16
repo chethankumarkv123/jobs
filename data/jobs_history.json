@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-15T22:16:24.281125+00:00",
-  "total_tracked": 1822,
+  "last_updated": "2026-12-16T13:46:57.612066+00:00",
+  "total_tracked": 1826,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2026-12-15T22:16:20.234422+00:00",
+      "last_seen": "2026-12-16T13:46:54.314654+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -25146,7 +25146,7 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-13T16:44:40.309794+00:00",
-      "last_seen": "2026-12-15T22:16:15.972615+00:00",
+      "last_seen": "2026-12-16T13:46:48.738596+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "1629e02c4124739f": {
@@ -25457,7 +25457,8 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-15T22:16:16.349541+00:00",
-      "last_seen": "2026-12-15T22:16:16.349550+00:00"
+      "last_seen": "2026-12-16T13:46:49.099279+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "65fdaeb5a04137c9": {
       "id": "65fdaeb5a04137c9",
@@ -25471,7 +25472,8 @@
       "recommendation": "APPLY",
       "application_status": "NEW",
       "first_seen": "2026-12-15T22:16:16.560439+00:00",
-      "last_seen": "2026-12-15T22:16:16.560447+00:00"
+      "last_seen": "2026-12-16T13:46:49.493058+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "7bae42b49d9c374d": {
       "id": "7bae42b49d9c374d",
@@ -25485,7 +25487,8 @@
       "recommendation": "SKIP",
       "application_status": "NEW",
       "first_seen": "2026-12-15T22:16:16.053967+00:00",
-      "last_seen": "2026-12-15T22:16:16.053976+00:00"
+      "last_seen": "2026-12-16T13:46:48.732572+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "77340e25f6265523": {
       "id": "77340e25f6265523",
@@ -25541,7 +25544,8 @@
       "recommendation": "APPLY",
       "application_status": "NEW",
       "first_seen": "2026-12-15T22:16:17.490070+00:00",
-      "last_seen": "2026-12-15T22:16:17.490078+00:00"
+      "last_seen": "2026-12-16T13:46:49.460114+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "c1712b44a1f69a24": {
       "id": "c1712b44a1f69a24",
@@ -25583,7 +25587,8 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-15T22:16:17.980305+00:00",
-      "last_seen": "2026-12-15T22:16:17.980307+00:00"
+      "last_seen": "2026-12-16T13:46:50.036571+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "0d9049dc0ec1e4c0": {
       "id": "0d9049dc0ec1e4c0",
@@ -25597,7 +25602,8 @@
       "recommendation": "SKIP",
       "application_status": "NEW",
       "first_seen": "2026-12-15T22:16:18.458504+00:00",
-      "last_seen": "2026-12-15T22:16:18.458506+00:00"
+      "last_seen": "2026-12-16T13:46:50.613933+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "4b4d548287421ee9": {
       "id": "4b4d548287421ee9",
@@ -25682,6 +25688,62 @@
       "application_status": "NEW",
       "first_seen": "2026-12-15T22:16:20.152988+00:00",
       "last_seen": "2026-12-15T22:16:20.152990+00:00"
+    },
+    "ab4fc301ca9fdee8": {
+      "id": "ab4fc301ca9fdee8",
+      "canonical_job_key": "bworks::cd,ci,d,devops,drupal,engineer,f,freelance,hosting,m,part,remote,time::india_other",
+      "title": "Freelance DevOps Engineer, Drupal Hosting and CI/CD (m/f/d), part-time, remote",
+      "company": "B-works",
+      "location": "Berlin (Remote)",
+      "source_name": "Arbeitnow",
+      "official_application_url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-devops-engineer-drupal-hosting-and-ci-cd-part-time-remote-berlin-69098",
+      "score": 62.0,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-16T13:46:49.760158+00:00",
+      "last_seen": "2026-12-16T13:46:49.760166+00:00"
+    },
+    "362a29df040cbee5": {
+      "id": "362a29df040cbee5",
+      "canonical_job_key": "talentgigs::azure,devops,engineer::blr",
+      "title": "Azure DevOps Engineer",
+      "company": "Talentgigs",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-talentgigs-4502127650",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-16T13:46:48.732780+00:00",
+      "last_seen": "2026-12-16T13:46:48.732781+00:00"
+    },
+    "ef39fb7ff023b380": {
+      "id": "ef39fb7ff023b380",
+      "canonical_job_key": "persistentsystems::devops,engineer::india_other",
+      "title": "Senior DevOps Engineer",
+      "company": "Persistent Systems",
+      "location": "Hyderabad, Telangana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-persistent-systems-4501155406",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-16T13:46:49.460219+00:00",
+      "last_seen": "2026-12-16T13:46:49.460221+00:00"
+    },
+    "360218395ee20586": {
+      "id": "360218395ee20586",
+      "canonical_job_key": "sonatasoftware::devops,engineer::blr",
+      "title": "Senior Devops Engineer",
+      "company": "Sonata Software",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-sonata-software-4503001152",
+      "score": 47.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-16T13:46:50.036749+00:00",
+      "last_seen": "2026-12-16T13:46:50.036751+00:00"
     }
   }
 }
