@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-16T13:46:57.612066+00:00",
-  "total_tracked": 1826,
+  "last_updated": "2026-12-17T08:58:40.498630+00:00",
+  "total_tracked": 1835,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -268,7 +268,7 @@
       "estimated_match_score": 100.0,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:34:10.238265+00:00",
-      "last_seen": "2026-12-15T22:16:17.257729+00:00",
+      "last_seen": "2026-12-17T08:58:33.661857+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "score": 67.0
     },
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2026-12-16T13:46:54.314654+00:00",
+      "last_seen": "2026-12-17T08:58:37.444000+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -25457,7 +25457,7 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-15T22:16:16.349541+00:00",
-      "last_seen": "2026-12-16T13:46:49.099279+00:00",
+      "last_seen": "2026-12-17T08:58:32.578326+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "65fdaeb5a04137c9": {
@@ -25469,10 +25469,10 @@
       "source_name": "RemoteOK",
       "official_application_url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
       "score": 52.5,
-      "recommendation": "APPLY",
+      "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-15T22:16:16.560439+00:00",
-      "last_seen": "2026-12-16T13:46:49.493058+00:00",
+      "last_seen": "2026-12-17T08:58:33.614342+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "7bae42b49d9c374d": {
@@ -25729,7 +25729,8 @@
       "recommendation": "APPLY",
       "application_status": "NEW",
       "first_seen": "2026-12-16T13:46:49.460219+00:00",
-      "last_seen": "2026-12-16T13:46:49.460221+00:00"
+      "last_seen": "2026-12-17T08:58:33.507724+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "360218395ee20586": {
       "id": "360218395ee20586",
@@ -25744,6 +25745,132 @@
       "application_status": "NEW",
       "first_seen": "2026-12-16T13:46:50.036749+00:00",
       "last_seen": "2026-12-16T13:46:50.036751+00:00"
+    },
+    "ad7008613331b230": {
+      "id": "ad7008613331b230",
+      "canonical_job_key": "distribusion::&,all,engineering,genders,infrastructure,manager,operations::india_other",
+      "title": "Engineering Manager, Infrastructure & Operations (all genders)",
+      "company": "Distribusion Technologies",
+      "location": "Remote job (Remote)",
+      "source_name": "Arbeitnow",
+      "official_application_url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-engineering-manager-infrastructure-operations-all-genders-berlin-445616",
+      "score": 48.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-17T08:58:33.214465+00:00",
+      "last_seen": "2026-12-17T08:58:33.214476+00:00"
+    },
+    "001dab53037b34e5": {
+      "id": "001dab53037b34e5",
+      "canonical_job_key": "soothfy::&,365,administrator,azure,cloud,engineer,microsoft::india_other",
+      "title": "Senior Azure & Microsoft 365 Cloud engineer Administrator",
+      "company": "Soothfy",
+      "location": "Indore, Madhya Pradesh, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-azure-microsoft-365-cloud-engineer-administrator-at-soothfy-4501654356",
+      "score": 47.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-17T08:58:32.447599+00:00",
+      "last_seen": "2026-12-17T08:58:32.447610+00:00"
+    },
+    "94f7973713695536": {
+      "id": "94f7973713695536",
+      "canonical_job_key": "talentgigs::azure,devops,engineer::blr",
+      "title": "Azure DevOps Engineer",
+      "company": "Talentgigs",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-talentgigs-4502329677",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "PREVIOUSLY_REVIEWED",
+      "first_seen": "2026-12-17T08:58:32.447753+00:00",
+      "last_seen": "2026-12-17T08:58:32.447757+00:00"
+    },
+    "abf1436eb0bbaee2": {
+      "id": "abf1436eb0bbaee2",
+      "canonical_job_key": "rockwellautomation::devops,engineer,software::blr",
+      "title": "Senior Software Engineer - DevOps",
+      "company": "Rockwell Automation",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-software-engineer-devops-at-rockwell-automation-4503232651",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-17T08:58:32.970276+00:00",
+      "last_seen": "2026-12-17T08:58:32.970278+00:00"
+    },
+    "83438e7b808398fe": {
+      "id": "83438e7b808398fe",
+      "canonical_job_key": "mufgpension&market::devops,engineer::india_other",
+      "title": "Senior DevOps Engineer",
+      "company": "MUFG Pension & Market Services",
+      "location": "Mumbai Metropolitan Region",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-mufg-pension-market-services-4503439713",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-17T08:58:33.507451+00:00",
+      "last_seen": "2026-12-17T08:58:33.507462+00:00"
+    },
+    "ef0e4983ede7a26f": {
+      "id": "ef0e4983ede7a26f",
+      "canonical_job_key": "scimplify::cloud,engineer,fastapi,infra,platform::blr",
+      "title": "Platform Engineer - Cloud Infra/FastAPI",
+      "company": "Scimplify",
+      "location": "Bengaluru East, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/platform-engineer-cloud-infra-fastapi-at-scimplify-4502117948",
+      "score": 40.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-17T08:58:34.408805+00:00",
+      "last_seen": "2026-12-17T08:58:34.408808+00:00"
+    },
+    "c81f35f4ad80ecb7": {
+      "id": "c81f35f4ad80ecb7",
+      "canonical_job_key": "snowflake::cloud,engineer,infrastructure::india_other",
+      "title": "Senior Cloud Infrastructure Engineer",
+      "company": "Snowflake",
+      "location": "Pune Division, Maharashtra, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-cloud-infrastructure-engineer-at-snowflake-4503075992",
+      "score": 40.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-17T08:58:34.892979+00:00",
+      "last_seen": "2026-12-17T08:58:34.892991+00:00"
+    },
+    "3f0dab1f3b654dd9": {
+      "id": "3f0dab1f3b654dd9",
+      "canonical_job_key": "bostonscientific::dhp,engineer,it,platform::india_other",
+      "title": "Senior Platform Engineer, DHP IT",
+      "company": "Boston Scientific",
+      "location": "Gurgaon, Haryana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-platform-engineer-dhp-it-at-boston-scientific-4503082703",
+      "score": 40.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-17T08:58:34.893113+00:00",
+      "last_seen": "2026-12-17T08:58:34.893115+00:00"
+    },
+    "ed9ed88fa0dd3a85": {
+      "id": "ed9ed88fa0dd3a85",
+      "canonical_job_key": "tekwissenindia::engineer,engineering,iii,platform::india_other",
+      "title": "Platform Engineering Engineer III",
+      "company": "TekWissen India",
+      "location": "Chennai, Tamil Nadu, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/platform-engineering-engineer-iii-at-tekwissen-india-4502720678",
+      "score": 40.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-17T08:58:34.893251+00:00",
+      "last_seen": "2026-12-17T08:58:34.893254+00:00"
     }
   }
 }
