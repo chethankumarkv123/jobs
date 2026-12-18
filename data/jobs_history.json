@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-17T08:58:40.498630+00:00",
-  "total_tracked": 1835,
+  "last_updated": "2026-12-18T08:56:01.826373+00:00",
+  "total_tracked": 1842,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2026-12-17T08:58:37.444000+00:00",
+      "last_seen": "2026-12-18T08:55:58.485483+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -25457,7 +25457,7 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-15T22:16:16.349541+00:00",
-      "last_seen": "2026-12-17T08:58:32.578326+00:00",
+      "last_seen": "2026-12-18T08:55:53.094278+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "65fdaeb5a04137c9": {
@@ -25472,7 +25472,7 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-15T22:16:16.560439+00:00",
-      "last_seen": "2026-12-17T08:58:33.614342+00:00",
+      "last_seen": "2026-12-18T08:55:53.580743+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "7bae42b49d9c374d": {
@@ -25871,6 +25871,104 @@
       "application_status": "NEW",
       "first_seen": "2026-12-17T08:58:34.893251+00:00",
       "last_seen": "2026-12-17T08:58:34.893254+00:00"
+    },
+    "ed4904acb74a5687": {
+      "id": "ed4904acb74a5687",
+      "canonical_job_key": "mann+hummel::center,cloud,engineer,excellence,server::blr",
+      "title": "Sr. Cloud Engineer - Server Excellence Center",
+      "company": "MANN+HUMMEL",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/sr-cloud-engineer-server-excellence-center-at-mann%2Bhummel-4503463709",
+      "score": 39.5,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-18T08:55:52.845065+00:00",
+      "last_seen": "2026-12-18T08:55:52.845072+00:00"
+    },
+    "13c15df5cae51fe2": {
+      "id": "13c15df5cae51fe2",
+      "canonical_job_key": "talentgigs::azure,devops,engineer::blr",
+      "title": "Azure DevOps Engineer",
+      "company": "Talentgigs",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-talentgigs-4502064582",
+      "score": 50.5,
+      "recommendation": "REVIEW",
+      "application_status": "PREVIOUSLY_REVIEWED",
+      "first_seen": "2026-12-18T08:55:52.845178+00:00",
+      "last_seen": "2026-12-18T08:55:52.845180+00:00"
+    },
+    "0dadfa14bdb10eb8": {
+      "id": "0dadfa14bdb10eb8",
+      "canonical_job_key": "accentureindia::devops,engineer::blr",
+      "title": "DevOps Engineer",
+      "company": "Accenture in India",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-at-accenture-in-india-4503732332",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-18T08:55:52.845298+00:00",
+      "last_seen": "2026-12-18T08:55:52.845300+00:00"
+    },
+    "1ae50377445163b0": {
+      "id": "1ae50377445163b0",
+      "canonical_job_key": "ey::azure,devops,gd02,rt,s,t,tech::blr",
+      "title": "Tech S and T- Azure DevOps -Senior -RT-GD02",
+      "company": "EY",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/tech-s-and-t-azure-devops-senior-rt-gd02-at-ey-4502000891",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-18T08:55:53.518420+00:00",
+      "last_seen": "2026-12-18T08:55:53.518425+00:00"
+    },
+    "da7095bce1b5bc62": {
+      "id": "da7095bce1b5bc62",
+      "canonical_job_key": "guidewiresoftware::engineer,platform,reliability,site::blr",
+      "title": "Platform Site Reliability Engineer",
+      "company": "Guidewire Software",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/platform-site-reliability-engineer-at-guidewire-software-4479255873",
+      "score": 47.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-18T08:55:54.641146+00:00",
+      "last_seen": "2026-12-18T08:55:54.641148+00:00"
+    },
+    "811a342314ce54e3": {
+      "id": "811a342314ce54e3",
+      "canonical_job_key": "zscaler::dev,engineer,production,python,sre::blr",
+      "title": "Sr Production Engineer (SRE / Dev-Python)",
+      "company": "Zscaler",
+      "location": "Bengaluru East, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/sr-production-engineer-sre-dev-python-at-zscaler-4494672059",
+      "score": 53.0,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-18T08:55:54.641240+00:00",
+      "last_seen": "2026-12-18T08:55:54.641242+00:00"
+    },
+    "5e7688e71c581d72": {
+      "id": "5e7688e71c581d72",
+      "canonical_job_key": "siemensdigitalindustriessoftware::cloud,engineer,infrastructure::india_other",
+      "title": "Senior Cloud Infrastructure Engineer",
+      "company": "Siemens Digital Industries Software",
+      "location": "Pune Division, Maharashtra, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-cloud-infrastructure-engineer-at-siemens-digital-industries-software-4502460245",
+      "score": 40.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-18T08:55:55.307415+00:00",
+      "last_seen": "2026-12-18T08:55:55.307416+00:00"
     }
   }
 }
