@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-18T08:56:01.826373+00:00",
-  "total_tracked": 1842,
+  "last_updated": "2026-12-19T08:43:47.123124+00:00",
+  "total_tracked": 1850,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -268,7 +268,7 @@
       "estimated_match_score": 100.0,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:34:10.238265+00:00",
-      "last_seen": "2026-12-17T08:58:33.661857+00:00",
+      "last_seen": "2026-12-19T08:43:38.351401+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "score": 67.0
     },
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2026-12-18T08:55:58.485483+00:00",
+      "last_seen": "2026-12-19T08:43:40.960988+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -25969,6 +25969,118 @@
       "application_status": "NEW",
       "first_seen": "2026-12-18T08:55:55.307415+00:00",
       "last_seen": "2026-12-18T08:55:55.307416+00:00"
+    },
+    "2905fbb33086b3cb": {
+      "id": "2905fbb33086b3cb",
+      "canonical_job_key": "blueyonder::aks,architect,azure,charts,cloud,devops,helm,technical,terraform::blr",
+      "title": "Technical Architect - Cloud - Devops Azure,AKS,Terraform,Helm Charts",
+      "company": "Blue Yonder",
+      "location": "Bengaluru East, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/technical-architect-cloud-devops-azure-aks-terraform-helm-charts-at-blue-yonder-4502966508",
+      "score": 57.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-19T08:43:37.407585+00:00",
+      "last_seen": "2026-12-19T08:43:37.407587+00:00"
+    },
+    "9efd259d436f45a3": {
+      "id": "9efd259d436f45a3",
+      "canonical_job_key": "optumindia::consultant,engineering,i,o::india_other",
+      "title": "I O Engineering Consultant",
+      "company": "Optum India",
+      "location": "Hyderabad, Telangana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/i-o-engineering-consultant-at-optum-india-4504178758",
+      "score": 39.5,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-19T08:43:37.944420+00:00",
+      "last_seen": "2026-12-19T08:43:37.944421+00:00"
+    },
+    "fdbb5aa7daff6ad5": {
+      "id": "fdbb5aa7daff6ad5",
+      "canonical_job_key": "infosys::admin,aws,engineer,infra,linux::blr",
+      "title": "Linux Engineer and AWS Infra Admin",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/linux-engineer-and-aws-infra-admin-at-infosys-4502916495",
+      "score": 39.5,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-19T08:43:39.272739+00:00",
+      "last_seen": "2026-12-19T08:43:39.272740+00:00"
+    },
+    "9d7ca0df1bdfb82d": {
+      "id": "9d7ca0df1bdfb82d",
+      "canonical_job_key": "tataconsultancy::cloud,engineer::india_other",
+      "title": "Cloud Engineer",
+      "company": "Tata Consultancy Services",
+      "location": "Hyderabad, Telangana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/cloud-engineer-at-tata-consultancy-services-4502502438",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-19T08:43:39.851070+00:00",
+      "last_seen": "2026-12-19T08:43:39.851071+00:00"
+    },
+    "c4a0dcf1f85cd86d": {
+      "id": "c4a0dcf1f85cd86d",
+      "canonical_job_key": "infosys::ansible,aws,docker,kubernetes,terraform::india_other",
+      "title": "AWS, Terraform, Ansible, Kubernetes, Docker",
+      "company": "Infosys",
+      "location": "Hyderabad, Telangana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/aws-terraform-ansible-kubernetes-docker-at-infosys-4502993694",
+      "score": 54.0,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-19T08:43:39.851136+00:00",
+      "last_seen": "2026-12-19T08:43:39.851137+00:00"
+    },
+    "ecb1015f0ec63ae8": {
+      "id": "ecb1015f0ec63ae8",
+      "canonical_job_key": "infosys::engineer,observability,reliability,site::blr",
+      "title": "Site Reliability and Observability Engineer",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/site-reliability-and-observability-engineer-at-infosys-4502903959",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-19T08:43:40.185555+00:00",
+      "last_seen": "2026-12-19T08:43:40.185556+00:00"
+    },
+    "c534920f4532b03a": {
+      "id": "c534920f4532b03a",
+      "canonical_job_key": "netapp::engineer,software::blr",
+      "title": "Software Engineer",
+      "company": "NetApp",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/software-engineer-at-netapp-4502540714",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-19T08:43:40.956123+00:00",
+      "last_seen": "2026-12-19T08:43:40.956124+00:00"
+    },
+    "ed54ef28da16b4ee": {
+      "id": "ed54ef28da16b4ee",
+      "canonical_job_key": "syneoshealth::engineer::india_other",
+      "title": "Sr Engineer",
+      "company": "Syneos Health",
+      "location": "Serilingampalli, Telangana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/sr-engineer-at-syneos-health-4504303255",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-19T08:43:41.278039+00:00",
+      "last_seen": "2026-12-19T08:43:41.278040+00:00"
     }
   }
 }
