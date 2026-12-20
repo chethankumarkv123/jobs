@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-19T08:43:47.123124+00:00",
-  "total_tracked": 1850,
+  "last_updated": "2026-12-20T08:47:49.196394+00:00",
+  "total_tracked": 1854,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2026-12-19T08:43:40.960988+00:00",
+      "last_seen": "2026-12-20T08:47:41.094369+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -26081,6 +26081,62 @@
       "application_status": "NEW",
       "first_seen": "2026-12-19T08:43:41.278039+00:00",
       "last_seen": "2026-12-19T08:43:41.278040+00:00"
+    },
+    "3a28d5c2631a3835": {
+      "id": "3a28d5c2631a3835",
+      "canonical_job_key": "mathco::administration,cloud::blr",
+      "title": "Senior Associate - Cloud Administration",
+      "company": "MathCo",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-associate-cloud-administration-at-mathco-4503364664",
+      "score": 39.5,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-20T08:47:37.235034+00:00",
+      "last_seen": "2026-12-20T08:47:37.235035+00:00"
+    },
+    "e0838761e3ee3059": {
+      "id": "e0838761e3ee3059",
+      "canonical_job_key": "infosys::engineer,observability,reliability,site::blr",
+      "title": "Site Reliability and Observability Engineer",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/site-reliability-and-observability-engineer-at-infosys-4503389711",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "PREVIOUSLY_REVIEWED",
+      "first_seen": "2026-12-20T08:47:38.425776+00:00",
+      "last_seen": "2026-12-20T08:47:38.425778+00:00"
+    },
+    "0e4026783c994232": {
+      "id": "0e4026783c994232",
+      "canonical_job_key": "morganstanley::&,analytics,data,director,engineer,reliability,site::india_other",
+      "title": "Site Reliability Engineer_Director_Data & Analytics",
+      "company": "Morgan Stanley",
+      "location": "Mumbai, Maharashtra, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-director-data-analytics-at-morgan-stanley-4503601296",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-20T08:47:38.728147+00:00",
+      "last_seen": "2026-12-20T08:47:38.728148+00:00"
+    },
+    "48b2c71e66818e54": {
+      "id": "48b2c71e66818e54",
+      "canonical_job_key": "synechron::&,ansible,engineer,gitops,jenkins,openshift,platform,terraform::blr",
+      "title": "OpenShift Platform Engineer – Terraform, Ansible, Jenkins & GitOps",
+      "company": "Synechron",
+      "location": "Bengaluru East, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/openshift-platform-engineer-%E2%80%93-terraform-ansible-jenkins-gitops-at-synechron-4487311058",
+      "score": 47.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-20T08:47:39.104851+00:00",
+      "last_seen": "2026-12-20T08:47:39.104853+00:00"
     }
   }
 }
