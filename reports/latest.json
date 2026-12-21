@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generated_at_ist": "2026-12-20 14:17:49 IST",
+    "generated_at_ist": "2026-12-21 15:19:41 IST",
     "candidate_profile": "Azure Cloud Engineer (4+ yrs total IT experience, LTIMindtree)",
-    "total_jobs_evaluated": 3,
-    "new_confirmed_openings": 0,
-    "needs_review_count": 3,
+    "total_jobs_evaluated": 7,
+    "new_confirmed_openings": 2,
+    "needs_review_count": 5,
     "already_applied_count": 0,
     "previously_reviewed_count": 1,
     "official_career_page_share_confirmed": "0.0% (Target >= 70%)",
@@ -12,82 +12,120 @@
   },
   "jobs": [
     {
-      "company": "Synechron",
-      "job_title": "OpenShift Platform Engineer – Terraform, Ansible, Jenkins & GitOps",
-      "location": "Bengaluru East, Karnataka, India",
+      "company": "Akkodis",
+      "job_title": "Azure Devops Engineer",
+      "location": "Bengaluru, Karnataka, India",
       "work_arrangement": "Hybrid Bengaluru",
       "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-19",
-      "last_verification_timestamp": "2026-12-20 08:47:39 UTC",
+      "original_posting_date": "2026-12-21",
+      "last_verification_timestamp": "2026-12-21 09:49:33 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [
+        "Azure",
+        "CI/CD",
+        "Docker"
+      ],
+      "missing_mandatory_skills": [
+        "Kubernetes",
+        "Linux",
         "Terraform",
         "Ansible"
+      ],
+      "estimated_profile_match_score": 50.5,
+      "score_reasons": [
+        "Core Tech: Matched 3/10 skill domains (Azure, CI/CD, Docker)",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: BENGALURU (10.0/10 pts)"
+      ],
+      "recommendation": "APPLY",
+      "reason_for_recommendation": "Strong technical fit (50.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
+      "source_url": "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-akkodis-4502868014",
+      "official_application_url": "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-akkodis-4502868014",
+      "canonical_job_key": "akkodis::azure,devops,engineer::blr",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Skan AI",
+      "job_title": "Senior DevOps Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "location_priority": "bengaluru",
+      "original_posting_date": "2026-12-21",
+      "last_verification_timestamp": "2026-12-21 09:49:33 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Azure",
+        "CI/CD",
+        "Docker"
+      ],
+      "missing_mandatory_skills": [
+        "Kubernetes",
+        "Linux",
+        "Terraform",
+        "Ansible"
+      ],
+      "estimated_profile_match_score": 50.5,
+      "score_reasons": [
+        "Core Tech: Matched 3/10 skill domains (Azure, CI/CD, Docker)",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: BENGALURU (10.0/10 pts)"
+      ],
+      "recommendation": "APPLY",
+      "reason_for_recommendation": "Strong technical fit (50.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
+      "source_url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-skan-ai-4503666466",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-skan-ai-4503666466",
+      "canonical_job_key": "skanai::devops,engineer::blr",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Lumber",
+      "job_title": "DevOps Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "location_priority": "bengaluru",
+      "original_posting_date": "2026-12-21",
+      "last_verification_timestamp": "2026-12-21 09:49:35 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "CI/CD",
+        "Docker"
       ],
       "missing_mandatory_skills": [
         "Azure",
         "Kubernetes",
         "Linux",
-        "CI/CD"
+        "Terraform"
       ],
       "estimated_profile_match_score": 47.0,
       "score_reasons": [
-        "Core Tech: Matched 2/10 skill domains (Terraform, Ansible)",
+        "Core Tech: Matched 2/10 skill domains (CI/CD, Docker)",
         "Duties: Aligned on Provisioning & IaC, Automation",
         "Experience: Unspecified in posting (Startup flexible)",
         "Location Fit: BENGALURU (10.0/10 pts)"
       ],
       "recommendation": "REVIEW",
       "reason_for_recommendation": "Partial technical match (47.0%) or location eligibility requires manual review",
-      "source_url": "https://in.linkedin.com/jobs/view/openshift-platform-engineer-%E2%80%93-terraform-ansible-jenkins-gitops-at-synechron-4487311058",
-      "official_application_url": "https://in.linkedin.com/jobs/view/openshift-platform-engineer-%E2%80%93-terraform-ansible-jenkins-gitops-at-synechron-4487311058",
-      "canonical_job_key": "synechron::&,ansible,engineer,gitops,jenkins,openshift,platform,terraform::blr",
+      "source_url": "https://in.linkedin.com/jobs/view/devops-engineer-at-lumber-4501698039",
+      "official_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-at-lumber-4501698039",
+      "canonical_job_key": "lumber::devops,engineer::blr",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
     {
-      "company": "Morgan Stanley",
-      "job_title": "Site Reliability Engineer_Director_Data & Analytics",
-      "location": "Mumbai, Maharashtra, India",
-      "work_arrangement": "Onsite India",
-      "location_priority": "india_other",
-      "original_posting_date": "2026-12-20",
-      "last_verification_timestamp": "2026-12-20 08:47:38 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
-      "relevant_technical_skills": [
-        "Monitoring"
-      ],
-      "missing_mandatory_skills": [
-        "Azure",
-        "Kubernetes",
-        "Linux",
-        "Terraform"
-      ],
-      "estimated_profile_match_score": 43.5,
-      "score_reasons": [
-        "Core Tech: Matched 1/10 skill domains (Monitoring)",
-        "Duties: Aligned on Provisioning & IaC, Incident Response & SRE",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: INDIA_OTHER (10.0/10 pts)"
-      ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
-      "source_url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-director-data-analytics-at-morgan-stanley-4503601296",
-      "official_application_url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-director-data-analytics-at-morgan-stanley-4503601296",
-      "canonical_job_key": "morganstanley::&,analytics,data,director,engineer,reliability,site::india_other",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "Infosys",
-      "job_title": "Site Reliability and Observability Engineer",
-      "location": "Bengaluru East, Karnataka, India",
+      "company": "Coforge",
+      "job_title": "SRE Engineer - Night Shift.",
+      "location": "Bengaluru, Karnataka, India",
       "work_arrangement": "Hybrid Bengaluru",
       "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-20",
-      "last_verification_timestamp": "2026-12-20 08:47:38 UTC",
+      "original_posting_date": "2026-12-21",
+      "last_verification_timestamp": "2026-12-21 09:49:36 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [
@@ -107,11 +145,113 @@
         "Location Fit: BENGALURU (10.0/10 pts)"
       ],
       "recommendation": "REVIEW",
-      "reason_for_recommendation": "Previously reviewed vacancy from earlier run (Day 2 of 3 display window). No duplicate application recommended.",
-      "source_url": "https://in.linkedin.com/jobs/view/site-reliability-and-observability-engineer-at-infosys-4503389711",
-      "official_application_url": "https://in.linkedin.com/jobs/view/site-reliability-and-observability-engineer-at-infosys-4503389711",
-      "canonical_job_key": "infosys::engineer,observability,reliability,site::blr",
-      "duplicate_check_result": "Previously discovered on 2026-12-19 (Duplicate cross-source merged).",
+      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/sre-engineer-night-shift-at-coforge-4502854167",
+      "official_application_url": "https://in.linkedin.com/jobs/view/sre-engineer-night-shift-at-coforge-4502854167",
+      "canonical_job_key": "coforge::engineer,night,shift,sre::blr",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Info Origin Inc.",
+      "job_title": "Cloud Computing Engineer (AWS + DevOps)",
+      "location": "Gondia, Maharashtra, India",
+      "work_arrangement": "Onsite India",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-21",
+      "last_verification_timestamp": "2026-12-21 09:49:36 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "CI/CD",
+        "Docker"
+      ],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 47.0,
+      "score_reasons": [
+        "Core Tech: Matched 2/10 skill domains (CI/CD, Docker)",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (47.0%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/cloud-computing-engineer-aws-%2B-devops-at-info-origin-inc-4503657380",
+      "official_application_url": "https://in.linkedin.com/jobs/view/cloud-computing-engineer-aws-%2B-devops-at-info-origin-inc-4503657380",
+      "canonical_job_key": "infoorigin::+,aws,cloud,computing,devops,engineer::india_other",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Gravity Infosolutions, Inc.",
+      "job_title": "DevOps & Cloud Engineer- Full Time",
+      "location": "Noida, Uttar Pradesh, India",
+      "work_arrangement": "Onsite India",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-21",
+      "last_verification_timestamp": "2026-12-21 09:49:36 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "CI/CD",
+        "Docker"
+      ],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 47.0,
+      "score_reasons": [
+        "Core Tech: Matched 2/10 skill domains (CI/CD, Docker)",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (47.0%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/devops-cloud-engineer-full-time-at-gravity-infosolutions-inc-4503654024",
+      "official_application_url": "https://in.linkedin.com/jobs/view/devops-cloud-engineer-full-time-at-gravity-infosolutions-inc-4503654024",
+      "canonical_job_key": "gravityinfosolutions::&,cloud,devops,engineer,full,time::india_other",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "InstaSupply",
+      "job_title": "Senior Backend Engineer (Postgres & Supabase)",
+      "location": "REMOTE (India)",
+      "work_arrangement": "Remote within India",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-15",
+      "last_verification_timestamp": "2026-12-21 09:49:34 UTC",
+      "required_experience": "4+ years",
+      "candidate_experience_fit": "Ideal Fit (4+ years vs candidate's 4.2 yrs total IT)",
+      "relevant_technical_skills": [],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 47.0,
+      "score_reasons": [
+        "Core Tech: Matched 0/10 skill domains ()",
+        "Duties: Aligned on Provisioning & IaC, Hardening & Compliance",
+        "Experience: Ideal Fit (4+ years vs candidate's 4.2 yrs total IT)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (47.0%) or location eligibility requires manual review",
+      "source_url": "https://instasupply.ca",
+      "official_application_url": "https://instasupply.ca",
+      "canonical_job_key": "instasupply::&,backend,engineer,postgres,supabase::india_other",
+      "duplicate_check_result": "Previously discovered on 2026-12-15 (Duplicate cross-source merged).",
       "previous_application_status": "PREVIOUSLY_REVIEWED"
     }
   ]
