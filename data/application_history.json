@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-21T09:49:41.852278+00:00",
-  "total_records": 1819,
+  "last_updated": "2026-12-22T09:38:29.174191+00:00",
+  "total_records": 1825,
   "applied_count": 0,
   "records": {
     "devzero::&,cloud,engineer,infrastructure,platform::blr": {
@@ -20,7 +20,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.361511+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.825300+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.138438+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Wellfound on 2026-10-20"
@@ -41,7 +41,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.361511+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.825734+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.138978+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Wellfound on 2026-10-20"
@@ -83,7 +83,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.362517+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-21T10:20:23.800745+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.141845+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Jobicy on 2026-10-20"
@@ -275,7 +275,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.367587+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.833324+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.149551+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -296,7 +296,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368179+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.833427+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.149734+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -317,7 +317,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368179+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.833525+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.149868+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -338,7 +338,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368487+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.833617+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.150001+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -359,7 +359,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368487+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.833713+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.150143+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -380,7 +380,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368997+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.833830+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.150274+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -401,7 +401,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368997+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.833917+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.150405+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -422,7 +422,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368997+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.834001+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.150532+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -443,7 +443,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368997+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.834091+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.150686+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -464,7 +464,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.369737+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.834171+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.150814+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -485,7 +485,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.369737+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.834262+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.150948+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -506,7 +506,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.369737+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.834353+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.151085+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -527,7 +527,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.370749+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.834443+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.151215+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -548,7 +548,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.370749+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.834533+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.151347+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -569,7 +569,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.370749+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.834626+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.151481+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -590,7 +590,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.371749+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.834731+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.151613+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -611,7 +611,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.371749+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.834827+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.151769+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -632,7 +632,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.372748+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-21T09:49:41.834917+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.151897+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -3999,7 +3999,7 @@
       ],
       "first_discovered_at": "2026-10-24T08:00:22.147290+00:00",
       "original_posting_date": "2026-10-24",
-      "last_verified_at": "2026-12-21T09:49:41.827534+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.147788+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Startup ATS Portals on 2026-10-24"
@@ -4576,7 +4576,7 @@
       ],
       "first_discovered_at": "2026-10-25T07:51:02.528873+00:00",
       "original_posting_date": "2026-10-25",
-      "last_verified_at": "2026-12-21T09:49:41.828094+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.148590+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Startup ATS Portals on 2026-10-25"
@@ -4639,7 +4639,7 @@
       ],
       "first_discovered_at": "2026-10-25T07:51:02.529129+00:00",
       "original_posting_date": "2026-10-25",
-      "last_verified_at": "2026-12-21T09:49:41.828438+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.148963+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Startup ATS Portals on 2026-10-25"
@@ -13572,7 +13572,7 @@
       ],
       "first_discovered_at": "2026-11-03T10:10:42.049015+00:00",
       "original_posting_date": "2026-11-03",
-      "last_verified_at": "2026-12-21T09:49:41.828350+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.148824+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Startup ATS Portals on 2026-11-03"
@@ -18044,7 +18044,7 @@
       ],
       "first_discovered_at": "2026-11-09T10:28:19.977453+00:00",
       "original_posting_date": "2026-11-09",
-      "last_verified_at": "2026-11-30T12:28:31.868676+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.145545+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-11-09"
@@ -25846,7 +25846,7 @@
       ],
       "first_discovered_at": "2026-11-21T10:20:23.801170+00:00",
       "original_posting_date": "2026-11-20",
-      "last_verified_at": "2026-12-21T09:49:41.827263+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.142305+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Jobicy on 2026-11-21"
@@ -28949,7 +28949,7 @@
       ],
       "first_discovered_at": "2026-11-26T11:35:31.207277+00:00",
       "original_posting_date": "2026-11-26",
-      "last_verified_at": "2026-12-21T09:49:41.828529+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.149090+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Startup ATS Portals on 2026-11-26"
@@ -29714,7 +29714,7 @@
       ],
       "first_discovered_at": "2026-11-27T11:29:52.402881+00:00",
       "original_posting_date": "2026-11-27",
-      "last_verified_at": "2026-12-21T09:49:41.827892+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.148298+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Startup ATS Portals on 2026-11-27"
@@ -31238,11 +31238,12 @@
         "https://in.linkedin.com/jobs/view/senior-platform-engineer-husky-india-guindy-chennai-at-husky-technologies-4500557932",
         "https://in.linkedin.com/jobs/view/senior-platform-engineer-husky-india-guindy-chennai-at-husky-technologies-4500908778",
         "https://in.linkedin.com/jobs/view/senior-platform-engineer-husky-india-guindy-chennai-at-husky-technologies-4503338666",
-        "https://in.linkedin.com/jobs/view/senior-platform-engineer-husky-india-guindy-chennai-at-husky-technologies-4503381992"
+        "https://in.linkedin.com/jobs/view/senior-platform-engineer-husky-india-guindy-chennai-at-husky-technologies-4503381992",
+        "https://in.linkedin.com/jobs/view/senior-platform-engineer-husky-india-guindy-chennai-at-husky-technologies-4504420488"
       ],
       "first_discovered_at": "2026-11-29T11:06:16.901065+00:00",
       "original_posting_date": "2026-11-29",
-      "last_verified_at": "2026-12-20T08:47:49.193901+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.147294+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-11-29"
@@ -31985,7 +31986,7 @@
       ],
       "first_discovered_at": "2026-11-30T12:28:31.867690+00:00",
       "original_posting_date": "2026-11-30",
-      "last_verified_at": "2026-11-30T12:28:31.872223+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.145313+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-11-30"
@@ -32310,7 +32311,7 @@
       ],
       "first_discovered_at": "2026-12-01T20:00:34.731914+00:00",
       "original_posting_date": "2026-12-01",
-      "last_verified_at": "2026-12-01T20:00:34.733600+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.145688+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-12-01"
@@ -32463,7 +32464,7 @@
       ],
       "first_discovered_at": "2026-12-01T20:00:34.736272+00:00",
       "original_posting_date": "2026-12-01",
-      "last_verified_at": "2026-12-21T09:49:41.828703+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.149346+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-12-01"
@@ -35315,11 +35316,12 @@
       "canonical_application_url": "https://in.linkedin.com/jobs/view/sr-cloud-engineer-azure-at-cirruslabs-4496440292",
       "all_source_urls": [
         "https://in.linkedin.com/jobs/view/senior-cloud-engineer-%E2%80%93-azure-at-cirruslabs-4496426824",
+        "https://in.linkedin.com/jobs/view/sr-azure-cloud-engineer-at-cirruslabs-4503157572",
         "https://in.linkedin.com/jobs/view/sr-cloud-engineer-azure-at-cirruslabs-4496440292"
       ],
       "first_discovered_at": "2026-12-07T12:14:22.307071+00:00",
       "original_posting_date": "2026-12-07",
-      "last_verified_at": "2026-12-07T12:14:22.307530+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.144960+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-12-07"
@@ -36369,7 +36371,7 @@
       ],
       "first_discovered_at": "2026-12-09T15:37:09.870912+00:00",
       "original_posting_date": "2026-12-09",
-      "last_verified_at": "2026-12-21T09:49:41.827077+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.141574+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Hacker News (Who is Hiring) on 2026-12-09"
@@ -37002,7 +37004,7 @@
       ],
       "first_discovered_at": "2026-12-10T17:22:08.815899+00:00",
       "original_posting_date": "2026-12-10",
-      "last_verified_at": "2026-12-21T09:49:41.826920+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.141364+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Hacker News (Who is Hiring) on 2026-12-10"
@@ -37593,7 +37595,7 @@
       ],
       "first_discovered_at": "2026-12-11T18:45:40.459392+00:00",
       "original_posting_date": "2026-12-10",
-      "last_verified_at": "2026-12-21T09:49:41.826755+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.141152+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Hacker News (Who is Hiring) on 2026-12-11"
@@ -38417,7 +38419,7 @@
       ],
       "first_discovered_at": "2026-12-15T22:16:24.268612+00:00",
       "original_posting_date": "2026-12-15",
-      "last_verified_at": "2026-12-21T09:49:41.826289+00:00",
+      "last_verified_at": "2026-12-22T09:38:29.140441+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Hacker News (Who is Hiring) on 2026-12-15"
@@ -39579,6 +39581,136 @@
       "status": "NEW",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-12-21"
+    },
+    "unisys::architect,cloud::india_other": {
+      "canonical_job_key": "unisys::architect,cloud::india_other",
+      "company": "Unisys",
+      "job_title": "Cloud Architect",
+      "location": "Worldwide Remote",
+      "work_arrangement": "Remote (Worldwide / India Eligible)",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://weworkremotely.com/remote-jobs/unisys-cloud-architect",
+      "all_source_urls": [
+        "https://weworkremotely.com/remote-jobs/unisys-cloud-architect",
+        "https://weworkremotely.com/remote-jobs/unisys-cloud-architect"
+      ],
+      "first_discovered_at": "2026-12-22T09:38:29.139592+00:00",
+      "original_posting_date": "Mon, 21 De",
+      "last_verified_at": "2026-12-22T09:38:29.139592+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via WeWorkRemotely on 2026-12-22"
+    },
+    "iqplusag::100%,22191,80,bizdevops,engineer,ict,professional,test::india_other": {
+      "canonical_job_key": "iqplusag::100%,22191,80,bizdevops,engineer,ict,professional,test::india_other",
+      "company": "IQ Plus AG",
+      "job_title": "Professional ICT Test Engineer / BizDevOps Engineer (22191 / 80–100%)",
+      "location": "Winterthur (Remote)",
+      "work_arrangement": "Remote (India Eligible)",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
+      "all_source_urls": [
+        "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
+        "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623"
+      ],
+      "first_discovered_at": "2026-12-22T09:38:29.142945+00:00",
+      "original_posting_date": "2026-12-21",
+      "last_verified_at": "2026-12-22T09:38:29.142945+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Arbeitnow on 2026-12-22"
+    },
+    "iqplusag::&,100%,22192,80,analyst,applikations,business,data,devops,entwickler::india_other": {
+      "canonical_job_key": "iqplusag::&,100%,22192,80,analyst,applikations,business,data,devops,entwickler::india_other",
+      "company": "IQ Plus AG",
+      "job_title": "Senior Applikations-Entwickler / Business Data Analyst & DevOps (22192 / 80–100%)",
+      "location": "Winterthur (Remote)",
+      "work_arrangement": "Remote (India Eligible)",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751",
+      "all_source_urls": [
+        "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751",
+        "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751"
+      ],
+      "first_discovered_at": "2026-12-22T09:38:29.143525+00:00",
+      "original_posting_date": "2026-12-21",
+      "last_verified_at": "2026-12-22T09:38:29.143525+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via Arbeitnow on 2026-12-22"
+    },
+    "sapiens::azure,cloud,engineer::blr": {
+      "canonical_job_key": "sapiens::azure,cloud,engineer::blr",
+      "company": "Sapiens",
+      "job_title": "Azure Cloud Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/azure-cloud-engineer-at-sapiens-4504009846",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/azure-cloud-engineer-at-sapiens-4504009846"
+      ],
+      "first_discovered_at": "2026-12-22T09:38:29.144406+00:00",
+      "original_posting_date": "2026-12-21",
+      "last_verified_at": "2026-12-22T09:38:29.145430+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-22"
+    },
+    "jumpcloud::developer,engineer,experience,india,software::blr": {
+      "canonical_job_key": "jumpcloud::developer,engineer,experience,india,software::blr",
+      "company": "JumpCloud",
+      "job_title": "Software Engineer, Developer Experience - India",
+      "location": "Bengaluru East, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/software-engineer-developer-experience-india-at-jumpcloud-4503162438",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/software-engineer-developer-experience-india-at-jumpcloud-4503162438"
+      ],
+      "first_discovered_at": "2026-12-22T09:38:29.145954+00:00",
+      "original_posting_date": "2026-12-22",
+      "last_verified_at": "2026-12-22T09:38:29.147493+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-22"
+    },
+    "societegeneraleglobalsolutioncentre::consultant,engineer,software::blr": {
+      "canonical_job_key": "societegeneraleglobalsolutioncentre::consultant,engineer,software::blr",
+      "company": "Societe Generale Global Solution Centre",
+      "job_title": "Consultant Software Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/consultant-software-engineer-at-societe-generale-global-solution-centre-4499290280",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/consultant-software-engineer-at-societe-generale-global-solution-centre-4499290280",
+        "https://in.linkedin.com/jobs/view/consultant-software-engineer-at-societe-generale-global-solution-centre-4499290280"
+      ],
+      "first_discovered_at": "2026-12-22T09:38:29.146464+00:00",
+      "original_posting_date": "2026-12-21",
+      "last_verified_at": "2026-12-22T09:38:29.146464+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-22"
     }
   }
 }

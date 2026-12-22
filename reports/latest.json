@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generated_at_ist": "2026-12-21 15:19:41 IST",
+    "generated_at_ist": "2026-12-22 15:08:29 IST",
     "candidate_profile": "Azure Cloud Engineer (4+ yrs total IT experience, LTIMindtree)",
-    "total_jobs_evaluated": 7,
+    "total_jobs_evaluated": 4,
     "new_confirmed_openings": 2,
-    "needs_review_count": 5,
+    "needs_review_count": 2,
     "already_applied_count": 0,
     "previously_reviewed_count": 1,
     "official_career_page_share_confirmed": "0.0% (Target >= 70%)",
@@ -12,154 +12,48 @@
   },
   "jobs": [
     {
-      "company": "Akkodis",
-      "job_title": "Azure Devops Engineer",
-      "location": "Bengaluru, Karnataka, India",
-      "work_arrangement": "Hybrid Bengaluru",
-      "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-21",
-      "last_verification_timestamp": "2026-12-21 09:49:33 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "company": "Unisys",
+      "job_title": "Cloud Architect",
+      "location": "Worldwide Remote",
+      "work_arrangement": "Remote (Worldwide / India Eligible)",
+      "location_priority": "india_other",
+      "original_posting_date": "Mon, 21 De",
+      "last_verification_timestamp": "2026-12-22 09:38:23 UTC",
+      "required_experience": "5-7 years",
+      "candidate_experience_fit": "Ideal Fit (5-7 years vs candidate's 4.2 yrs total IT)",
       "relevant_technical_skills": [
-        "Azure",
-        "CI/CD",
-        "Docker"
+        "Terraform",
+        "CI/CD"
       ],
       "missing_mandatory_skills": [
+        "Azure",
         "Kubernetes",
         "Linux",
-        "Terraform",
         "Ansible"
       ],
-      "estimated_profile_match_score": 50.5,
+      "estimated_profile_match_score": 57.0,
       "score_reasons": [
-        "Core Tech: Matched 3/10 skill domains (Azure, CI/CD, Docker)",
-        "Duties: Aligned on Provisioning & IaC, Automation",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: BENGALURU (10.0/10 pts)"
+        "Core Tech: Matched 2/10 skill domains (Terraform, CI/CD)",
+        "Duties: Aligned on Provisioning & IaC, Hardening & Compliance",
+        "Experience: Ideal Fit (5-7 years vs candidate's 4.2 yrs total IT)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
       ],
       "recommendation": "APPLY",
-      "reason_for_recommendation": "Strong technical fit (50.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
-      "source_url": "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-akkodis-4502868014",
-      "official_application_url": "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-akkodis-4502868014",
-      "canonical_job_key": "akkodis::azure,devops,engineer::blr",
+      "reason_for_recommendation": "Strong technical fit (57.0%), direct employer verified opening via WeWorkRemotely",
+      "source_url": "https://weworkremotely.com/remote-jobs/unisys-cloud-architect",
+      "official_application_url": "https://weworkremotely.com/remote-jobs/unisys-cloud-architect",
+      "canonical_job_key": "unisys::architect,cloud::india_other",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
     {
-      "company": "Skan AI",
-      "job_title": "Senior DevOps Engineer",
-      "location": "Bengaluru, Karnataka, India",
-      "work_arrangement": "Hybrid Bengaluru",
-      "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-21",
-      "last_verification_timestamp": "2026-12-21 09:49:33 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
-      "relevant_technical_skills": [
-        "Azure",
-        "CI/CD",
-        "Docker"
-      ],
-      "missing_mandatory_skills": [
-        "Kubernetes",
-        "Linux",
-        "Terraform",
-        "Ansible"
-      ],
-      "estimated_profile_match_score": 50.5,
-      "score_reasons": [
-        "Core Tech: Matched 3/10 skill domains (Azure, CI/CD, Docker)",
-        "Duties: Aligned on Provisioning & IaC, Automation",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: BENGALURU (10.0/10 pts)"
-      ],
-      "recommendation": "APPLY",
-      "reason_for_recommendation": "Strong technical fit (50.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
-      "source_url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-skan-ai-4503666466",
-      "official_application_url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-skan-ai-4503666466",
-      "canonical_job_key": "skanai::devops,engineer::blr",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "Lumber",
-      "job_title": "DevOps Engineer",
-      "location": "Bengaluru, Karnataka, India",
-      "work_arrangement": "Hybrid Bengaluru",
-      "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-21",
-      "last_verification_timestamp": "2026-12-21 09:49:35 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
-      "relevant_technical_skills": [
-        "CI/CD",
-        "Docker"
-      ],
-      "missing_mandatory_skills": [
-        "Azure",
-        "Kubernetes",
-        "Linux",
-        "Terraform"
-      ],
-      "estimated_profile_match_score": 47.0,
-      "score_reasons": [
-        "Core Tech: Matched 2/10 skill domains (CI/CD, Docker)",
-        "Duties: Aligned on Provisioning & IaC, Automation",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: BENGALURU (10.0/10 pts)"
-      ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (47.0%) or location eligibility requires manual review",
-      "source_url": "https://in.linkedin.com/jobs/view/devops-engineer-at-lumber-4501698039",
-      "official_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-at-lumber-4501698039",
-      "canonical_job_key": "lumber::devops,engineer::blr",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "Coforge",
-      "job_title": "SRE Engineer - Night Shift.",
-      "location": "Bengaluru, Karnataka, India",
-      "work_arrangement": "Hybrid Bengaluru",
-      "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-21",
-      "last_verification_timestamp": "2026-12-21 09:49:36 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
-      "relevant_technical_skills": [
-        "Monitoring"
-      ],
-      "missing_mandatory_skills": [
-        "Azure",
-        "Kubernetes",
-        "Linux",
-        "Terraform"
-      ],
-      "estimated_profile_match_score": 43.5,
-      "score_reasons": [
-        "Core Tech: Matched 1/10 skill domains (Monitoring)",
-        "Duties: Aligned on Provisioning & IaC, Incident Response & SRE",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: BENGALURU (10.0/10 pts)"
-      ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
-      "source_url": "https://in.linkedin.com/jobs/view/sre-engineer-night-shift-at-coforge-4502854167",
-      "official_application_url": "https://in.linkedin.com/jobs/view/sre-engineer-night-shift-at-coforge-4502854167",
-      "canonical_job_key": "coforge::engineer,night,shift,sre::blr",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "Info Origin Inc.",
-      "job_title": "Cloud Computing Engineer (AWS + DevOps)",
-      "location": "Gondia, Maharashtra, India",
-      "work_arrangement": "Onsite India",
+      "company": "IQ Plus AG",
+      "job_title": "Senior Applikations-Entwickler / Business Data Analyst & DevOps (22192 / 80–100%)",
+      "location": "Winterthur (Remote)",
+      "work_arrangement": "Remote (India Eligible)",
       "location_priority": "india_other",
       "original_posting_date": "2026-12-21",
-      "last_verification_timestamp": "2026-12-21 09:49:36 UTC",
+      "last_verification_timestamp": "2026-12-22 09:38:24 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [
@@ -172,7 +66,42 @@
         "Linux",
         "Terraform"
       ],
-      "estimated_profile_match_score": 47.0,
+      "estimated_profile_match_score": 51.0,
+      "score_reasons": [
+        "Core Tech: Matched 2/10 skill domains (CI/CD, Docker)",
+        "Duties: Aligned on Provisioning & IaC, Cloud Operations & Patching, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "APPLY",
+      "reason_for_recommendation": "Strong technical fit (51.0%), direct employer verified opening via Arbeitnow",
+      "source_url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751",
+      "official_application_url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751",
+      "canonical_job_key": "iqplusag::&,100%,22192,80,analyst,applikations,business,data,devops,entwickler::india_other",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "IQ Plus AG",
+      "job_title": "Professional ICT Test Engineer / BizDevOps Engineer (22191 / 80–100%)",
+      "location": "Winterthur (Remote)",
+      "work_arrangement": "Remote (India Eligible)",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-21",
+      "last_verification_timestamp": "2026-12-22 09:38:24 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "CI/CD",
+        "Docker"
+      ],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 49.0,
       "score_reasons": [
         "Core Tech: Matched 2/10 skill domains (CI/CD, Docker)",
         "Duties: Aligned on Provisioning & IaC, Automation",
@@ -180,45 +109,10 @@
         "Location Fit: INDIA_OTHER (10.0/10 pts)"
       ],
       "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (47.0%) or location eligibility requires manual review",
-      "source_url": "https://in.linkedin.com/jobs/view/cloud-computing-engineer-aws-%2B-devops-at-info-origin-inc-4503657380",
-      "official_application_url": "https://in.linkedin.com/jobs/view/cloud-computing-engineer-aws-%2B-devops-at-info-origin-inc-4503657380",
-      "canonical_job_key": "infoorigin::+,aws,cloud,computing,devops,engineer::india_other",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "Gravity Infosolutions, Inc.",
-      "job_title": "DevOps & Cloud Engineer- Full Time",
-      "location": "Noida, Uttar Pradesh, India",
-      "work_arrangement": "Onsite India",
-      "location_priority": "india_other",
-      "original_posting_date": "2026-12-21",
-      "last_verification_timestamp": "2026-12-21 09:49:36 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
-      "relevant_technical_skills": [
-        "CI/CD",
-        "Docker"
-      ],
-      "missing_mandatory_skills": [
-        "Azure",
-        "Kubernetes",
-        "Linux",
-        "Terraform"
-      ],
-      "estimated_profile_match_score": 47.0,
-      "score_reasons": [
-        "Core Tech: Matched 2/10 skill domains (CI/CD, Docker)",
-        "Duties: Aligned on Provisioning & IaC, Automation",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: INDIA_OTHER (10.0/10 pts)"
-      ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (47.0%) or location eligibility requires manual review",
-      "source_url": "https://in.linkedin.com/jobs/view/devops-cloud-engineer-full-time-at-gravity-infosolutions-inc-4503654024",
-      "official_application_url": "https://in.linkedin.com/jobs/view/devops-cloud-engineer-full-time-at-gravity-infosolutions-inc-4503654024",
-      "canonical_job_key": "gravityinfosolutions::&,cloud,devops,engineer,full,time::india_other",
+      "reason_for_recommendation": "Partial technical match (49.0%) or location eligibility requires manual review",
+      "source_url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
+      "official_application_url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
+      "canonical_job_key": "iqplusag::100%,22191,80,bizdevops,engineer,ict,professional,test::india_other",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
@@ -229,7 +123,7 @@
       "work_arrangement": "Remote within India",
       "location_priority": "india_other",
       "original_posting_date": "2026-12-15",
-      "last_verification_timestamp": "2026-12-21 09:49:34 UTC",
+      "last_verification_timestamp": "2026-12-22 09:38:23 UTC",
       "required_experience": "4+ years",
       "candidate_experience_fit": "Ideal Fit (4+ years vs candidate's 4.2 yrs total IT)",
       "relevant_technical_skills": [],

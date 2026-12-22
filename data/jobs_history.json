@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-21T09:49:41.834986+00:00",
-  "total_tracked": 1863,
+  "last_updated": "2026-12-22T09:38:29.151988+00:00",
+  "total_tracked": 1869,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2026-12-21T09:49:37.850066+00:00",
+      "last_seen": "2026-12-22T09:38:26.319849+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -26150,7 +26150,8 @@
       "recommendation": "REVIEW",
       "application_status": "PREVIOUSLY_REVIEWED",
       "first_seen": "2026-12-21T09:49:34.261542+00:00",
-      "last_seen": "2026-12-21T09:49:34.261550+00:00"
+      "last_seen": "2026-12-22T09:38:23.744520+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "944d1288e9f29776": {
       "id": "944d1288e9f29776",
@@ -26263,6 +26264,90 @@
       "application_status": "NEW",
       "first_seen": "2026-12-21T09:49:36.361373+00:00",
       "last_seen": "2026-12-21T09:49:36.361375+00:00"
+    },
+    "9e7d13388d1d50b0": {
+      "id": "9e7d13388d1d50b0",
+      "canonical_job_key": "unisys::architect,cloud::india_other",
+      "title": "Cloud Architect",
+      "company": "Unisys",
+      "location": "Worldwide Remote",
+      "source_name": "WeWorkRemotely",
+      "official_application_url": "https://weworkremotely.com/remote-jobs/unisys-cloud-architect",
+      "score": 57.0,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-22T09:38:23.349403+00:00",
+      "last_seen": "2026-12-22T09:38:23.349409+00:00"
+    },
+    "274be0594a73feeb": {
+      "id": "274be0594a73feeb",
+      "canonical_job_key": "iqplusag::100%,22191,80,bizdevops,engineer,ict,professional,test::india_other",
+      "title": "Professional ICT Test Engineer / BizDevOps Engineer (22191 / 80–100%)",
+      "company": "IQ Plus AG",
+      "location": "Winterthur (Remote)",
+      "source_name": "Arbeitnow",
+      "official_application_url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
+      "score": 49.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-22T09:38:24.643670+00:00",
+      "last_seen": "2026-12-22T09:38:24.643674+00:00"
+    },
+    "f6498b073ec2c7ed": {
+      "id": "f6498b073ec2c7ed",
+      "canonical_job_key": "iqplusag::&,100%,22192,80,analyst,applikations,business,data,devops,entwickler::india_other",
+      "title": "Senior Applikations-Entwickler / Business Data Analyst & DevOps (22192 / 80–100%)",
+      "company": "IQ Plus AG",
+      "location": "Winterthur (Remote)",
+      "source_name": "Arbeitnow",
+      "official_application_url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751",
+      "score": 51.0,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-22T09:38:24.644265+00:00",
+      "last_seen": "2026-12-22T09:38:24.644268+00:00"
+    },
+    "fab0928dd50b47db": {
+      "id": "fab0928dd50b47db",
+      "canonical_job_key": "sapiens::azure,cloud,engineer::blr",
+      "title": "Azure Cloud Engineer",
+      "company": "Sapiens",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/azure-cloud-engineer-at-sapiens-4504009846",
+      "score": 39.5,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-22T09:38:23.423918+00:00",
+      "last_seen": "2026-12-22T09:38:23.423924+00:00"
+    },
+    "50f23f127e4fb30b": {
+      "id": "50f23f127e4fb30b",
+      "canonical_job_key": "jumpcloud::developer,engineer,experience,india,software::blr",
+      "title": "Software Engineer, Developer Experience - India",
+      "company": "JumpCloud",
+      "location": "Bengaluru East, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/software-engineer-developer-experience-india-at-jumpcloud-4503162438",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-22T09:38:25.287861+00:00",
+      "last_seen": "2026-12-22T09:38:25.287865+00:00"
+    },
+    "3df2d867c3a002b4": {
+      "id": "3df2d867c3a002b4",
+      "canonical_job_key": "societegeneraleglobalsolutioncentre::consultant,engineer,software::blr",
+      "title": "Consultant Software Engineer",
+      "company": "Societe Generale Global Solution Centre",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/consultant-software-engineer-at-societe-generale-global-solution-centre-4499290280",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-22T09:38:25.288009+00:00",
+      "last_seen": "2026-12-22T09:38:25.288012+00:00"
     }
   }
 }
