@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generated_at_ist": "2026-12-22 15:08:29 IST",
+    "generated_at_ist": "2026-12-23 14:45:40 IST",
     "candidate_profile": "Azure Cloud Engineer (4+ yrs total IT experience, LTIMindtree)",
-    "total_jobs_evaluated": 4,
-    "new_confirmed_openings": 2,
-    "needs_review_count": 2,
+    "total_jobs_evaluated": 15,
+    "new_confirmed_openings": 6,
+    "needs_review_count": 9,
     "already_applied_count": 0,
     "previously_reviewed_count": 1,
     "official_career_page_share_confirmed": "0.0% (Target >= 70%)",
@@ -12,48 +12,221 @@
   },
   "jobs": [
     {
-      "company": "Unisys",
-      "job_title": "Cloud Architect",
-      "location": "Worldwide Remote",
-      "work_arrangement": "Remote (Worldwide / India Eligible)",
-      "location_priority": "india_other",
-      "original_posting_date": "Mon, 21 De",
-      "last_verification_timestamp": "2026-12-22 09:38:23 UTC",
-      "required_experience": "5-7 years",
-      "candidate_experience_fit": "Ideal Fit (5-7 years vs candidate's 4.2 yrs total IT)",
+      "company": "Tarento Group",
+      "job_title": "Azure DevOps",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "location_priority": "bengaluru",
+      "original_posting_date": "2026-12-23",
+      "last_verification_timestamp": "2026-12-23 09:15:32 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [
-        "Terraform",
-        "CI/CD"
+        "Azure",
+        "CI/CD",
+        "Docker"
       ],
       "missing_mandatory_skills": [
-        "Azure",
         "Kubernetes",
         "Linux",
+        "Terraform",
         "Ansible"
       ],
-      "estimated_profile_match_score": 57.0,
+      "estimated_profile_match_score": 50.5,
       "score_reasons": [
-        "Core Tech: Matched 2/10 skill domains (Terraform, CI/CD)",
-        "Duties: Aligned on Provisioning & IaC, Hardening & Compliance",
-        "Experience: Ideal Fit (5-7 years vs candidate's 4.2 yrs total IT)",
-        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+        "Core Tech: Matched 3/10 skill domains (Azure, CI/CD, Docker)",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: BENGALURU (10.0/10 pts)"
       ],
       "recommendation": "APPLY",
-      "reason_for_recommendation": "Strong technical fit (57.0%), direct employer verified opening via WeWorkRemotely",
-      "source_url": "https://weworkremotely.com/remote-jobs/unisys-cloud-architect",
-      "official_application_url": "https://weworkremotely.com/remote-jobs/unisys-cloud-architect",
-      "canonical_job_key": "unisys::architect,cloud::india_other",
+      "reason_for_recommendation": "Strong technical fit (50.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
+      "source_url": "https://in.linkedin.com/jobs/view/azure-devops-at-tarento-group-4503581447",
+      "official_application_url": "https://in.linkedin.com/jobs/view/azure-devops-at-tarento-group-4503581447",
+      "canonical_job_key": "tarentogroup::azure,devops::blr",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
     {
-      "company": "IQ Plus AG",
-      "job_title": "Senior Applikations-Entwickler / Business Data Analyst & DevOps (22192 / 80–100%)",
-      "location": "Winterthur (Remote)",
-      "work_arrangement": "Remote (India Eligible)",
+      "company": "Tarento Group",
+      "job_title": "DevOps Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "location_priority": "bengaluru",
+      "original_posting_date": "2026-12-23",
+      "last_verification_timestamp": "2026-12-23 09:15:33 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Azure",
+        "CI/CD",
+        "Docker"
+      ],
+      "missing_mandatory_skills": [
+        "Kubernetes",
+        "Linux",
+        "Terraform",
+        "Ansible"
+      ],
+      "estimated_profile_match_score": 50.5,
+      "score_reasons": [
+        "Core Tech: Matched 3/10 skill domains (Azure, CI/CD, Docker)",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: BENGALURU (10.0/10 pts)"
+      ],
+      "recommendation": "APPLY",
+      "reason_for_recommendation": "Strong technical fit (50.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
+      "source_url": "https://in.linkedin.com/jobs/view/devops-engineer-at-tarento-group-4505690406",
+      "official_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-at-tarento-group-4505690406",
+      "canonical_job_key": "tarentogroup::devops,engineer::blr",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Hitachi Energy",
+      "job_title": "Senior DevOps Architect - AICC",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "location_priority": "bengaluru",
+      "original_posting_date": "2026-12-22",
+      "last_verification_timestamp": "2026-12-23 09:15:33 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Azure",
+        "CI/CD",
+        "Docker"
+      ],
+      "missing_mandatory_skills": [
+        "Kubernetes",
+        "Linux",
+        "Terraform",
+        "Ansible"
+      ],
+      "estimated_profile_match_score": 50.5,
+      "score_reasons": [
+        "Core Tech: Matched 3/10 skill domains (Azure, CI/CD, Docker)",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: BENGALURU (10.0/10 pts)"
+      ],
+      "recommendation": "APPLY",
+      "reason_for_recommendation": "Strong technical fit (50.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
+      "source_url": "https://in.linkedin.com/jobs/view/senior-devops-architect-aicc-at-hitachi-energy-4496390063",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-devops-architect-aicc-at-hitachi-energy-4496390063",
+      "canonical_job_key": "hitachienergy::aicc,architect,devops::blr",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Hexaware Technologies",
+      "job_title": "Cloud  Platform Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "location_priority": "bengaluru",
+      "original_posting_date": "2026-12-23",
+      "last_verification_timestamp": "2026-12-23 09:15:32 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Azure"
+      ],
+      "missing_mandatory_skills": [
+        "Kubernetes",
+        "Linux",
+        "Terraform",
+        "Ansible"
+      ],
+      "estimated_profile_match_score": 43.5,
+      "score_reasons": [
+        "Core Tech: Matched 1/10 skill domains (Azure)",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: BENGALURU (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/cloud-platform-engineer-at-hexaware-technologies-4504626794",
+      "official_application_url": "https://in.linkedin.com/jobs/view/cloud-platform-engineer-at-hexaware-technologies-4504626794",
+      "canonical_job_key": "hexaware::cloud,engineer,platform::blr",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Hexaware Technologies",
+      "job_title": "Infrastructure Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "location_priority": "bengaluru",
+      "original_posting_date": "2026-12-22",
+      "last_verification_timestamp": "2026-12-23 09:15:32 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Azure"
+      ],
+      "missing_mandatory_skills": [
+        "Kubernetes",
+        "Linux",
+        "Terraform",
+        "Ansible"
+      ],
+      "estimated_profile_match_score": 43.5,
+      "score_reasons": [
+        "Core Tech: Matched 1/10 skill domains (Azure)",
+        "Duties: Aligned on Provisioning & IaC, Cloud Operations & Patching",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: BENGALURU (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/infrastructure-engineer-at-hexaware-technologies-4504462542",
+      "official_application_url": "https://in.linkedin.com/jobs/view/infrastructure-engineer-at-hexaware-technologies-4504462542",
+      "canonical_job_key": "hexaware::engineer,infrastructure::blr",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "The Standard India",
+      "job_title": "CAT II - Platform Engineer III",
+      "location": "Bengaluru East, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "location_priority": "bengaluru",
+      "original_posting_date": "2026-12-22",
+      "last_verification_timestamp": "2026-12-23 09:15:36 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 40.0,
+      "score_reasons": [
+        "Core Tech: Matched 0/10 skill domains ()",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: BENGALURU (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (40.0%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/cat-ii-platform-engineer-iii-at-the-standard-india-4504451266",
+      "official_application_url": "https://in.linkedin.com/jobs/view/cat-ii-platform-engineer-iii-at-the-standard-india-4504451266",
+      "canonical_job_key": "standardindia::cat,engineer,ii,iii,platform::blr",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "PPFAS Mutual Fund",
+      "job_title": "DevOps & Cloud Infrastructure Engineer",
+      "location": "Mumbai, Maharashtra, India",
+      "work_arrangement": "Onsite India",
       "location_priority": "india_other",
-      "original_posting_date": "2026-12-21",
-      "last_verification_timestamp": "2026-12-22 09:38:24 UTC",
+      "original_posting_date": "2026-12-22",
+      "last_verification_timestamp": "2026-12-23 09:15:34 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [
@@ -74,21 +247,93 @@
         "Location Fit: INDIA_OTHER (10.0/10 pts)"
       ],
       "recommendation": "APPLY",
-      "reason_for_recommendation": "Strong technical fit (51.0%), direct employer verified opening via Arbeitnow",
-      "source_url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751",
-      "official_application_url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751",
-      "canonical_job_key": "iqplusag::&,100%,22192,80,analyst,applikations,business,data,devops,entwickler::india_other",
+      "reason_for_recommendation": "Strong technical fit (51.0%), verified employer opening on LinkedIn past 24h feed, direct application route",
+      "source_url": "https://in.linkedin.com/jobs/view/devops-cloud-infrastructure-engineer-at-ppfas-mutual-fund-4505175188",
+      "official_application_url": "https://in.linkedin.com/jobs/view/devops-cloud-infrastructure-engineer-at-ppfas-mutual-fund-4505175188",
+      "canonical_job_key": "ppfasmutualfund::&,cloud,devops,engineer,infrastructure::india_other",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
     {
-      "company": "IQ Plus AG",
-      "job_title": "Professional ICT Test Engineer / BizDevOps Engineer (22191 / 80–100%)",
-      "location": "Winterthur (Remote)",
-      "work_arrangement": "Remote (India Eligible)",
+      "company": "Coditude",
+      "job_title": "Azure Cloud Engineer (Platform & DevOps)New",
+      "location": "Pune/Pimpri-Chinchwad Area",
+      "work_arrangement": "Remote",
       "location_priority": "india_other",
-      "original_posting_date": "2026-12-21",
-      "last_verification_timestamp": "2026-12-22 09:38:24 UTC",
+      "original_posting_date": "2026-12-23",
+      "last_verification_timestamp": "2026-12-23 09:15:33 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Azure",
+        "CI/CD",
+        "Docker"
+      ],
+      "missing_mandatory_skills": [
+        "Kubernetes",
+        "Linux",
+        "Terraform",
+        "Ansible"
+      ],
+      "estimated_profile_match_score": 50.5,
+      "score_reasons": [
+        "Core Tech: Matched 3/10 skill domains (Azure, CI/CD, Docker)",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "APPLY",
+      "reason_for_recommendation": "Strong technical fit (50.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
+      "source_url": "https://in.linkedin.com/jobs/view/azure-cloud-engineer-platform-devops-new-at-coditude-4505611181",
+      "official_application_url": "https://in.linkedin.com/jobs/view/azure-cloud-engineer-platform-devops-new-at-coditude-4505611181",
+      "canonical_job_key": "coditude::&,azure,cloud,devops,engineer,new,platform::india_other",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Whitefield Careers",
+      "job_title": "Senior Azure DevOps Engineer",
+      "location": "Mumbai Metropolitan Region",
+      "work_arrangement": "Remote",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-22",
+      "last_verification_timestamp": "2026-12-23 09:15:33 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Azure",
+        "CI/CD",
+        "Docker"
+      ],
+      "missing_mandatory_skills": [
+        "Kubernetes",
+        "Linux",
+        "Terraform",
+        "Ansible"
+      ],
+      "estimated_profile_match_score": 50.5,
+      "score_reasons": [
+        "Core Tech: Matched 3/10 skill domains (Azure, CI/CD, Docker)",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "APPLY",
+      "reason_for_recommendation": "Strong technical fit (50.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
+      "source_url": "https://in.linkedin.com/jobs/view/senior-azure-devops-engineer-at-whitefield-careers-4504457028",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-azure-devops-engineer-at-whitefield-careers-4504457028",
+      "canonical_job_key": "whitefieldcareers::azure,devops,engineer::india_other",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "UST",
+      "job_title": "AWS DevOps Engineer",
+      "location": "Trivandrum, Kerala, India",
+      "work_arrangement": "Onsite India",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-23",
+      "last_verification_timestamp": "2026-12-23 09:15:35 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [
@@ -101,7 +346,7 @@
         "Linux",
         "Terraform"
       ],
-      "estimated_profile_match_score": 49.0,
+      "estimated_profile_match_score": 47.0,
       "score_reasons": [
         "Core Tech: Matched 2/10 skill domains (CI/CD, Docker)",
         "Duties: Aligned on Provisioning & IaC, Automation",
@@ -109,10 +354,144 @@
         "Location Fit: INDIA_OTHER (10.0/10 pts)"
       ],
       "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (49.0%) or location eligibility requires manual review",
-      "source_url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
-      "official_application_url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
-      "canonical_job_key": "iqplusag::100%,22191,80,bizdevops,engineer,ict,professional,test::india_other",
+      "reason_for_recommendation": "Partial technical match (47.0%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/aws-devops-engineer-at-ust-4503578271",
+      "official_application_url": "https://in.linkedin.com/jobs/view/aws-devops-engineer-at-ust-4503578271",
+      "canonical_job_key": "ust::aws,devops,engineer::india_other",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "True Tech Professionals",
+      "job_title": "Platform Engineer",
+      "location": "Gurugram, Haryana, India",
+      "work_arrangement": "Onsite India",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-22",
+      "last_verification_timestamp": "2026-12-23 09:15:33 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Azure"
+      ],
+      "missing_mandatory_skills": [
+        "Kubernetes",
+        "Linux",
+        "Terraform",
+        "Ansible"
+      ],
+      "estimated_profile_match_score": 43.5,
+      "score_reasons": [
+        "Core Tech: Matched 1/10 skill domains (Azure)",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/platform-engineer-at-true-tech-professionals-4504441853",
+      "official_application_url": "https://in.linkedin.com/jobs/view/platform-engineer-at-true-tech-professionals-4504441853",
+      "canonical_job_key": "truetechprofessionals::engineer,platform::india_other",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "SS&C Technologies",
+      "job_title": "Site Reliability Engineer",
+      "location": "Hyderabad, Telangana, India",
+      "work_arrangement": "Onsite India",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-22",
+      "last_verification_timestamp": "2026-12-23 09:15:35 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Monitoring"
+      ],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 43.5,
+      "score_reasons": [
+        "Core Tech: Matched 1/10 skill domains (Monitoring)",
+        "Duties: Aligned on Provisioning & IaC, Incident Response & SRE",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-ss-c-technologies-4505189040",
+      "official_application_url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-ss-c-technologies-4505189040",
+      "canonical_job_key": "ss&c::engineer,reliability,site::india_other",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Pythian",
+      "job_title": "Site Reliability Engineer",
+      "location": "Greater Hyderabad Area",
+      "work_arrangement": "Remote",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-22",
+      "last_verification_timestamp": "2026-12-23 09:15:35 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Monitoring"
+      ],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 43.5,
+      "score_reasons": [
+        "Core Tech: Matched 1/10 skill domains (Monitoring)",
+        "Duties: Aligned on Provisioning & IaC, Incident Response & SRE",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-pythian-4494539773",
+      "official_application_url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-pythian-4494539773",
+      "canonical_job_key": "pythian::engineer,reliability,site::india_other",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Whitefield Careers",
+      "job_title": "Senior Cloud & On-Prem Infrastructure Engineer",
+      "location": "Mumbai Metropolitan Region",
+      "work_arrangement": "Remote",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-22",
+      "last_verification_timestamp": "2026-12-23 09:15:34 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 40.0,
+      "score_reasons": [
+        "Core Tech: Matched 0/10 skill domains ()",
+        "Duties: Aligned on Provisioning & IaC, Cloud Operations & Patching",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (40.0%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/senior-cloud-on-prem-infrastructure-engineer-at-whitefield-careers-4504435814",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-cloud-on-prem-infrastructure-engineer-at-whitefield-careers-4504435814",
+      "canonical_job_key": "whitefieldcareers::&,cloud,engineer,infrastructure,on,prem::india_other",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
@@ -123,7 +502,7 @@
       "work_arrangement": "Remote within India",
       "location_priority": "india_other",
       "original_posting_date": "2026-12-15",
-      "last_verification_timestamp": "2026-12-22 09:38:23 UTC",
+      "last_verification_timestamp": "2026-12-23 09:15:33 UTC",
       "required_experience": "4+ years",
       "candidate_experience_fit": "Ideal Fit (4+ years vs candidate's 4.2 yrs total IT)",
       "relevant_technical_skills": [],

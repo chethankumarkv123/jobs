@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-22T09:38:29.174191+00:00",
-  "total_records": 1825,
+  "last_updated": "2026-12-23T09:15:40.813114+00:00",
+  "total_records": 1839,
   "applied_count": 0,
   "records": {
     "devzero::&,cloud,engineer,infrastructure,platform::blr": {
@@ -20,7 +20,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.361511+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.138438+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.791842+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Wellfound on 2026-10-20"
@@ -41,7 +41,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.361511+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.138978+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.792224+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Wellfound on 2026-10-20"
@@ -275,7 +275,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.367587+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.149551+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.799529+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -296,7 +296,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368179+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.149734+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.799608+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -317,7 +317,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368179+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.149868+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.799678+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -338,7 +338,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368487+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.150001+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.799750+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -359,7 +359,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368487+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.150143+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.799830+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -380,7 +380,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368997+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.150274+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.799902+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -401,7 +401,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368997+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.150405+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.799971+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -422,7 +422,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368997+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.150532+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.800037+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -443,7 +443,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.368997+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.150686+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.800110+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -464,7 +464,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.369737+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.150814+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.800176+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -485,7 +485,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.369737+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.150948+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.800267+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -506,7 +506,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.369737+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.151085+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.800341+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -527,7 +527,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.370749+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.151215+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.800414+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -548,7 +548,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.370749+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.151347+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.800487+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -569,7 +569,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.370749+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.151481+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.800562+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -590,7 +590,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.371749+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.151613+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.800637+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -611,7 +611,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.371749+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.151769+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.800710+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -632,7 +632,7 @@
       ],
       "first_discovered_at": "2026-10-20T07:12:57.372748+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-22T09:38:29.151897+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.800779+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Company Career Pages on 2026-10-20"
@@ -846,7 +846,7 @@
       ],
       "first_discovered_at": "2026-10-20T12:51:39.352487+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-11-10T10:31:31.617923+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.796004+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-10-20"
@@ -993,7 +993,7 @@
       ],
       "first_discovered_at": "2026-10-20T12:51:39.365052+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-01T20:00:34.735789+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.798430+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-10-20"
@@ -1406,7 +1406,7 @@
       ],
       "first_discovered_at": "2026-10-21T08:02:13.861380+00:00",
       "original_posting_date": "2026-10-20",
-      "last_verified_at": "2026-12-19T08:43:47.119426+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.796871+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-10-21"
@@ -3178,11 +3178,12 @@
         "https://in.linkedin.com/jobs/view/senior-core-infrastructure-engineer-at-oracle-4487418730",
         "https://in.linkedin.com/jobs/view/senior-core-infrastructure-engineer-at-oracle-4487436047",
         "https://in.linkedin.com/jobs/view/senior-core-infrastructure-engineer-at-oracle-4499900166",
-        "https://in.linkedin.com/jobs/view/senior-core-infrastructure-engineer-at-oracle-4499903052"
+        "https://in.linkedin.com/jobs/view/senior-core-infrastructure-engineer-at-oracle-4499903052",
+        "https://in.linkedin.com/jobs/view/senior-core-infrastructure-engineer-at-oracle-4503183737"
       ],
       "first_discovered_at": "2026-10-24T07:38:59.872222+00:00",
       "original_posting_date": "2026-10-24",
-      "last_verified_at": "2026-12-13T16:44:46.244548+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.795926+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-10-24"
@@ -3999,7 +4000,7 @@
       ],
       "first_discovered_at": "2026-10-24T08:00:22.147290+00:00",
       "original_posting_date": "2026-10-24",
-      "last_verified_at": "2026-12-22T09:38:29.147788+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.798685+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Startup ATS Portals on 2026-10-24"
@@ -4576,7 +4577,7 @@
       ],
       "first_discovered_at": "2026-10-25T07:51:02.528873+00:00",
       "original_posting_date": "2026-10-25",
-      "last_verified_at": "2026-12-22T09:38:29.148590+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.799074+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Startup ATS Portals on 2026-10-25"
@@ -4639,7 +4640,7 @@
       ],
       "first_discovered_at": "2026-10-25T07:51:02.529129+00:00",
       "original_posting_date": "2026-10-25",
-      "last_verified_at": "2026-12-22T09:38:29.148963+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.799257+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Startup ATS Portals on 2026-10-25"
@@ -6422,11 +6423,12 @@
         "https://in.linkedin.com/jobs/view/senior-platform-software-engineer-at-oracle-4484352608",
         "https://in.linkedin.com/jobs/view/senior-platform-software-engineer-at-oracle-4493893406",
         "https://in.linkedin.com/jobs/view/senior-platform-software-engineer-at-oracle-4500750561",
+        "https://in.linkedin.com/jobs/view/senior-platform-software-engineer-at-oracle-4503537206",
         "https://in.linkedin.com/jobs/view/sr-platform-software-engineer-at-oracle-4483854944"
       ],
       "first_discovered_at": "2026-10-27T08:25:34.038473+00:00",
       "original_posting_date": "2026-10-26",
-      "last_verified_at": "2026-12-19T08:43:47.120416+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.798024+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-10-27"
@@ -8185,12 +8187,12 @@
       "canonical_application_url": "https://in.linkedin.com/jobs/view/senior-site-reliability-engineer-at-nexthink-4403416970",
       "all_source_urls": [
         "https://in.linkedin.com/jobs/view/senior-site-reliability-engineer-at-nexthink-4403416970",
-        "https://in.linkedin.com/jobs/view/senior-site-reliability-engineer-at-nexthink-4403416970"
+        "https://in.linkedin.com/jobs/view/senior-site-reliability-engineer-at-nexthink-4505159584"
       ],
       "first_discovered_at": "2026-10-29T09:00:15.470369+00:00",
       "original_posting_date": "2026-10-28",
-      "last_verified_at": "2026-10-29T09:00:15.470369+00:00",
-      "status": "NEW",
+      "last_verified_at": "2026-12-23T09:15:40.796787+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-10-29"
     },
@@ -13572,7 +13574,7 @@
       ],
       "first_discovered_at": "2026-11-03T10:10:42.049015+00:00",
       "original_posting_date": "2026-11-03",
-      "last_verified_at": "2026-12-22T09:38:29.148824+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.799170+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Startup ATS Portals on 2026-11-03"
@@ -14325,12 +14327,12 @@
       "canonical_application_url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-youtrip-4469844904",
       "all_source_urls": [
         "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-youtrip-4469844904",
-        "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-youtrip-4469844904"
+        "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-youtrip-4505665880"
       ],
       "first_discovered_at": "2026-11-04T09:59:53.851921+00:00",
       "original_posting_date": "2026-11-03",
-      "last_verified_at": "2026-11-04T09:59:53.851921+00:00",
-      "status": "NEW",
+      "last_verified_at": "2026-12-23T09:15:40.795783+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-11-04"
     },
@@ -18284,7 +18286,7 @@
       ],
       "first_discovered_at": "2026-11-09T10:28:19.983174+00:00",
       "original_posting_date": "2026-11-08",
-      "last_verified_at": "2026-12-01T20:00:34.736956+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.798532+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-11-09"
@@ -18842,11 +18844,12 @@
         "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-devops-at-ibm-4491646020",
         "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-devops-at-ibm-4493000474",
         "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-devops-at-ibm-4494525465",
+        "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-devops-at-ibm-4494822907",
         "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-devops-at-ibm-4494839270"
       ],
       "first_discovered_at": "2026-11-10T10:31:31.615249+00:00",
       "original_posting_date": "2026-11-09",
-      "last_verified_at": "2026-12-12T17:28:05.281600+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.795851+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-11-10"
@@ -19698,7 +19701,7 @@
       ],
       "first_discovered_at": "2026-11-11T09:55:49.876717+00:00",
       "original_posting_date": "2026-11-10",
-      "last_verified_at": "2026-12-01T20:00:34.734209+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.796619+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-11-11"
@@ -24350,7 +24353,7 @@
       ],
       "first_discovered_at": "2026-11-18T10:47:50.365576+00:00",
       "original_posting_date": "2026-11-18",
-      "last_verified_at": "2026-12-20T08:47:49.193965+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.797958+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-11-18"
@@ -26435,7 +26438,7 @@
       ],
       "first_discovered_at": "2026-11-21T10:20:23.814331+00:00",
       "original_posting_date": "2026-11-20",
-      "last_verified_at": "2026-12-11T18:45:40.464170+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.795590+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-11-21"
@@ -28949,7 +28952,7 @@
       ],
       "first_discovered_at": "2026-11-26T11:35:31.207277+00:00",
       "original_posting_date": "2026-11-26",
-      "last_verified_at": "2026-12-22T09:38:29.149090+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.799323+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Startup ATS Portals on 2026-11-26"
@@ -29714,7 +29717,7 @@
       ],
       "first_discovered_at": "2026-11-27T11:29:52.402881+00:00",
       "original_posting_date": "2026-11-27",
-      "last_verified_at": "2026-12-22T09:38:29.148298+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.798935+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Official Startup ATS Portals on 2026-11-27"
@@ -32393,13 +32396,12 @@
       "other_source_job_ids": [],
       "canonical_application_url": "https://in.linkedin.com/jobs/view/software-engineer-3-to-5-years-sre-tools-at-phonepe-4494826262",
       "all_source_urls": [
-        "https://in.linkedin.com/jobs/view/software-engineer-3-to-5-years-sre-tools-at-phonepe-4494826262",
         "https://in.linkedin.com/jobs/view/software-engineer-3-to-5-years-sre-tools-at-phonepe-4494826262"
       ],
       "first_discovered_at": "2026-12-01T20:00:34.734835+00:00",
       "original_posting_date": "2026-12-01",
-      "last_verified_at": "2026-12-01T20:00:34.734835+00:00",
-      "status": "NEW",
+      "last_verified_at": "2026-12-23T09:15:40.796940+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-12-01"
     },
@@ -32464,7 +32466,7 @@
       ],
       "first_discovered_at": "2026-12-01T20:00:34.736272+00:00",
       "original_posting_date": "2026-12-01",
-      "last_verified_at": "2026-12-22T09:38:29.149346+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.799439+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-12-01"
@@ -36371,7 +36373,7 @@
       ],
       "first_discovered_at": "2026-12-09T15:37:09.870912+00:00",
       "original_posting_date": "2026-12-09",
-      "last_verified_at": "2026-12-22T09:38:29.141574+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.793308+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Hacker News (Who is Hiring) on 2026-12-09"
@@ -37004,7 +37006,7 @@
       ],
       "first_discovered_at": "2026-12-10T17:22:08.815899+00:00",
       "original_posting_date": "2026-12-10",
-      "last_verified_at": "2026-12-22T09:38:29.141364+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.793151+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Hacker News (Who is Hiring) on 2026-12-10"
@@ -37595,7 +37597,7 @@
       ],
       "first_discovered_at": "2026-12-11T18:45:40.459392+00:00",
       "original_posting_date": "2026-12-10",
-      "last_verified_at": "2026-12-22T09:38:29.141152+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.793025+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Hacker News (Who is Hiring) on 2026-12-11"
@@ -37853,13 +37855,12 @@
       "other_source_job_ids": [],
       "canonical_application_url": "https://in.linkedin.com/jobs/view/senior-associate-devops-engineer-at-acuity-analytics-4492632923",
       "all_source_urls": [
-        "https://in.linkedin.com/jobs/view/senior-associate-devops-engineer-at-acuity-analytics-4492632923",
         "https://in.linkedin.com/jobs/view/senior-associate-devops-engineer-at-acuity-analytics-4492632923"
       ],
       "first_discovered_at": "2026-12-12T17:28:05.280645+00:00",
       "original_posting_date": "2026-12-12",
-      "last_verified_at": "2026-12-12T17:28:05.280645+00:00",
-      "status": "NEW",
+      "last_verified_at": "2026-12-23T09:15:40.795659+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-12-12"
     },
@@ -38419,7 +38420,7 @@
       ],
       "first_discovered_at": "2026-12-15T22:16:24.268612+00:00",
       "original_posting_date": "2026-12-15",
-      "last_verified_at": "2026-12-22T09:38:29.140441+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.792537+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via Hacker News (Who is Hiring) on 2026-12-15"
@@ -38808,11 +38809,12 @@
         "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-talentgigs-4502127650",
         "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-talentgigs-4502329677",
         "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-talentgigs-4503374359",
-        "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-talentgigs-4503631835"
+        "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-talentgigs-4503631835",
+        "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-talentgigs-4504648534"
       ],
       "first_discovered_at": "2026-12-16T13:46:57.607215+00:00",
       "original_posting_date": "2026-12-16",
-      "last_verified_at": "2026-12-21T09:49:41.830022+00:00",
+      "last_verified_at": "2026-12-23T09:15:40.795004+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-12-16"
@@ -39203,12 +39205,12 @@
       "canonical_application_url": "https://in.linkedin.com/jobs/view/i-o-engineering-consultant-at-optum-india-4504178758",
       "all_source_urls": [
         "https://in.linkedin.com/jobs/view/i-o-engineering-consultant-at-optum-india-4504178758",
-        "https://in.linkedin.com/jobs/view/i-o-engineering-consultant-at-optum-india-4504178758"
+        "https://in.linkedin.com/jobs/view/i-o-engineering-consultant-at-optum-india-4505491382"
       ],
       "first_discovered_at": "2026-12-19T08:43:47.117375+00:00",
       "original_posting_date": "2026-12-18",
-      "last_verified_at": "2026-12-19T08:43:47.117375+00:00",
-      "status": "NEW",
+      "last_verified_at": "2026-12-23T09:15:40.794426+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-12-19"
     },
@@ -39711,6 +39713,310 @@
       "status": "NEW",
       "application_date": null,
       "notes": "Discovered via LinkedIn Jobs on 2026-12-22"
+    },
+    "hexaware::cloud,engineer,platform::blr": {
+      "canonical_job_key": "hexaware::cloud,engineer,platform::blr",
+      "company": "Hexaware Technologies",
+      "job_title": "Cloud  Platform Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/cloud-platform-engineer-at-hexaware-technologies-4504626794",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/cloud-platform-engineer-at-hexaware-technologies-4504626794"
+      ],
+      "first_discovered_at": "2026-12-23T09:15:40.793380+00:00",
+      "original_posting_date": "2026-12-23",
+      "last_verified_at": "2026-12-23T09:15:40.794715+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-23"
+    },
+    "hexaware::engineer,infrastructure::blr": {
+      "canonical_job_key": "hexaware::engineer,infrastructure::blr",
+      "company": "Hexaware Technologies",
+      "job_title": "Infrastructure Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/infrastructure-engineer-at-hexaware-technologies-4504462542",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/infrastructure-engineer-at-hexaware-technologies-4504462542",
+        "https://in.linkedin.com/jobs/view/infrastructure-engineer-at-hexaware-technologies-4504462542"
+      ],
+      "first_discovered_at": "2026-12-23T09:15:40.793656+00:00",
+      "original_posting_date": "2026-12-22",
+      "last_verified_at": "2026-12-23T09:15:40.793656+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-23"
+    },
+    "tarentogroup::azure,devops::blr": {
+      "canonical_job_key": "tarentogroup::azure,devops::blr",
+      "company": "Tarento Group",
+      "job_title": "Azure DevOps",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/azure-devops-at-tarento-group-4503581447",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/azure-devops-at-tarento-group-4503581447"
+      ],
+      "first_discovered_at": "2026-12-23T09:15:40.793951+00:00",
+      "original_posting_date": "2026-12-23",
+      "last_verified_at": "2026-12-23T09:15:40.795062+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-23"
+    },
+    "coditude::&,azure,cloud,devops,engineer,new,platform::india_other": {
+      "canonical_job_key": "coditude::&,azure,cloud,devops,engineer,new,platform::india_other",
+      "company": "Coditude",
+      "job_title": "Azure Cloud Engineer (Platform & DevOps)New",
+      "location": "Pune/Pimpri-Chinchwad Area",
+      "work_arrangement": "Remote",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/azure-cloud-engineer-platform-devops-new-at-coditude-4505611181",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/azure-cloud-engineer-platform-devops-new-at-coditude-4505611181"
+      ],
+      "first_discovered_at": "2026-12-23T09:15:40.794182+00:00",
+      "original_posting_date": "2026-12-23",
+      "last_verified_at": "2026-12-23T09:15:40.796547+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-23"
+    },
+    "truetechprofessionals::engineer,platform::india_other": {
+      "canonical_job_key": "truetechprofessionals::engineer,platform::india_other",
+      "company": "True Tech Professionals",
+      "job_title": "Platform Engineer",
+      "location": "Gurugram, Haryana, India",
+      "work_arrangement": "Onsite India",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/platform-engineer-at-true-tech-professionals-4504441853",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/platform-engineer-at-true-tech-professionals-4504441853",
+        "https://in.linkedin.com/jobs/view/platform-engineer-at-true-tech-professionals-4504441853"
+      ],
+      "first_discovered_at": "2026-12-23T09:15:40.794495+00:00",
+      "original_posting_date": "2026-12-22",
+      "last_verified_at": "2026-12-23T09:15:40.794495+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-23"
+    },
+    "tarentogroup::devops,engineer::blr": {
+      "canonical_job_key": "tarentogroup::devops,engineer::blr",
+      "company": "Tarento Group",
+      "job_title": "DevOps Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-at-tarento-group-4505690406",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/devops-engineer-at-tarento-group-4505690406"
+      ],
+      "first_discovered_at": "2026-12-23T09:15:40.794780+00:00",
+      "original_posting_date": "2026-12-23",
+      "last_verified_at": "2026-12-23T09:15:40.795717+00:00",
+      "status": "PREVIOUSLY_REVIEWED",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-23"
+    },
+    "hitachienergy::aicc,architect,devops::blr": {
+      "canonical_job_key": "hitachienergy::aicc,architect,devops::blr",
+      "company": "Hitachi Energy",
+      "job_title": "Senior DevOps Architect - AICC",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/senior-devops-architect-aicc-at-hitachi-energy-4496390063",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/senior-devops-architect-aicc-at-hitachi-energy-4496390063",
+        "https://in.linkedin.com/jobs/view/senior-devops-architect-aicc-at-hitachi-energy-4496390063"
+      ],
+      "first_discovered_at": "2026-12-23T09:15:40.795124+00:00",
+      "original_posting_date": "2026-12-22",
+      "last_verified_at": "2026-12-23T09:15:40.795124+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-23"
+    },
+    "whitefieldcareers::azure,devops,engineer::india_other": {
+      "canonical_job_key": "whitefieldcareers::azure,devops,engineer::india_other",
+      "company": "Whitefield Careers",
+      "job_title": "Senior Azure DevOps Engineer",
+      "location": "Mumbai Metropolitan Region",
+      "work_arrangement": "Remote",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/senior-azure-devops-engineer-at-whitefield-careers-4504457028",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/senior-azure-devops-engineer-at-whitefield-careers-4504457028",
+        "https://in.linkedin.com/jobs/view/senior-azure-devops-engineer-at-whitefield-careers-4504457028"
+      ],
+      "first_discovered_at": "2026-12-23T09:15:40.795361+00:00",
+      "original_posting_date": "2026-12-22",
+      "last_verified_at": "2026-12-23T09:15:40.795361+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-23"
+    },
+    "ppfasmutualfund::&,cloud,devops,engineer,infrastructure::india_other": {
+      "canonical_job_key": "ppfasmutualfund::&,cloud,devops,engineer,infrastructure::india_other",
+      "company": "PPFAS Mutual Fund",
+      "job_title": "DevOps & Cloud Infrastructure Engineer",
+      "location": "Mumbai, Maharashtra, India",
+      "work_arrangement": "Onsite India",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/devops-cloud-infrastructure-engineer-at-ppfas-mutual-fund-4505175188",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/devops-cloud-infrastructure-engineer-at-ppfas-mutual-fund-4505175188",
+        "https://in.linkedin.com/jobs/view/devops-cloud-infrastructure-engineer-at-ppfas-mutual-fund-4505175188"
+      ],
+      "first_discovered_at": "2026-12-23T09:15:40.796077+00:00",
+      "original_posting_date": "2026-12-22",
+      "last_verified_at": "2026-12-23T09:15:40.796077+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-23"
+    },
+    "whitefieldcareers::&,cloud,engineer,infrastructure,on,prem::india_other": {
+      "canonical_job_key": "whitefieldcareers::&,cloud,engineer,infrastructure,on,prem::india_other",
+      "company": "Whitefield Careers",
+      "job_title": "Senior Cloud & On-Prem Infrastructure Engineer",
+      "location": "Mumbai Metropolitan Region",
+      "work_arrangement": "Remote",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/senior-cloud-on-prem-infrastructure-engineer-at-whitefield-careers-4504435814",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/senior-cloud-on-prem-infrastructure-engineer-at-whitefield-careers-4504435814",
+        "https://in.linkedin.com/jobs/view/senior-cloud-on-prem-infrastructure-engineer-at-whitefield-careers-4504435814"
+      ],
+      "first_discovered_at": "2026-12-23T09:15:40.796318+00:00",
+      "original_posting_date": "2026-12-22",
+      "last_verified_at": "2026-12-23T09:15:40.796318+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-23"
+    },
+    "ss&c::engineer,reliability,site::india_other": {
+      "canonical_job_key": "ss&c::engineer,reliability,site::india_other",
+      "company": "SS&C Technologies",
+      "job_title": "Site Reliability Engineer",
+      "location": "Hyderabad, Telangana, India",
+      "work_arrangement": "Onsite India",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-ss-c-technologies-4505189040",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-ss-c-technologies-4505189040",
+        "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-ss-c-technologies-4505189040"
+      ],
+      "first_discovered_at": "2026-12-23T09:15:40.797006+00:00",
+      "original_posting_date": "2026-12-22",
+      "last_verified_at": "2026-12-23T09:15:40.797006+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-23"
+    },
+    "ust::aws,devops,engineer::india_other": {
+      "canonical_job_key": "ust::aws,devops,engineer::india_other",
+      "company": "UST",
+      "job_title": "AWS DevOps Engineer",
+      "location": "Trivandrum, Kerala, India",
+      "work_arrangement": "Onsite India",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/aws-devops-engineer-at-ust-4503578271",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/aws-devops-engineer-at-ust-4503578271",
+        "https://in.linkedin.com/jobs/view/aws-devops-engineer-at-ust-4503578271"
+      ],
+      "first_discovered_at": "2026-12-23T09:15:40.797309+00:00",
+      "original_posting_date": "2026-12-23",
+      "last_verified_at": "2026-12-23T09:15:40.797309+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-23"
+    },
+    "pythian::engineer,reliability,site::india_other": {
+      "canonical_job_key": "pythian::engineer,reliability,site::india_other",
+      "company": "Pythian",
+      "job_title": "Site Reliability Engineer",
+      "location": "Greater Hyderabad Area",
+      "work_arrangement": "Remote",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-pythian-4494539773",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-pythian-4494539773",
+        "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-pythian-4494539773"
+      ],
+      "first_discovered_at": "2026-12-23T09:15:40.797602+00:00",
+      "original_posting_date": "2026-12-22",
+      "last_verified_at": "2026-12-23T09:15:40.797602+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-23"
+    },
+    "standardindia::cat,engineer,ii,iii,platform::blr": {
+      "canonical_job_key": "standardindia::cat,engineer,ii,iii,platform::blr",
+      "company": "The Standard India",
+      "job_title": "CAT II - Platform Engineer III",
+      "location": "Bengaluru East, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "official_requisition_id": null,
+      "LinkedIn_job_id": null,
+      "Wellfound_job_id": null,
+      "other_source_job_ids": [],
+      "canonical_application_url": "https://in.linkedin.com/jobs/view/cat-ii-platform-engineer-iii-at-the-standard-india-4504451266",
+      "all_source_urls": [
+        "https://in.linkedin.com/jobs/view/cat-ii-platform-engineer-iii-at-the-standard-india-4504451266",
+        "https://in.linkedin.com/jobs/view/cat-ii-platform-engineer-iii-at-the-standard-india-4504451266"
+      ],
+      "first_discovered_at": "2026-12-23T09:15:40.798089+00:00",
+      "original_posting_date": "2026-12-22",
+      "last_verified_at": "2026-12-23T09:15:40.798089+00:00",
+      "status": "NEW",
+      "application_date": null,
+      "notes": "Discovered via LinkedIn Jobs on 2026-12-23"
     }
   }
 }
