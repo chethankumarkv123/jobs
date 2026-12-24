@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-23T09:15:40.800850+00:00",
-  "total_tracked": 1883,
+  "last_updated": "2026-12-24T09:33:16.815559+00:00",
+  "total_tracked": 1893,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2026-12-23T09:15:37.031437+00:00",
+      "last_seen": "2026-12-24T09:33:13.774513+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -26150,7 +26150,7 @@
       "recommendation": "REVIEW",
       "application_status": "PREVIOUSLY_REVIEWED",
       "first_seen": "2026-12-21T09:49:34.261542+00:00",
-      "last_seen": "2026-12-23T09:15:33.682955+00:00",
+      "last_seen": "2026-12-24T09:33:09.147668+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "944d1288e9f29776": {
@@ -26386,10 +26386,11 @@
       "source_name": "LinkedIn Jobs",
       "official_application_url": "https://in.linkedin.com/jobs/view/azure-devops-at-tarento-group-4503581447",
       "score": 50.5,
-      "recommendation": "APPLY",
+      "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-23T09:15:32.670880+00:00",
-      "last_seen": "2026-12-23T09:15:32.670881+00:00"
+      "last_seen": "2026-12-24T09:33:08.911435+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "2fe550ff5b072a7a": {
       "id": "2fe550ff5b072a7a",
@@ -26544,6 +26545,146 @@
       "application_status": "NEW",
       "first_seen": "2026-12-23T09:15:36.077475+00:00",
       "last_seen": "2026-12-23T09:15:36.077476+00:00"
+    },
+    "8290d4606fe2faa2": {
+      "id": "8290d4606fe2faa2",
+      "canonical_job_key": "fioneer::automation,d,devops,engineer,f,m,skills,test,with::india_other",
+      "title": "Test Automation Engineer with DevOps Skills (m/f/d)",
+      "company": "Fioneer",
+      "location": "Germany (Remote)",
+      "source_name": "Arbeitnow",
+      "official_application_url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-test-automation-engineer-with-devops-skills-germany-91275",
+      "score": 56.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-24T09:33:09.796064+00:00",
+      "last_seen": "2026-12-24T09:33:09.796073+00:00"
+    },
+    "da4b798ae251198d": {
+      "id": "da4b798ae251198d",
+      "canonical_job_key": "actualize::engineer,infrastructure::blr",
+      "title": "Infrastructure Engineer",
+      "company": "Actualize",
+      "location": "Bangalore Urban, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/infrastructure-engineer-at-actualize-4503890397",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-24T09:33:08.911054+00:00",
+      "last_seen": "2026-12-24T09:33:08.911063+00:00"
+    },
+    "b2aee5a5d39a2531": {
+      "id": "b2aee5a5d39a2531",
+      "canonical_job_key": "sapiens::azure,cloud,engineer::blr",
+      "title": "Azure Cloud Engineer",
+      "company": "Sapiens",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/azure-cloud-engineer-at-sapiens-4503824183",
+      "score": 39.5,
+      "recommendation": "REVIEW",
+      "application_status": "PREVIOUSLY_REVIEWED",
+      "first_seen": "2026-12-24T09:33:08.911198+00:00",
+      "last_seen": "2026-12-24T09:33:08.911200+00:00"
+    },
+    "fd6bbe3100564985": {
+      "id": "fd6bbe3100564985",
+      "canonical_job_key": "questglobal::azure,devops,engineer::blr",
+      "title": "Azure DevOps Engineer",
+      "company": "Quest Global",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-quest-global-4504678507",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-24T09:33:09.504056+00:00",
+      "last_seen": "2026-12-24T09:33:09.504064+00:00"
+    },
+    "0e3b84869e7f4e18": {
+      "id": "0e3b84869e7f4e18",
+      "canonical_job_key": "zensar::azure,devops,engineer::india_other",
+      "title": "DevOps Engineer - Azure",
+      "company": "Zensar Technologies",
+      "location": "Hyderabad, Telangana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-azure-at-zensar-technologies-4504672815",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-24T09:33:10.158047+00:00",
+      "last_seen": "2026-12-24T09:33:10.158057+00:00"
+    },
+    "4d0726b4f7c1e5e0": {
+      "id": "4d0726b4f7c1e5e0",
+      "canonical_job_key": "simform::devops,engineer::india_other",
+      "title": "Senior DevOps Engineer",
+      "company": "Simform",
+      "location": "Ahmedabad, Gujarat, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-simform-4505957052",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-24T09:33:10.158193+00:00",
+      "last_seen": "2026-12-24T09:33:10.158195+00:00"
+    },
+    "4414f7771cbc4b60": {
+      "id": "4414f7771cbc4b60",
+      "canonical_job_key": "mrisoftware::cloud,engineer,v::blr",
+      "title": "Senior Cloud Engineer V",
+      "company": "MRI Software",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-cloud-engineer-v-at-mri-software-4500249607",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-24T09:33:10.674536+00:00",
+      "last_seen": "2026-12-24T09:33:10.674539+00:00"
+    },
+    "6865b5193caaf952": {
+      "id": "6865b5193caaf952",
+      "canonical_job_key": "exemplarluxurygroup::engineer,infrastructure::blr",
+      "title": "Senior Infrastructure Engineer",
+      "company": "Exemplar Luxury Group",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-infrastructure-engineer-at-exemplar-luxury-group-4503587790",
+      "score": 40.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-24T09:33:10.674655+00:00",
+      "last_seen": "2026-12-24T09:33:10.674658+00:00"
+    },
+    "ef886e92dc30ea3f": {
+      "id": "ef886e92dc30ea3f",
+      "canonical_job_key": "sap::4,6,engineering,platform,specialist,yrs::india_other",
+      "title": "Platform Engineering Specialist- (4-6 yrs.)",
+      "company": "SAP",
+      "location": "Pune City, Maharashtra, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/platform-engineering-specialist-4-6-yrs-at-sap-4503818945",
+      "score": 45.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-24T09:33:11.624330+00:00",
+      "last_seen": "2026-12-24T09:33:11.624340+00:00"
+    },
+    "e5b391215c17bd24": {
+      "id": "e5b391215c17bd24",
+      "canonical_job_key": "accrete::ai,devops,engineer,platform::india_other",
+      "title": "AI Platform Senior Engineer, DevOps",
+      "company": "Accrete",
+      "location": "Mumbai, Maharashtra, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/ai-platform-senior-engineer-devops-at-accrete-4505918633",
+      "score": 47.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-24T09:33:11.624652+00:00",
+      "last_seen": "2026-12-24T09:33:11.624655+00:00"
     }
   }
 }
