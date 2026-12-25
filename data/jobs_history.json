@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-24T09:33:16.815559+00:00",
-  "total_tracked": 1893,
+  "last_updated": "2026-12-25T09:36:54.860554+00:00",
+  "total_tracked": 1904,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2026-12-24T09:33:13.774513+00:00",
+      "last_seen": "2026-12-25T09:36:51.721983+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -26150,7 +26150,7 @@
       "recommendation": "REVIEW",
       "application_status": "PREVIOUSLY_REVIEWED",
       "first_seen": "2026-12-21T09:49:34.261542+00:00",
-      "last_seen": "2026-12-24T09:33:09.147668+00:00",
+      "last_seen": "2026-12-25T09:36:47.595984+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "944d1288e9f29776": {
@@ -26389,7 +26389,7 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-23T09:15:32.670880+00:00",
-      "last_seen": "2026-12-24T09:33:08.911435+00:00",
+      "last_seen": "2026-12-25T09:36:47.309187+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "2fe550ff5b072a7a": {
@@ -26685,6 +26685,160 @@
       "application_status": "NEW",
       "first_seen": "2026-12-24T09:33:11.624652+00:00",
       "last_seen": "2026-12-24T09:33:11.624655+00:00"
+    },
+    "af97d9c4d9683f68": {
+      "id": "af97d9c4d9683f68",
+      "canonical_job_key": "crowdstrike::&,cloud,development,engineer,infrastructure,it,network,remote::india_other",
+      "title": "Network Development Engineer, IT Cloud & Infrastructure (Remote)",
+      "company": "CrowdStrike",
+      "location": "Worldwide Remote",
+      "source_name": "WeWorkRemotely",
+      "official_application_url": "https://weworkremotely.com/remote-jobs/crowdstrike-network-development-engineer-it-cloud-infrastructure-remote",
+      "score": 51.0,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-25T09:36:47.297571+00:00",
+      "last_seen": "2026-12-25T09:36:47.297577+00:00"
+    },
+    "88b6a53fc8631d6d": {
+      "id": "88b6a53fc8631d6d",
+      "canonical_job_key": "fis::4,6,aws,azure,cloud,engineer,support,terraform,weekend,with,years::blr",
+      "title": "Cloud Engineer ( Azure,AWS)  with Terraform- 4-6 Years – Weekend Support",
+      "company": "FIS",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/cloud-engineer-azure-aws-%C2%A0-with-terraform-4-6-years-%E2%80%93-weekend-support-at-fis-4498212574",
+      "score": 52.0,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-25T09:36:47.309313+00:00",
+      "last_seen": "2026-12-25T09:36:47.309315+00:00"
+    },
+    "484fedc9b474eb55": {
+      "id": "484fedc9b474eb55",
+      "canonical_job_key": "thrivepass::cloud,engineering::india_other",
+      "title": "Sr. Cloud Engineering",
+      "company": "ThrivePass",
+      "location": "New Delhi, Delhi, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/sr-cloud-engineering-at-thrivepass-4504235953",
+      "score": 39.5,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-25T09:36:47.724610+00:00",
+      "last_seen": "2026-12-25T09:36:47.724620+00:00"
+    },
+    "8c28095f646e4e67": {
+      "id": "8c28095f646e4e67",
+      "canonical_job_key": "axionix::2+,azure,devops,engineer,yoe,|::india_other",
+      "title": "DevOps Engineer (Azure) | 2+ YOE",
+      "company": "Axionix Technologies",
+      "location": "Gurugram, Haryana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-azure-2%2B-yoe-at-axionix-technologies-4504988613",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-25T09:36:47.724864+00:00",
+      "last_seen": "2026-12-25T09:36:47.724866+00:00"
+    },
+    "4c18d49944428aa4": {
+      "id": "4c18d49944428aa4",
+      "canonical_job_key": "resmed::&,aws,engineer,kubernetes,platform::blr",
+      "title": "Senior Platform Engineer - AWS & Kubernetes",
+      "company": "Resmed",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-platform-engineer-aws-kubernetes-at-resmed-4506346123",
+      "score": 47.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-25T09:36:48.576070+00:00",
+      "last_seen": "2026-12-25T09:36:48.576072+00:00"
+    },
+    "22082a74afc41c14": {
+      "id": "22082a74afc41c14",
+      "canonical_job_key": "ibm::aws,infrastructure,platform,specialist::blr",
+      "title": "Infrastructure Specialist-AWS Platform",
+      "company": "IBM",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/infrastructure-specialist-aws-platform-at-ibm-4488512336",
+      "score": 44.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-25T09:36:48.576281+00:00",
+      "last_seen": "2026-12-25T09:36:48.576283+00:00"
+    },
+    "df0f9186b4a23279": {
+      "id": "df0f9186b4a23279",
+      "canonical_job_key": "vapusdata::engineer,reliability,site::blr",
+      "title": "Senior Site Reliability Engineer",
+      "company": "VapusData",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-site-reliability-engineer-at-vapusdata-4505205113",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-25T09:36:49.631512+00:00",
+      "last_seen": "2026-12-25T09:36:49.631522+00:00"
+    },
+    "d2d6dd0aa0a8ff66": {
+      "id": "d2d6dd0aa0a8ff66",
+      "canonical_job_key": "lseg::cloud,engineer,reliability,site::blr",
+      "title": "Cloud Site Reliability Engineer",
+      "company": "LSEG",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/cloud-site-reliability-engineer-at-lseg-4480729732",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-25T09:36:49.631640+00:00",
+      "last_seen": "2026-12-25T09:36:49.631642+00:00"
+    },
+    "7a8e5428298d141f": {
+      "id": "7a8e5428298d141f",
+      "canonical_job_key": "canonical::engineer,gitops,reliability,site::blr",
+      "title": "Senior Site Reliability / Gitops Engineer",
+      "company": "Canonical",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-site-reliability-gitops-engineer-at-canonical-4489632651",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-25T09:36:49.631741+00:00",
+      "last_seen": "2026-12-25T09:36:49.631743+00:00"
+    },
+    "85c533c2aa891217": {
+      "id": "85c533c2aa891217",
+      "canonical_job_key": "xenonstackmoments::engineer,kubernetes,managed,mohali,reliability,site::india_other",
+      "title": "Site Reliability Engineer – Kubernetes Managed Services (Mohali)",
+      "company": "XenonStack Moments",
+      "location": "Sahibzada Ajit Singh Nagar, Punjab, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-%E2%80%93-kubernetes-managed-services-mohali-at-xenonstack-moments-4506179100",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-25T09:36:49.939087+00:00",
+      "last_seen": "2026-12-25T09:36:49.939089+00:00"
+    },
+    "524481fc1cc1458f": {
+      "id": "524481fc1cc1458f",
+      "canonical_job_key": "thrivepass::engineer,platform::india_other",
+      "title": "Senior Platform Engineer",
+      "company": "ThrivePass",
+      "location": "New Delhi, Delhi, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-platform-engineer-at-thrivepass-4504253150",
+      "score": 40.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-25T09:36:50.369613+00:00",
+      "last_seen": "2026-12-25T09:36:50.369624+00:00"
     }
   }
 }

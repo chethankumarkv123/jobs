@@ -1,24 +1,260 @@
 {
   "metadata": {
-    "generated_at_ist": "2026-12-24 15:03:16 IST",
+    "generated_at_ist": "2026-12-25 15:06:54 IST",
     "candidate_profile": "Azure Cloud Engineer (4+ yrs total IT experience, LTIMindtree)",
-    "total_jobs_evaluated": 11,
+    "total_jobs_evaluated": 12,
     "new_confirmed_openings": 4,
-    "needs_review_count": 7,
+    "needs_review_count": 8,
     "already_applied_count": 0,
-    "previously_reviewed_count": 3,
+    "previously_reviewed_count": 2,
     "official_career_page_share_confirmed": "0.0% (Target >= 70%)",
     "source_coverage": "Official Career Pages, Wellfound, LinkedIn Jobs, Hacker News, RemoteOK, Jobicy, Arbeitnow"
   },
   "jobs": [
     {
-      "company": "Quest Global",
-      "job_title": "Azure DevOps Engineer",
+      "company": "FIS",
+      "job_title": "Cloud Engineer ( Azure,AWS)  with Terraform- 4-6 Years – Weekend Support",
       "location": "Bengaluru, Karnataka, India",
       "work_arrangement": "Hybrid Bengaluru",
       "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-23",
-      "last_verification_timestamp": "2026-12-24 09:33:09 UTC",
+      "original_posting_date": "2026-12-24",
+      "last_verification_timestamp": "2026-12-25 09:36:47 UTC",
+      "required_experience": "4-6 years",
+      "candidate_experience_fit": "Ideal Fit (4-6 years vs candidate's 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Azure",
+        "Terraform"
+      ],
+      "missing_mandatory_skills": [
+        "Kubernetes",
+        "Linux",
+        "Ansible",
+        "CI/CD"
+      ],
+      "estimated_profile_match_score": 52.0,
+      "score_reasons": [
+        "Core Tech: Matched 2/10 skill domains (Azure, Terraform)",
+        "Duties: Aligned on Provisioning & IaC, Cloud Operations & Patching",
+        "Experience: Ideal Fit (4-6 years vs candidate's 4.2 yrs total IT)",
+        "Location Fit: BENGALURU (10.0/10 pts)"
+      ],
+      "recommendation": "APPLY",
+      "reason_for_recommendation": "Strong technical fit (52.0%), verified employer opening on LinkedIn past 24h feed, direct application route",
+      "source_url": "https://in.linkedin.com/jobs/view/cloud-engineer-azure-aws-%C2%A0-with-terraform-4-6-years-%E2%80%93-weekend-support-at-fis-4498212574",
+      "official_application_url": "https://in.linkedin.com/jobs/view/cloud-engineer-azure-aws-%C2%A0-with-terraform-4-6-years-%E2%80%93-weekend-support-at-fis-4498212574",
+      "canonical_job_key": "fis::4,6,aws,azure,cloud,engineer,support,terraform,weekend,with,years::blr",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Resmed",
+      "job_title": "Senior Platform Engineer - AWS & Kubernetes",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "location_priority": "bengaluru",
+      "original_posting_date": "2026-12-25",
+      "last_verification_timestamp": "2026-12-25 09:36:48 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Kubernetes",
+        "Docker"
+      ],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Linux",
+        "Terraform",
+        "Ansible"
+      ],
+      "estimated_profile_match_score": 47.0,
+      "score_reasons": [
+        "Core Tech: Matched 2/10 skill domains (Kubernetes, Docker)",
+        "Duties: Aligned on Provisioning & IaC, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: BENGALURU (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (47.0%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/senior-platform-engineer-aws-kubernetes-at-resmed-4506346123",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-platform-engineer-aws-kubernetes-at-resmed-4506346123",
+      "canonical_job_key": "resmed::&,aws,engineer,kubernetes,platform::blr",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "IBM",
+      "job_title": "Infrastructure Specialist-AWS Platform",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "location_priority": "bengaluru",
+      "original_posting_date": "2026-12-24",
+      "last_verification_timestamp": "2026-12-25 09:36:48 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 44.0,
+      "score_reasons": [
+        "Core Tech: Matched 0/10 skill domains ()",
+        "Duties: Aligned on Provisioning & IaC, Cloud Operations & Patching, Automation",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: BENGALURU (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (44.0%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/infrastructure-specialist-aws-platform-at-ibm-4488512336",
+      "official_application_url": "https://in.linkedin.com/jobs/view/infrastructure-specialist-aws-platform-at-ibm-4488512336",
+      "canonical_job_key": "ibm::aws,infrastructure,platform,specialist::blr",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "VapusData",
+      "job_title": "Senior Site Reliability Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "location_priority": "bengaluru",
+      "original_posting_date": "2026-12-24",
+      "last_verification_timestamp": "2026-12-25 09:36:49 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Monitoring"
+      ],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 43.5,
+      "score_reasons": [
+        "Core Tech: Matched 1/10 skill domains (Monitoring)",
+        "Duties: Aligned on Provisioning & IaC, Incident Response & SRE",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: BENGALURU (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/senior-site-reliability-engineer-at-vapusdata-4505205113",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-site-reliability-engineer-at-vapusdata-4505205113",
+      "canonical_job_key": "vapusdata::engineer,reliability,site::blr",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "LSEG",
+      "job_title": "Cloud Site Reliability Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "location_priority": "bengaluru",
+      "original_posting_date": "2026-12-24",
+      "last_verification_timestamp": "2026-12-25 09:36:49 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Monitoring"
+      ],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 43.5,
+      "score_reasons": [
+        "Core Tech: Matched 1/10 skill domains (Monitoring)",
+        "Duties: Aligned on Provisioning & IaC, Incident Response & SRE",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: BENGALURU (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/cloud-site-reliability-engineer-at-lseg-4480729732",
+      "official_application_url": "https://in.linkedin.com/jobs/view/cloud-site-reliability-engineer-at-lseg-4480729732",
+      "canonical_job_key": "lseg::cloud,engineer,reliability,site::blr",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Canonical",
+      "job_title": "Senior Site Reliability / Gitops Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "work_arrangement": "Hybrid Bengaluru",
+      "location_priority": "bengaluru",
+      "original_posting_date": "2026-12-24",
+      "last_verification_timestamp": "2026-12-25 09:36:49 UTC",
+      "required_experience": "Unspecified",
+      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "Monitoring"
+      ],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 43.5,
+      "score_reasons": [
+        "Core Tech: Matched 1/10 skill domains (Monitoring)",
+        "Duties: Aligned on Provisioning & IaC, Incident Response & SRE",
+        "Experience: Unspecified in posting (Startup flexible)",
+        "Location Fit: BENGALURU (10.0/10 pts)"
+      ],
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
+      "source_url": "https://in.linkedin.com/jobs/view/senior-site-reliability-gitops-engineer-at-canonical-4489632651",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-site-reliability-gitops-engineer-at-canonical-4489632651",
+      "canonical_job_key": "canonical::engineer,gitops,reliability,site::blr",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "CrowdStrike",
+      "job_title": "Network Development Engineer, IT Cloud & Infrastructure (Remote)",
+      "location": "Worldwide Remote",
+      "work_arrangement": "Remote (Worldwide / India Eligible)",
+      "location_priority": "india_other",
+      "original_posting_date": "Thu, 24 De",
+      "last_verification_timestamp": "2026-12-25 09:36:47 UTC",
+      "required_experience": "2-4 years",
+      "candidate_experience_fit": "Early Career Bracket (2-4 years)",
+      "relevant_technical_skills": [],
+      "missing_mandatory_skills": [
+        "Azure",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "estimated_profile_match_score": 51.0,
+      "score_reasons": [
+        "Core Tech: Matched 0/10 skill domains ()",
+        "Duties: Aligned on Provisioning & IaC, Cloud Operations & Patching, Hardening & Compliance",
+        "Experience: Early Career Bracket (2-4 years)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
+      ],
+      "recommendation": "APPLY",
+      "reason_for_recommendation": "Strong technical fit (51.0%), direct employer verified opening via WeWorkRemotely",
+      "source_url": "https://weworkremotely.com/remote-jobs/crowdstrike-network-development-engineer-it-cloud-infrastructure-remote",
+      "official_application_url": "https://weworkremotely.com/remote-jobs/crowdstrike-network-development-engineer-it-cloud-infrastructure-remote",
+      "canonical_job_key": "crowdstrike::&,cloud,development,engineer,infrastructure,it,network,remote::india_other",
+      "duplicate_check_result": "Unique opening (Never seen before)",
+      "previous_application_status": "NEW"
+    },
+    {
+      "company": "Axionix Technologies",
+      "job_title": "DevOps Engineer (Azure) | 2+ YOE",
+      "location": "Gurugram, Haryana, India",
+      "work_arrangement": "Onsite India",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-24",
+      "last_verification_timestamp": "2026-12-25 09:36:47 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [
@@ -37,58 +273,60 @@
         "Core Tech: Matched 3/10 skill domains (Azure, CI/CD, Docker)",
         "Duties: Aligned on Provisioning & IaC, Automation",
         "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: BENGALURU (10.0/10 pts)"
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
       ],
       "recommendation": "APPLY",
       "reason_for_recommendation": "Strong technical fit (50.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
-      "source_url": "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-quest-global-4504678507",
-      "official_application_url": "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-quest-global-4504678507",
-      "canonical_job_key": "questglobal::azure,devops,engineer::blr",
+      "source_url": "https://in.linkedin.com/jobs/view/devops-engineer-azure-2%2B-yoe-at-axionix-technologies-4504988613",
+      "official_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-azure-2%2B-yoe-at-axionix-technologies-4504988613",
+      "canonical_job_key": "axionix::2+,azure,devops,engineer,yoe,|::india_other",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
     {
-      "company": "Actualize",
-      "job_title": "Infrastructure Engineer",
-      "location": "Bangalore Urban, Karnataka, India",
-      "work_arrangement": "Hybrid Bengaluru",
-      "location_priority": "bengaluru",
+      "company": "XenonStack Moments",
+      "job_title": "Site Reliability Engineer – Kubernetes Managed Services (Mohali)",
+      "location": "Sahibzada Ajit Singh Nagar, Punjab, India",
+      "work_arrangement": "Onsite India",
+      "location_priority": "india_other",
       "original_posting_date": "2026-12-24",
-      "last_verification_timestamp": "2026-12-24 09:33:08 UTC",
+      "last_verification_timestamp": "2026-12-25 09:36:49 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [
-        "Azure"
+        "Kubernetes",
+        "Docker",
+        "Monitoring"
       ],
       "missing_mandatory_skills": [
-        "Kubernetes",
+        "Azure",
         "Linux",
         "Terraform",
         "Ansible"
       ],
-      "estimated_profile_match_score": 43.5,
+      "estimated_profile_match_score": 50.5,
       "score_reasons": [
-        "Core Tech: Matched 1/10 skill domains (Azure)",
-        "Duties: Aligned on Provisioning & IaC, Cloud Operations & Patching",
+        "Core Tech: Matched 3/10 skill domains (Kubernetes, Docker, Monitoring)",
+        "Duties: Aligned on Provisioning & IaC, Incident Response & SRE",
         "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: BENGALURU (10.0/10 pts)"
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
       ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (43.5%) or location eligibility requires manual review",
-      "source_url": "https://in.linkedin.com/jobs/view/infrastructure-engineer-at-actualize-4503890397",
-      "official_application_url": "https://in.linkedin.com/jobs/view/infrastructure-engineer-at-actualize-4503890397",
-      "canonical_job_key": "actualize::engineer,infrastructure::blr",
+      "recommendation": "APPLY",
+      "reason_for_recommendation": "Strong technical fit (50.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
+      "source_url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-%E2%80%93-kubernetes-managed-services-mohali-at-xenonstack-moments-4506179100",
+      "official_application_url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-%E2%80%93-kubernetes-managed-services-mohali-at-xenonstack-moments-4506179100",
+      "canonical_job_key": "xenonstackmoments::engineer,kubernetes,managed,mohali,reliability,site::india_other",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
     {
-      "company": "Exemplar Luxury Group",
-      "job_title": "Senior Infrastructure Engineer",
-      "location": "Bengaluru, Karnataka, India",
-      "work_arrangement": "Hybrid Bengaluru",
-      "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-23",
-      "last_verification_timestamp": "2026-12-24 09:33:10 UTC",
+      "company": "ThrivePass",
+      "job_title": "Senior Platform Engineer",
+      "location": "New Delhi, Delhi, India",
+      "work_arrangement": "Onsite India",
+      "location_priority": "india_other",
+      "original_posting_date": "2026-12-25",
+      "last_verification_timestamp": "2026-12-25 09:36:50 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [],
@@ -101,190 +339,15 @@
       "estimated_profile_match_score": 40.0,
       "score_reasons": [
         "Core Tech: Matched 0/10 skill domains ()",
-        "Duties: Aligned on Provisioning & IaC, Cloud Operations & Patching",
+        "Duties: Aligned on Provisioning & IaC, Automation",
         "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: BENGALURU (10.0/10 pts)"
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
       ],
       "recommendation": "REVIEW",
       "reason_for_recommendation": "Partial technical match (40.0%) or location eligibility requires manual review",
-      "source_url": "https://in.linkedin.com/jobs/view/senior-infrastructure-engineer-at-exemplar-luxury-group-4503587790",
-      "official_application_url": "https://in.linkedin.com/jobs/view/senior-infrastructure-engineer-at-exemplar-luxury-group-4503587790",
-      "canonical_job_key": "exemplarluxurygroup::engineer,infrastructure::blr",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "Fioneer",
-      "job_title": "Test Automation Engineer with DevOps Skills (m/f/d)",
-      "location": "Germany (Remote)",
-      "work_arrangement": "Remote (India Eligible)",
-      "location_priority": "india_other",
-      "original_posting_date": "2026-12-24",
-      "last_verification_timestamp": "2026-12-24 09:33:09 UTC",
-      "required_experience": "6+ years",
-      "candidate_experience_fit": "Acceptable Reach (6+ years - candidate has 4.2 yrs overall IT, Azure Engineer since 2024)",
-      "relevant_technical_skills": [
-        "CI/CD",
-        "Docker",
-        "Scripting"
-      ],
-      "missing_mandatory_skills": [
-        "Azure",
-        "Kubernetes",
-        "Linux",
-        "Terraform"
-      ],
-      "estimated_profile_match_score": 56.5,
-      "score_reasons": [
-        "Core Tech: Matched 3/10 skill domains (CI/CD, Docker, Scripting)",
-        "Duties: Aligned on Provisioning & IaC, Cloud Operations & Patching, Automation",
-        "Experience: Acceptable Reach (6+ years - candidate has 4.2 yrs overall IT, Azure Engineer since 2024)",
-        "Location Fit: INDIA_OTHER (10.0/10 pts)"
-      ],
-      "recommendation": "APPLY",
-      "reason_for_recommendation": "Strong technical fit (56.5%), direct employer verified opening via Arbeitnow",
-      "source_url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-test-automation-engineer-with-devops-skills-germany-91275",
-      "official_application_url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-test-automation-engineer-with-devops-skills-germany-91275",
-      "canonical_job_key": "fioneer::automation,d,devops,engineer,f,m,skills,test,with::india_other",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "Zensar Technologies",
-      "job_title": "DevOps Engineer - Azure",
-      "location": "Hyderabad, Telangana, India",
-      "work_arrangement": "Onsite India",
-      "location_priority": "india_other",
-      "original_posting_date": "2026-12-23",
-      "last_verification_timestamp": "2026-12-24 09:33:10 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
-      "relevant_technical_skills": [
-        "Azure",
-        "CI/CD",
-        "Docker"
-      ],
-      "missing_mandatory_skills": [
-        "Kubernetes",
-        "Linux",
-        "Terraform",
-        "Ansible"
-      ],
-      "estimated_profile_match_score": 50.5,
-      "score_reasons": [
-        "Core Tech: Matched 3/10 skill domains (Azure, CI/CD, Docker)",
-        "Duties: Aligned on Provisioning & IaC, Automation",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: INDIA_OTHER (10.0/10 pts)"
-      ],
-      "recommendation": "APPLY",
-      "reason_for_recommendation": "Strong technical fit (50.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
-      "source_url": "https://in.linkedin.com/jobs/view/devops-engineer-azure-at-zensar-technologies-4504672815",
-      "official_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-azure-at-zensar-technologies-4504672815",
-      "canonical_job_key": "zensar::azure,devops,engineer::india_other",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "Simform",
-      "job_title": "Senior DevOps Engineer",
-      "location": "Ahmedabad, Gujarat, India",
-      "work_arrangement": "Onsite India",
-      "location_priority": "india_other",
-      "original_posting_date": "2026-12-23",
-      "last_verification_timestamp": "2026-12-24 09:33:10 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
-      "relevant_technical_skills": [
-        "Azure",
-        "CI/CD",
-        "Docker"
-      ],
-      "missing_mandatory_skills": [
-        "Kubernetes",
-        "Linux",
-        "Terraform",
-        "Ansible"
-      ],
-      "estimated_profile_match_score": 50.5,
-      "score_reasons": [
-        "Core Tech: Matched 3/10 skill domains (Azure, CI/CD, Docker)",
-        "Duties: Aligned on Provisioning & IaC, Automation",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: INDIA_OTHER (10.0/10 pts)"
-      ],
-      "recommendation": "APPLY",
-      "reason_for_recommendation": "Strong technical fit (50.5%), verified employer opening on LinkedIn past 24h feed, direct application route",
-      "source_url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-simform-4505957052",
-      "official_application_url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-simform-4505957052",
-      "canonical_job_key": "simform::devops,engineer::india_other",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "Accrete",
-      "job_title": "AI Platform Senior Engineer, DevOps",
-      "location": "Mumbai, Maharashtra, India",
-      "work_arrangement": "Onsite India",
-      "location_priority": "india_other",
-      "original_posting_date": "2026-12-23",
-      "last_verification_timestamp": "2026-12-24 09:33:11 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
-      "relevant_technical_skills": [
-        "CI/CD",
-        "Docker"
-      ],
-      "missing_mandatory_skills": [
-        "Azure",
-        "Kubernetes",
-        "Linux",
-        "Terraform"
-      ],
-      "estimated_profile_match_score": 47.0,
-      "score_reasons": [
-        "Core Tech: Matched 2/10 skill domains (CI/CD, Docker)",
-        "Duties: Aligned on Provisioning & IaC, Automation",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: INDIA_OTHER (10.0/10 pts)"
-      ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (47.0%) or location eligibility requires manual review",
-      "source_url": "https://in.linkedin.com/jobs/view/ai-platform-senior-engineer-devops-at-accrete-4505918633",
-      "official_application_url": "https://in.linkedin.com/jobs/view/ai-platform-senior-engineer-devops-at-accrete-4505918633",
-      "canonical_job_key": "accrete::ai,devops,engineer,platform::india_other",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "SAP",
-      "job_title": "Platform Engineering Specialist- (4-6 yrs.)",
-      "location": "Pune City, Maharashtra, India",
-      "work_arrangement": "Onsite India",
-      "location_priority": "india_other",
-      "original_posting_date": "2026-12-23",
-      "last_verification_timestamp": "2026-12-24 09:33:11 UTC",
-      "required_experience": "4-6 years",
-      "candidate_experience_fit": "Ideal Fit (4-6 years vs candidate's 4.2 yrs total IT)",
-      "relevant_technical_skills": [],
-      "missing_mandatory_skills": [
-        "Azure",
-        "Kubernetes",
-        "Linux",
-        "Terraform"
-      ],
-      "estimated_profile_match_score": 45.0,
-      "score_reasons": [
-        "Core Tech: Matched 0/10 skill domains ()",
-        "Duties: Aligned on Provisioning & IaC, Automation",
-        "Experience: Ideal Fit (4-6 years vs candidate's 4.2 yrs total IT)",
-        "Location Fit: INDIA_OTHER (10.0/10 pts)"
-      ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (45.0%) or location eligibility requires manual review",
-      "source_url": "https://in.linkedin.com/jobs/view/platform-engineering-specialist-4-6-yrs-at-sap-4503818945",
-      "official_application_url": "https://in.linkedin.com/jobs/view/platform-engineering-specialist-4-6-yrs-at-sap-4503818945",
-      "canonical_job_key": "sap::4,6,engineering,platform,specialist,yrs::india_other",
+      "source_url": "https://in.linkedin.com/jobs/view/senior-platform-engineer-at-thrivepass-4504253150",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-platform-engineer-at-thrivepass-4504253150",
+      "canonical_job_key": "thrivepass::engineer,platform::india_other",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
@@ -295,7 +358,7 @@
       "work_arrangement": "Hybrid Bengaluru",
       "location_priority": "bengaluru",
       "original_posting_date": "2026-12-24",
-      "last_verification_timestamp": "2026-12-24 09:33:08 UTC",
+      "last_verification_timestamp": "2026-12-25 09:36:47 UTC",
       "required_experience": "Unspecified",
       "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
       "relevant_technical_skills": [
@@ -317,45 +380,11 @@
         "Location Fit: BENGALURU (10.0/10 pts)"
       ],
       "recommendation": "REVIEW",
-      "reason_for_recommendation": "Previously reviewed vacancy from earlier run (Day 2 of 3 display window). No duplicate application recommended.",
+      "reason_for_recommendation": "Previously reviewed vacancy from earlier run (Day 3 of 3 display window). No duplicate application recommended.",
       "source_url": "https://in.linkedin.com/jobs/view/azure-devops-at-tarento-group-4503581447",
       "official_application_url": "https://in.linkedin.com/jobs/view/azure-devops-at-tarento-group-4503581447",
       "canonical_job_key": "tarentogroup::azure,devops::blr",
       "duplicate_check_result": "Previously discovered on 2026-12-23 (Duplicate cross-source merged).",
-      "previous_application_status": "PREVIOUSLY_REVIEWED"
-    },
-    {
-      "company": "Sapiens",
-      "job_title": "Azure Cloud Engineer",
-      "location": "Bengaluru, Karnataka, India",
-      "work_arrangement": "Hybrid Bengaluru",
-      "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-23",
-      "last_verification_timestamp": "2026-12-24 09:33:08 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
-      "relevant_technical_skills": [
-        "Azure"
-      ],
-      "missing_mandatory_skills": [
-        "Kubernetes",
-        "Linux",
-        "Terraform",
-        "Ansible"
-      ],
-      "estimated_profile_match_score": 39.5,
-      "score_reasons": [
-        "Core Tech: Matched 1/10 skill domains (Azure)",
-        "Duties: Aligned on Provisioning & IaC",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: BENGALURU (10.0/10 pts)"
-      ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Previously reviewed vacancy from earlier run (Day 2 of 3 display window). No duplicate application recommended.",
-      "source_url": "https://in.linkedin.com/jobs/view/azure-cloud-engineer-at-sapiens-4503824183",
-      "official_application_url": "https://in.linkedin.com/jobs/view/azure-cloud-engineer-at-sapiens-4503824183",
-      "canonical_job_key": "sapiens::azure,cloud,engineer::blr",
-      "duplicate_check_result": "Previously discovered on 2026-12-22 (Duplicate cross-source merged).",
       "previous_application_status": "PREVIOUSLY_REVIEWED"
     },
     {
@@ -365,7 +394,7 @@
       "work_arrangement": "Remote within India",
       "location_priority": "india_other",
       "original_posting_date": "2026-12-15",
-      "last_verification_timestamp": "2026-12-24 09:33:09 UTC",
+      "last_verification_timestamp": "2026-12-25 09:36:47 UTC",
       "required_experience": "4+ years",
       "candidate_experience_fit": "Ideal Fit (4+ years vs candidate's 4.2 yrs total IT)",
       "relevant_technical_skills": [],
