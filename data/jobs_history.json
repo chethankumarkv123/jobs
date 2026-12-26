@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-25T09:36:54.860554+00:00",
-  "total_tracked": 1904,
+  "last_updated": "2026-12-26T09:10:18.511446+00:00",
+  "total_tracked": 1912,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2026-12-25T09:36:51.721983+00:00",
+      "last_seen": "2026-12-26T09:10:14.019445+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -26150,7 +26150,7 @@
       "recommendation": "REVIEW",
       "application_status": "PREVIOUSLY_REVIEWED",
       "first_seen": "2026-12-21T09:49:34.261542+00:00",
-      "last_seen": "2026-12-25T09:36:47.595984+00:00",
+      "last_seen": "2026-12-26T09:10:10.660056+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "944d1288e9f29776": {
@@ -26698,7 +26698,8 @@
       "recommendation": "APPLY",
       "application_status": "NEW",
       "first_seen": "2026-12-25T09:36:47.297571+00:00",
-      "last_seen": "2026-12-25T09:36:47.297577+00:00"
+      "last_seen": "2026-12-26T09:10:09.191139+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "88b6a53fc8631d6d": {
       "id": "88b6a53fc8631d6d",
@@ -26839,6 +26840,118 @@
       "application_status": "NEW",
       "first_seen": "2026-12-25T09:36:50.369613+00:00",
       "last_seen": "2026-12-25T09:36:50.369624+00:00"
+    },
+    "5f5514ba1426cfd9": {
+      "id": "5f5514ba1426cfd9",
+      "canonical_job_key": "reddit::engineer,learning,machine,platform::india_other",
+      "title": "Machine Learning Platform Engineer",
+      "company": "Reddit",
+      "location": "Worldwide Remote",
+      "source_name": "WeWorkRemotely",
+      "official_application_url": "https://weworkremotely.com/remote-jobs/reddit-machine-learning-platform-engineer",
+      "score": 46.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-26T09:10:09.184129+00:00",
+      "last_seen": "2026-12-26T09:10:09.184138+00:00"
+    },
+    "7869b55c939546e3": {
+      "id": "7869b55c939546e3",
+      "canonical_job_key": "dataiku::data,engineer,platform::india_other",
+      "title": "Sr Data Platform Engineer",
+      "company": "dataiku",
+      "location": "Remote (Remote)",
+      "source_name": "Arbeitnow",
+      "official_application_url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429",
+      "score": 45.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-26T09:10:10.373821+00:00",
+      "last_seen": "2026-12-26T09:10:10.373830+00:00"
+    },
+    "bd81012939fe8b2c": {
+      "id": "bd81012939fe8b2c",
+      "canonical_job_key": "pennylanesas::devops,engineer,m,remote,w,🇪🇺::india_other",
+      "title": "DevOps Engineer W/M (remote) 🇪🇺",
+      "company": "Pennylane SAS",
+      "location": "Remote (Remote)",
+      "source_name": "Arbeitnow",
+      "official_application_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332",
+      "score": 56.0,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-26T09:10:10.456914+00:00",
+      "last_seen": "2026-12-26T09:10:10.456922+00:00"
+    },
+    "f68d68ad22adb3d8": {
+      "id": "f68d68ad22adb3d8",
+      "canonical_job_key": "infosys::devops,engineer::blr",
+      "title": "Devops Engineer",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-at-infosys-4505267761",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-26T09:10:09.539809+00:00",
+      "last_seen": "2026-12-26T09:10:09.539818+00:00"
+    },
+    "a1797ac257f88e03": {
+      "id": "a1797ac257f88e03",
+      "canonical_job_key": "ust::azure,devops,engineer::india_other",
+      "title": "Azure DevOps Engineer",
+      "company": "UST",
+      "location": "Chennai, Tamil Nadu, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-ust-4495476541",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-26T09:10:09.977539+00:00",
+      "last_seen": "2026-12-26T09:10:09.977542+00:00"
+    },
+    "fc81e06c57d14577": {
+      "id": "fc81e06c57d14577",
+      "canonical_job_key": "vois::azure,cloud,expert,platform,vois::india_other",
+      "title": "Azure Cloud Platform Expert - VOIS",
+      "company": "VOIS",
+      "location": "Pune Division, Maharashtra, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/azure-cloud-platform-expert-vois-at-vois-4504266590",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-26T09:10:11.055847+00:00",
+      "last_seen": "2026-12-26T09:10:11.055849+00:00"
+    },
+    "0eb192b971bc0d5e": {
+      "id": "0eb192b971bc0d5e",
+      "canonical_job_key": "veeamsoftware::engineer,iii,reliability,site::india_other",
+      "title": "Site Reliability Engineer III",
+      "company": "Veeam Software",
+      "location": "Pune Division, Maharashtra, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-iii-at-veeam-software-4489063859",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-26T09:10:11.830749+00:00",
+      "last_seen": "2026-12-26T09:10:11.830758+00:00"
+    },
+    "5f4cc23e47dd4369": {
+      "id": "5f4cc23e47dd4369",
+      "canonical_job_key": "deloitte::ai,applied,engineer,ii,specialist,sre::india_other",
+      "title": "SPECIALIST ENGINEER II- APPLIED AI SRE ENGINEER",
+      "company": "Deloitte",
+      "location": "Hyderabad, Telangana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/specialist-engineer-ii-applied-ai-sre-engineer-at-deloitte-4497131922",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-26T09:10:11.831079+00:00",
+      "last_seen": "2026-12-26T09:10:11.831081+00:00"
     }
   }
 }
