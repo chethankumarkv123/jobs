@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-26T09:10:18.511446+00:00",
-  "total_tracked": 1912,
+  "last_updated": "2026-12-27T09:33:10.310308+00:00",
+  "total_tracked": 1922,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2026-12-26T09:10:14.019445+00:00",
+      "last_seen": "2026-12-27T09:33:07.232464+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -26150,7 +26150,7 @@
       "recommendation": "REVIEW",
       "application_status": "PREVIOUSLY_REVIEWED",
       "first_seen": "2026-12-21T09:49:34.261542+00:00",
-      "last_seen": "2026-12-26T09:10:10.660056+00:00",
+      "last_seen": "2026-12-27T09:33:03.767691+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "944d1288e9f29776": {
@@ -26695,10 +26695,10 @@
       "source_name": "WeWorkRemotely",
       "official_application_url": "https://weworkremotely.com/remote-jobs/crowdstrike-network-development-engineer-it-cloud-infrastructure-remote",
       "score": 51.0,
-      "recommendation": "APPLY",
+      "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-25T09:36:47.297571+00:00",
-      "last_seen": "2026-12-26T09:10:09.191139+00:00",
+      "last_seen": "2026-12-27T09:33:03.383190+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "88b6a53fc8631d6d": {
@@ -26853,7 +26853,8 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-26T09:10:09.184129+00:00",
-      "last_seen": "2026-12-26T09:10:09.184138+00:00"
+      "last_seen": "2026-12-27T09:33:03.373344+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "7869b55c939546e3": {
       "id": "7869b55c939546e3",
@@ -26952,6 +26953,146 @@
       "application_status": "NEW",
       "first_seen": "2026-12-26T09:10:11.831079+00:00",
       "last_seen": "2026-12-26T09:10:11.831081+00:00"
+    },
+    "a2666b9f921bc523": {
+      "id": "a2666b9f921bc523",
+      "canonical_job_key": "virtual7gmbh::betrieb,cloud,d,engineer,m,platform,w::india_other",
+      "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice (Remote)",
+      "source_name": "Arbeitnow",
+      "official_application_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-395908",
+      "score": 47.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-27T09:33:04.046026+00:00",
+      "last_seen": "2026-12-27T09:33:04.046038+00:00"
+    },
+    "85e5a78e9b987134": {
+      "id": "85e5a78e9b987134",
+      "canonical_job_key": "dataiku::data,engineer,platform::india_other",
+      "title": "Sr Data Platform Engineer",
+      "company": "dataiku",
+      "location": "Remote (Remote)",
+      "source_name": "Arbeitnow",
+      "official_application_url": "https://www.arbeitnow.fr/jobs/companies/dataiku/remote-sr-data-platform-engineer-440338",
+      "score": 45.0,
+      "recommendation": "REVIEW",
+      "application_status": "PREVIOUSLY_REVIEWED",
+      "first_seen": "2026-12-27T09:33:04.490081+00:00",
+      "last_seen": "2026-12-27T09:33:04.490092+00:00"
+    },
+    "2e1a8352ca1861a8": {
+      "id": "2e1a8352ca1861a8",
+      "canonical_job_key": "dpworld::engineer,group,infrastructure::blr",
+      "title": "Group Senior Infrastructure Engineer",
+      "company": "DP World",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/group-senior-infrastructure-engineer-at-dp-world-4490325615",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-27T09:33:03.405102+00:00",
+      "last_seen": "2026-12-27T09:33:03.405104+00:00"
+    },
+    "ec877cec74176875": {
+      "id": "ec877cec74176875",
+      "canonical_job_key": "tatacommunications::&,assistant,infrastructure,it,manager,operations::india_other",
+      "title": "Assistant Manager - IT Operations & Infrastructure",
+      "company": "Tata Communications",
+      "location": "Pune Division, Maharashtra, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/assistant-manager-it-operations-infrastructure-at-tata-communications-4505514297",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-27T09:33:03.880103+00:00",
+      "last_seen": "2026-12-27T09:33:03.880105+00:00"
+    },
+    "f9730446643d543f": {
+      "id": "f9730446643d543f",
+      "canonical_job_key": "statestreet::devops,engineer,expert,officer,software::india_other",
+      "title": "Senior Software Engineer - DevOps Expert, Officer",
+      "company": "State Street",
+      "location": "Hyderabad, Telangana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-software-engineer-devops-expert-officer-at-state-street-4506173349",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-27T09:33:04.459015+00:00",
+      "last_seen": "2026-12-27T09:33:04.459026+00:00"
+    },
+    "be2484962aab94ef": {
+      "id": "be2484962aab94ef",
+      "canonical_job_key": "thermofisherscientific::engineer,iii,software::blr",
+      "title": "Engineer III, Software",
+      "company": "Thermo Fisher Scientific",
+      "location": "Bengaluru East, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/engineer-iii-software-at-thermo-fisher-scientific-4495793790",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-27T09:33:04.953676+00:00",
+      "last_seen": "2026-12-27T09:33:04.953679+00:00"
+    },
+    "b242b375f4567a20": {
+      "id": "b242b375f4567a20",
+      "canonical_job_key": "jumboconsulting::18,devops,engineer,lpa::blr",
+      "title": "DevOps Engineer  (18 LPA)",
+      "company": "Jumbo Consulting",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-18-lpa-at-jumbo-consulting-4505506743",
+      "score": 47.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-27T09:33:04.953911+00:00",
+      "last_seen": "2026-12-27T09:33:04.953913+00:00"
+    },
+    "e434ba0810f3ecc1": {
+      "id": "e434ba0810f3ecc1",
+      "canonical_job_key": "cubictransportationsystems::administrator,systems::india_other",
+      "title": "Senior Systems Administrator",
+      "company": "Cubic Transportation Systems",
+      "location": "Hyderabad, Telangana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-systems-administrator-at-cubic-transportation-systems-4483540944",
+      "score": 39.5,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-27T09:33:05.370497+00:00",
+      "last_seen": "2026-12-27T09:33:05.370499+00:00"
+    },
+    "214d62cd2f812ed4": {
+      "id": "214d62cd2f812ed4",
+      "canonical_job_key": "cisco::engineer,software,sre::blr",
+      "title": "Software Engineer (SRE)",
+      "company": "Cisco",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/software-engineer-sre-at-cisco-4498548125",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-27T09:33:05.824192+00:00",
+      "last_seen": "2026-12-27T09:33:05.824203+00:00"
+    },
+    "927a4763ac0f2b42": {
+      "id": "927a4763ac0f2b42",
+      "canonical_job_key": "arcana::devops,engineer::blr",
+      "title": "DevOps Engineer",
+      "company": "Arcana",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/devops-engineer-at-arcana-4505282825",
+      "score": 47.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-27T09:33:05.824572+00:00",
+      "last_seen": "2026-12-27T09:33:05.824574+00:00"
     }
   }
 }
