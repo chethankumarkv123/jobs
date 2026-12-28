@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-27T09:33:10.310308+00:00",
-  "total_tracked": 1922,
+  "last_updated": "2026-12-28T10:29:19.237019+00:00",
+  "total_tracked": 1929,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2026-12-27T09:33:07.232464+00:00",
+      "last_seen": "2026-12-28T10:29:16.206575+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -26150,7 +26150,7 @@
       "recommendation": "REVIEW",
       "application_status": "PREVIOUSLY_REVIEWED",
       "first_seen": "2026-12-21T09:49:34.261542+00:00",
-      "last_seen": "2026-12-27T09:33:03.767691+00:00",
+      "last_seen": "2026-12-28T10:29:12.336248+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "944d1288e9f29776": {
@@ -26853,7 +26853,7 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-26T09:10:09.184129+00:00",
-      "last_seen": "2026-12-27T09:33:03.373344+00:00",
+      "last_seen": "2026-12-28T10:29:11.828615+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "7869b55c939546e3": {
@@ -27093,6 +27093,104 @@
       "application_status": "NEW",
       "first_seen": "2026-12-27T09:33:05.824572+00:00",
       "last_seen": "2026-12-27T09:33:05.824574+00:00"
+    },
+    "8dbc00403868710d": {
+      "id": "8dbc00403868710d",
+      "canonical_job_key": "infospeed::architect,azure,cloud,engineer,l3::india_other",
+      "title": "Azure Cloud Engineer / Architect (L3)",
+      "company": "InfoSpeed Services, Inc.",
+      "location": "Mumbai, Maharashtra, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/azure-cloud-engineer-architect-l3-at-infospeed-services-inc-4506689025",
+      "score": 39.5,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-28T10:29:12.496504+00:00",
+      "last_seen": "2026-12-28T10:29:12.496506+00:00"
+    },
+    "0af83e3dfdd0b3e2": {
+      "id": "0af83e3dfdd0b3e2",
+      "canonical_job_key": "centuryfinancial::administrator,azure,cloud::india_other",
+      "title": "Cloud Administrator- Azure",
+      "company": "Century Financial",
+      "location": "Mumbai Metropolitan Region",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/cloud-administrator-azure-at-century-financial-4506672890",
+      "score": 47.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-28T10:29:12.496571+00:00",
+      "last_seen": "2026-12-28T10:29:12.496572+00:00"
+    },
+    "57de5e4d8a064f00": {
+      "id": "57de5e4d8a064f00",
+      "canonical_job_key": "lseg::database,devops,engineer::blr",
+      "title": "Senior Database DevOps Engineer",
+      "company": "LSEG",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-database-devops-engineer-at-lseg-4472552176",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-28T10:29:12.923506+00:00",
+      "last_seen": "2026-12-28T10:29:12.923507+00:00"
+    },
+    "b2442f2fd081186c": {
+      "id": "b2442f2fd081186c",
+      "canonical_job_key": "jrdsystems::aws,bangalore,engineer,hyderabad,networking::blr",
+      "title": "AWS Networking Engineer (Bangalore/Hyderabad)",
+      "company": "JRD Systems",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/aws-networking-engineer-bangalore-hyderabad-at-jrd-systems-4506682531",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-28T10:29:13.402447+00:00",
+      "last_seen": "2026-12-28T10:29:13.402448+00:00"
+    },
+    "b1ea61f6ae408eef": {
+      "id": "b1ea61f6ae408eef",
+      "canonical_job_key": "arisetechglobal::cloud,engineer::india_other",
+      "title": "Cloud Engineer",
+      "company": "Arise TechGlobal",
+      "location": "Noida, Uttar Pradesh, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/cloud-engineer-at-arise-techglobal-4505537833",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-28T10:29:13.858953+00:00",
+      "last_seen": "2026-12-28T10:29:13.858960+00:00"
+    },
+    "1cc10643632138e6": {
+      "id": "1cc10643632138e6",
+      "canonical_job_key": "cornerstoneondemand::cloud,engineer,reliability,site::india_other",
+      "title": "Senior Cloud Site Reliability Engineer",
+      "company": "Cornerstone OnDemand",
+      "location": "Mumbai Metropolitan Region",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-cloud-site-reliability-engineer-at-cornerstone-ondemand-4506671055",
+      "score": 43.5,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-28T10:29:14.610979+00:00",
+      "last_seen": "2026-12-28T10:29:14.610980+00:00"
+    },
+    "42866865193da7cb": {
+      "id": "42866865193da7cb",
+      "canonical_job_key": "jfrog::engineer,go,java,software::blr",
+      "title": "Software Engineer (Java/Go)",
+      "company": "JFrog",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/software-engineer-java-go-at-jfrog-4505550136",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-28T10:29:15.030275+00:00",
+      "last_seen": "2026-12-28T10:29:15.030276+00:00"
     }
   }
 }
