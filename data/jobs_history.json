@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-29T10:07:49.423454+00:00",
-  "total_tracked": 1940,
+  "last_updated": "2026-12-30T09:59:56.643300+00:00",
+  "total_tracked": 1943,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2026-12-29T10:07:46.597936+00:00",
+      "last_seen": "2026-12-30T09:59:54.389494+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -520,10 +520,10 @@
       "location": "Pune, Maharashtra, India",
       "source_name": "Official Company Career Pages",
       "official_application_url": "https://www.persistent.com/careers/",
-      "score": 65.5,
-      "recommendation": "REVIEW",
+      "score": 77.0,
+      "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:23.366363+00:00",
-      "last_seen": "2026-10-22T08:00:31.827292+00:00",
+      "last_seen": "2026-12-30T09:59:54.761161+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "840de8fe4976b75d": {
@@ -26150,7 +26150,7 @@
       "recommendation": "REVIEW",
       "application_status": "PREVIOUSLY_REVIEWED",
       "first_seen": "2026-12-21T09:49:34.261542+00:00",
-      "last_seen": "2026-12-29T10:07:43.405513+00:00",
+      "last_seen": "2026-12-30T09:59:50.418547+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "944d1288e9f29776": {
@@ -27204,7 +27204,8 @@
       "recommendation": "APPLY",
       "application_status": "NEW",
       "first_seen": "2026-12-29T10:07:42.616731+00:00",
-      "last_seen": "2026-12-29T10:07:42.616737+00:00"
+      "last_seen": "2026-12-30T09:59:50.010611+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "16b8fd5b17c74dd4": {
       "id": "16b8fd5b17c74dd4",
@@ -27345,6 +27346,48 @@
       "application_status": "NEW",
       "first_seen": "2026-12-29T10:07:46.043619+00:00",
       "last_seen": "2026-12-29T10:07:46.043620+00:00"
+    },
+    "016156292b4476ee": {
+      "id": "016156292b4476ee",
+      "canonical_job_key": "cgi::azure,devops,domain,engineer,healthcare::blr",
+      "title": "Azure DevopS Engineer- Healthcare Domain",
+      "company": "CGI",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/azure-devops-engineer-healthcare-domain-at-cgi-4507050959",
+      "score": 50.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-30T09:59:50.068938+00:00",
+      "last_seen": "2026-12-30T09:59:50.068941+00:00"
+    },
+    "a74dc2c4f2e80894": {
+      "id": "a74dc2c4f2e80894",
+      "canonical_job_key": "coreweave::engineer,i,software::india_other",
+      "title": "Senior Software Engineer I",
+      "company": "CoreWeave",
+      "location": "Hyderabad, Telangana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-software-engineer-i-at-coreweave-4505306337",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-30T09:59:52.326106+00:00",
+      "last_seen": "2026-12-30T09:59:52.326110+00:00"
+    },
+    "911622015e6b82b9": {
+      "id": "911622015e6b82b9",
+      "canonical_job_key": "coreweave::engineer,ii,software::india_other",
+      "title": "Software Engineer II",
+      "company": "CoreWeave",
+      "location": "Hyderabad, Telangana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-coreweave-4505304338",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-30T09:59:52.326249+00:00",
+      "last_seen": "2026-12-30T09:59:52.326252+00:00"
     }
   }
 }
