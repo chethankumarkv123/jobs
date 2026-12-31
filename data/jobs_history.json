@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-30T09:59:56.643300+00:00",
-  "total_tracked": 1943,
+  "last_updated": "2026-12-31T09:54:50.238373+00:00",
+  "total_tracked": 1949,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -268,7 +268,7 @@
       "estimated_match_score": 100.0,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:34:10.238265+00:00",
-      "last_seen": "2026-12-23T09:15:33.952816+00:00",
+      "last_seen": "2026-12-31T09:54:44.117743+00:00",
       "status": "PREVIOUSLY_REVIEWED",
       "score": 67.0
     },
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2026-12-30T09:59:54.389494+00:00",
+      "last_seen": "2026-12-31T09:54:46.336796+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -523,7 +523,7 @@
       "score": 77.0,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:23.366363+00:00",
-      "last_seen": "2026-12-30T09:59:54.761161+00:00",
+      "last_seen": "2026-12-31T09:54:46.578704+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "840de8fe4976b75d": {
@@ -26150,7 +26150,7 @@
       "recommendation": "REVIEW",
       "application_status": "PREVIOUSLY_REVIEWED",
       "first_seen": "2026-12-21T09:49:34.261542+00:00",
-      "last_seen": "2026-12-30T09:59:50.418547+00:00",
+      "last_seen": "2026-12-31T09:54:42.818079+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "944d1288e9f29776": {
@@ -27201,10 +27201,10 @@
       "source_name": "WeWorkRemotely",
       "official_application_url": "https://weworkremotely.com/remote-jobs/nvidia-engineering-manager-eda-infrastructure",
       "score": 53.0,
-      "recommendation": "APPLY",
+      "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-29T10:07:42.616731+00:00",
-      "last_seen": "2026-12-30T09:59:50.010611+00:00",
+      "last_seen": "2026-12-31T09:54:42.510074+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "16b8fd5b17c74dd4": {
@@ -27388,6 +27388,90 @@
       "application_status": "NEW",
       "first_seen": "2026-12-30T09:59:52.326249+00:00",
       "last_seen": "2026-12-30T09:59:52.326252+00:00"
+    },
+    "0a94458a3c436529": {
+      "id": "0a94458a3c436529",
+      "canonical_job_key": "proxifyab::azure,devops,engineer::india_other",
+      "title": "Senior DevOps Engineer (Azure)",
+      "company": "Proxify AB",
+      "location": "Worldwide Remote",
+      "source_name": "WeWorkRemotely",
+      "official_application_url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11",
+      "score": 73.5,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2026-12-31T09:54:42.507502+00:00",
+      "last_seen": "2026-12-31T09:54:42.507512+00:00"
+    },
+    "25926e1501db3e1f": {
+      "id": "25926e1501db3e1f",
+      "canonical_job_key": "flex::engineer,engineering,ii,risk,software::india_other",
+      "title": "Software Engineer II, Risk Engineering",
+      "company": "Flex",
+      "location": "Anywhere",
+      "source_name": "Jobicy",
+      "official_application_url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
+      "score": 45.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-31T09:54:43.046377+00:00",
+      "last_seen": "2026-12-31T09:54:43.046386+00:00"
+    },
+    "5282e0293fc822b1": {
+      "id": "5282e0293fc822b1",
+      "canonical_job_key": "netzbestgmbh::&,citrix,cloud,d,m,microsoft,systemadministrator,w::india_other",
+      "title": "Senior Systemadministrator (m/w/d) – Microsoft Cloud & Citrix",
+      "company": "netzbest GmbH",
+      "location": "Homeoffice (Remote)",
+      "source_name": "Arbeitnow",
+      "official_application_url": "https://www.arbeitnow.com/jobs/companies/netzbest-gmbh/remote-senior-systemadministrator-microsoft-cloud-citrix-deutschlandweit-222978",
+      "score": 47.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-31T09:54:43.418540+00:00",
+      "last_seen": "2026-12-31T09:54:43.418547+00:00"
+    },
+    "07283eb994148cf2": {
+      "id": "07283eb994148cf2",
+      "canonical_job_key": "availity::engineer,iii,system::blr",
+      "title": "System Engineer III",
+      "company": "Availity",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/system-engineer-iii-at-availity-4483702069",
+      "score": 39.5,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2026-12-31T09:54:42.642953+00:00",
+      "last_seen": "2026-12-31T09:54:42.642956+00:00"
+    },
+    "a187ea30dd9d4069": {
+      "id": "a187ea30dd9d4069",
+      "canonical_job_key": "bytebeam::engineer,infrastructure::blr",
+      "title": "Senior Infrastructure Engineer",
+      "company": "Bytebeam",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/senior-infrastructure-engineer-at-bytebeam-4505727699",
+      "score": 40.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-31T09:54:43.618663+00:00",
+      "last_seen": "2026-12-31T09:54:43.618667+00:00"
+    },
+    "4a146a546606b2f8": {
+      "id": "4a146a546606b2f8",
+      "canonical_job_key": "infosys::&,agentic,automation,fde,sre::india_other",
+      "title": "SRE - Agentic FDE & Automation",
+      "company": "Infosys",
+      "location": "Hyderabad, Telangana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/sre-agentic-fde-automation-at-infosys-4491439291",
+      "score": 47.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2026-12-31T09:54:44.567968+00:00",
+      "last_seen": "2026-12-31T09:54:44.567971+00:00"
     }
   }
 }
