@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generated_at_ist": "2026-12-31 15:24:50 IST",
+    "generated_at_ist": "2027-01-01 15:52:42 IST",
     "candidate_profile": "Azure Cloud Engineer (4+ yrs total IT experience, LTIMindtree)",
-    "total_jobs_evaluated": 7,
+    "total_jobs_evaluated": 3,
     "new_confirmed_openings": 1,
-    "needs_review_count": 6,
+    "needs_review_count": 2,
     "already_applied_count": 0,
     "previously_reviewed_count": 2,
     "official_career_page_share_confirmed": "0.0% (Target >= 70%)",
@@ -12,34 +12,37 @@
   },
   "jobs": [
     {
-      "company": "Bytebeam",
-      "job_title": "Senior Infrastructure Engineer",
-      "location": "Bengaluru, Karnataka, India",
-      "work_arrangement": "Hybrid Bengaluru",
-      "location_priority": "bengaluru",
-      "original_posting_date": "2026-12-31",
-      "last_verification_timestamp": "2026-12-31 09:54:43 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
-      "relevant_technical_skills": [],
+      "company": "NVIDIA",
+      "job_title": "Senior DevOps Engineer - Robotics Simulation",
+      "location": "Worldwide Remote",
+      "work_arrangement": "Remote (Worldwide / India Eligible)",
+      "location_priority": "india_other",
+      "original_posting_date": "Thu, 31 De",
+      "last_verification_timestamp": "2027-01-01 10:22:34 UTC",
+      "required_experience": "5+ years",
+      "candidate_experience_fit": "Ideal Fit (5+ years vs candidate's 4.2 yrs total IT)",
+      "relevant_technical_skills": [
+        "CI/CD",
+        "Docker"
+      ],
       "missing_mandatory_skills": [
         "Azure",
         "Kubernetes",
         "Linux",
         "Terraform"
       ],
-      "estimated_profile_match_score": 40.0,
+      "estimated_profile_match_score": 58.0,
       "score_reasons": [
-        "Core Tech: Matched 0/10 skill domains ()",
-        "Duties: Aligned on Provisioning & IaC, Cloud Operations & Patching",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: BENGALURU (10.0/10 pts)"
+        "Core Tech: Matched 2/10 skill domains (CI/CD, Docker)",
+        "Duties: Aligned on Provisioning & IaC, Cloud Operations & Patching, Automation",
+        "Experience: Ideal Fit (5+ years vs candidate's 4.2 yrs total IT)",
+        "Location Fit: INDIA_OTHER (10.0/10 pts)"
       ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (40.0%) or location eligibility requires manual review",
-      "source_url": "https://in.linkedin.com/jobs/view/senior-infrastructure-engineer-at-bytebeam-4505727699",
-      "official_application_url": "https://in.linkedin.com/jobs/view/senior-infrastructure-engineer-at-bytebeam-4505727699",
-      "canonical_job_key": "bytebeam::engineer,infrastructure::blr",
+      "recommendation": "APPLY",
+      "reason_for_recommendation": "Strong technical fit (58.0%), direct employer verified opening via WeWorkRemotely",
+      "source_url": "https://weworkremotely.com/remote-jobs/nvidia-senior-devops-engineer-robotics-simulation",
+      "official_application_url": "https://weworkremotely.com/remote-jobs/nvidia-senior-devops-engineer-robotics-simulation",
+      "canonical_job_key": "nvidia::devops,engineer,robotics,simulation::india_other",
       "duplicate_check_result": "Unique opening (Never seen before)",
       "previous_application_status": "NEW"
     },
@@ -50,7 +53,7 @@
       "work_arrangement": "Remote (Worldwide / India Eligible)",
       "location_priority": "india_other",
       "original_posting_date": "Wed, 30 De",
-      "last_verification_timestamp": "2026-12-31 09:54:42 UTC",
+      "last_verification_timestamp": "2027-01-01 10:22:34 UTC",
       "required_experience": "5+ years",
       "candidate_experience_fit": "Ideal Fit (5+ years vs candidate's 4.2 yrs total IT)",
       "relevant_technical_skills": [
@@ -74,146 +77,12 @@
         "Experience: Ideal Fit (5+ years vs candidate's 4.2 yrs total IT)",
         "Location Fit: INDIA_OTHER (10.0/10 pts)"
       ],
-      "recommendation": "APPLY",
-      "reason_for_recommendation": "Strong technical fit (73.5%), direct employer verified opening via WeWorkRemotely",
+      "recommendation": "REVIEW",
+      "reason_for_recommendation": "Previously reviewed vacancy from earlier run (Day 2 of 3 display window). No duplicate application recommended.",
       "source_url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11",
       "official_application_url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11",
       "canonical_job_key": "proxifyab::azure,devops,engineer::india_other",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "netzbest GmbH",
-      "job_title": "Senior Systemadministrator (m/w/d) – Microsoft Cloud & Citrix",
-      "location": "Homeoffice (Remote)",
-      "work_arrangement": "Remote (India Eligible)",
-      "location_priority": "india_other",
-      "original_posting_date": "2026-12-30",
-      "last_verification_timestamp": "2026-12-31 09:54:43 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
-      "relevant_technical_skills": [
-        "Linux",
-        "Monitoring"
-      ],
-      "missing_mandatory_skills": [
-        "Azure",
-        "Kubernetes",
-        "Terraform",
-        "Ansible"
-      ],
-      "estimated_profile_match_score": 47.0,
-      "score_reasons": [
-        "Core Tech: Matched 2/10 skill domains (Linux, Monitoring)",
-        "Duties: Aligned on Provisioning & IaC, Cloud Operations & Patching",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: INDIA_OTHER (10.0/10 pts)"
-      ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (47.0%) or location eligibility requires manual review",
-      "source_url": "https://www.arbeitnow.com/jobs/companies/netzbest-gmbh/remote-senior-systemadministrator-microsoft-cloud-citrix-deutschlandweit-222978",
-      "official_application_url": "https://www.arbeitnow.com/jobs/companies/netzbest-gmbh/remote-senior-systemadministrator-microsoft-cloud-citrix-deutschlandweit-222978",
-      "canonical_job_key": "netzbestgmbh::&,citrix,cloud,d,m,microsoft,systemadministrator,w::india_other",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "Infosys",
-      "job_title": "SRE - Agentic FDE & Automation",
-      "location": "Hyderabad, Telangana, India",
-      "work_arrangement": "Onsite India",
-      "location_priority": "india_other",
-      "original_posting_date": "2026-12-30",
-      "last_verification_timestamp": "2026-12-31 09:54:44 UTC",
-      "required_experience": "Unspecified",
-      "candidate_experience_fit": "Unspecified Experience (Startup Flexible - Candidate has 4.2 yrs total IT)",
-      "relevant_technical_skills": [
-        "Monitoring",
-        "Scripting"
-      ],
-      "missing_mandatory_skills": [
-        "Azure",
-        "Kubernetes",
-        "Linux",
-        "Terraform"
-      ],
-      "estimated_profile_match_score": 47.0,
-      "score_reasons": [
-        "Core Tech: Matched 2/10 skill domains (Monitoring, Scripting)",
-        "Duties: Aligned on Incident Response & SRE, Automation",
-        "Experience: Unspecified in posting (Startup flexible)",
-        "Location Fit: INDIA_OTHER (10.0/10 pts)"
-      ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (47.0%) or location eligibility requires manual review",
-      "source_url": "https://in.linkedin.com/jobs/view/sre-agentic-fde-automation-at-infosys-4491439291",
-      "official_application_url": "https://in.linkedin.com/jobs/view/sre-agentic-fde-automation-at-infosys-4491439291",
-      "canonical_job_key": "infosys::&,agentic,automation,fde,sre::india_other",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "Flex",
-      "job_title": "Software Engineer II, Risk Engineering",
-      "location": "Anywhere",
-      "work_arrangement": "Remote (India Eligible)",
-      "location_priority": "india_other",
-      "original_posting_date": "2026-12-30",
-      "last_verification_timestamp": "2026-12-31 09:54:43 UTC",
-      "required_experience": "4+ years",
-      "candidate_experience_fit": "Ideal Fit (4+ years vs candidate's 4.2 yrs total IT)",
-      "relevant_technical_skills": [],
-      "missing_mandatory_skills": [
-        "Azure",
-        "Kubernetes",
-        "Linux",
-        "Terraform"
-      ],
-      "estimated_profile_match_score": 45.0,
-      "score_reasons": [
-        "Core Tech: Matched 0/10 skill domains ()",
-        "Duties: Aligned on Provisioning & IaC, Cloud Operations & Patching",
-        "Experience: Ideal Fit (4+ years vs candidate's 4.2 yrs total IT)",
-        "Location Fit: INDIA_OTHER (10.0/10 pts)"
-      ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Partial technical match (45.0%) or location eligibility requires manual review",
-      "source_url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
-      "official_application_url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
-      "canonical_job_key": "flex::engineer,engineering,ii,risk,software::india_other",
-      "duplicate_check_result": "Unique opening (Never seen before)",
-      "previous_application_status": "NEW"
-    },
-    {
-      "company": "NVIDIA",
-      "job_title": "Engineering Manager – EDA Infrastructure",
-      "location": "Worldwide Remote",
-      "work_arrangement": "Remote (Worldwide / India Eligible)",
-      "location_priority": "india_other",
-      "original_posting_date": "Mon, 28 De",
-      "last_verification_timestamp": "2026-12-31 09:54:42 UTC",
-      "required_experience": "4+ years",
-      "candidate_experience_fit": "Ideal Fit (4+ years vs candidate's 4.2 yrs total IT)",
-      "relevant_technical_skills": [],
-      "missing_mandatory_skills": [
-        "Azure",
-        "Kubernetes",
-        "Linux",
-        "Terraform"
-      ],
-      "estimated_profile_match_score": 53.0,
-      "score_reasons": [
-        "Core Tech: Matched 0/10 skill domains ()",
-        "Duties: Aligned on Provisioning & IaC, Cloud Operations & Patching, Hardening & Compliance",
-        "Experience: Ideal Fit (4+ years vs candidate's 4.2 yrs total IT)",
-        "Location Fit: INDIA_OTHER (10.0/10 pts)"
-      ],
-      "recommendation": "REVIEW",
-      "reason_for_recommendation": "Previously reviewed vacancy from earlier run (Day 2 of 3 display window). No duplicate application recommended.",
-      "source_url": "https://weworkremotely.com/remote-jobs/nvidia-engineering-manager-eda-infrastructure",
-      "official_application_url": "https://weworkremotely.com/remote-jobs/nvidia-engineering-manager-eda-infrastructure",
-      "canonical_job_key": "nvidia::eda,engineering,infrastructure,manager::india_other",
-      "duplicate_check_result": "Previously discovered on 2026-12-29 (Duplicate cross-source merged).",
+      "duplicate_check_result": "Previously discovered on 2026-12-31 (Duplicate cross-source merged).",
       "previous_application_status": "PREVIOUSLY_REVIEWED"
     },
     {
@@ -223,7 +92,7 @@
       "work_arrangement": "Remote within India",
       "location_priority": "india_other",
       "original_posting_date": "2026-12-15",
-      "last_verification_timestamp": "2026-12-31 09:54:42 UTC",
+      "last_verification_timestamp": "2027-01-01 10:22:35 UTC",
       "required_experience": "4+ years",
       "candidate_experience_fit": "Ideal Fit (4+ years vs candidate's 4.2 yrs total IT)",
       "relevant_technical_skills": [],

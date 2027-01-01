@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-31T09:54:50.238373+00:00",
-  "total_tracked": 1949,
+  "last_updated": "2027-01-01T10:22:42.340161+00:00",
+  "total_tracked": 1952,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2026-12-31T09:54:46.336796+00:00",
+      "last_seen": "2027-01-01T10:22:39.291542+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -523,7 +523,7 @@
       "score": 77.0,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:23.366363+00:00",
-      "last_seen": "2026-12-31T09:54:46.578704+00:00",
+      "last_seen": "2027-01-01T10:22:39.530706+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "840de8fe4976b75d": {
@@ -26150,7 +26150,7 @@
       "recommendation": "REVIEW",
       "application_status": "PREVIOUSLY_REVIEWED",
       "first_seen": "2026-12-21T09:49:34.261542+00:00",
-      "last_seen": "2026-12-31T09:54:42.818079+00:00",
+      "last_seen": "2027-01-01T10:22:35.079035+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "944d1288e9f29776": {
@@ -27398,10 +27398,11 @@
       "source_name": "WeWorkRemotely",
       "official_application_url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11",
       "score": 73.5,
-      "recommendation": "APPLY",
+      "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-31T09:54:42.507502+00:00",
-      "last_seen": "2026-12-31T09:54:42.507512+00:00"
+      "last_seen": "2027-01-01T10:22:34.632569+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "25926e1501db3e1f": {
       "id": "25926e1501db3e1f",
@@ -27472,6 +27473,48 @@
       "application_status": "NEW",
       "first_seen": "2026-12-31T09:54:44.567968+00:00",
       "last_seen": "2026-12-31T09:54:44.567971+00:00"
+    },
+    "2affe7050874bdb0": {
+      "id": "2affe7050874bdb0",
+      "canonical_job_key": "nvidia::devops,engineer,robotics,simulation::india_other",
+      "title": "Senior DevOps Engineer - Robotics Simulation",
+      "company": "NVIDIA",
+      "location": "Worldwide Remote",
+      "source_name": "WeWorkRemotely",
+      "official_application_url": "https://weworkremotely.com/remote-jobs/nvidia-senior-devops-engineer-robotics-simulation",
+      "score": 58.0,
+      "recommendation": "APPLY",
+      "application_status": "NEW",
+      "first_seen": "2027-01-01T10:22:34.633772+00:00",
+      "last_seen": "2027-01-01T10:22:34.633778+00:00"
+    },
+    "61370196f01be507": {
+      "id": "61370196f01be507",
+      "canonical_job_key": "infosys::aws,engineer,infra::india_other",
+      "title": "AWS Infra Engineer",
+      "company": "Infosys",
+      "location": "Hyderabad, Telangana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/aws-infra-engineer-at-infosys-4499631031",
+      "score": 36.0,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2027-01-01T10:22:35.612535+00:00",
+      "last_seen": "2027-01-01T10:22:35.612538+00:00"
+    },
+    "c36657468f5f89a0": {
+      "id": "c36657468f5f89a0",
+      "canonical_job_key": "infosys::azure,engineer,infra::india_other",
+      "title": "Azure Infra Engineer",
+      "company": "Infosys",
+      "location": "Hyderabad, Telangana, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/azure-infra-engineer-at-infosys-4499623189",
+      "score": 39.5,
+      "recommendation": "SKIP",
+      "application_status": "NEW",
+      "first_seen": "2027-01-01T10:22:35.612796+00:00",
+      "last_seen": "2027-01-01T10:22:35.612798+00:00"
     }
   }
 }
