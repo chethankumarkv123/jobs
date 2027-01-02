@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2027-01-01T10:22:42.340161+00:00",
-  "total_tracked": 1952,
+  "last_updated": "2027-01-02T09:41:13.024434+00:00",
+  "total_tracked": 1953,
   "applied_count": 0,
   "saved_count": 0,
   "jobs": {
@@ -510,7 +510,7 @@
       "score": 74.5,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:21.838527+00:00",
-      "last_seen": "2027-01-01T10:22:39.291542+00:00",
+      "last_seen": "2027-01-02T09:41:10.832687+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "3f7756cfddad250c": {
@@ -523,7 +523,7 @@
       "score": 77.0,
       "recommendation": "SKIP",
       "first_seen": "2026-10-20T06:45:23.366363+00:00",
-      "last_seen": "2027-01-01T10:22:39.530706+00:00",
+      "last_seen": "2027-01-02T09:41:11.103567+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "840de8fe4976b75d": {
@@ -26150,7 +26150,7 @@
       "recommendation": "REVIEW",
       "application_status": "PREVIOUSLY_REVIEWED",
       "first_seen": "2026-12-21T09:49:34.261542+00:00",
-      "last_seen": "2027-01-01T10:22:35.079035+00:00",
+      "last_seen": "2027-01-02T09:41:07.231721+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "944d1288e9f29776": {
@@ -27401,7 +27401,7 @@
       "recommendation": "REVIEW",
       "application_status": "NEW",
       "first_seen": "2026-12-31T09:54:42.507502+00:00",
-      "last_seen": "2027-01-01T10:22:34.632569+00:00",
+      "last_seen": "2027-01-02T09:41:06.564738+00:00",
       "status": "PREVIOUSLY_REVIEWED"
     },
     "25926e1501db3e1f": {
@@ -27486,7 +27486,8 @@
       "recommendation": "APPLY",
       "application_status": "NEW",
       "first_seen": "2027-01-01T10:22:34.633772+00:00",
-      "last_seen": "2027-01-01T10:22:34.633778+00:00"
+      "last_seen": "2027-01-02T09:41:06.566054+00:00",
+      "status": "PREVIOUSLY_REVIEWED"
     },
     "61370196f01be507": {
       "id": "61370196f01be507",
@@ -27515,6 +27516,20 @@
       "application_status": "NEW",
       "first_seen": "2027-01-01T10:22:35.612796+00:00",
       "last_seen": "2027-01-01T10:22:35.612798+00:00"
+    },
+    "c55214fe3f6edfad": {
+      "id": "c55214fe3f6edfad",
+      "canonical_job_key": "prid::&,cloud,engineer,infrastructure,software::blr",
+      "title": "Software Engineer (Cloud & Infrastructure)",
+      "company": "The PRID",
+      "location": "Bengaluru, Karnataka, India",
+      "source_name": "LinkedIn Jobs",
+      "official_application_url": "https://in.linkedin.com/jobs/view/software-engineer-cloud-infrastructure-at-the-prid-4507134170",
+      "score": 40.0,
+      "recommendation": "REVIEW",
+      "application_status": "NEW",
+      "first_seen": "2027-01-02T09:41:07.358601+00:00",
+      "last_seen": "2027-01-02T09:41:07.358602+00:00"
     }
   }
 }
